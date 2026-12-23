@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""11.0 分项交付核验。机器检查与真人/市场验证状态分开。"""
+"""11.0–11.4 分项交付核验。机器检查与真人/市场验证状态分开。"""
 import argparse
+from decimal import Decimal
 import datetime as dt
 import hashlib
 import importlib.util
@@ -24,6 +25,103 @@ class VisibleText(HTMLParser):
 def module(name):
     spec=importlib.util.spec_from_file_location(name,ROOT/(name+'.py'))
     mod=importlib.util.module_from_spec(spec); spec.loader.exec_module(mod); return mod
+
+INDICATORS = ('用地面积_㎡', '容积率', '计容总建面_㎡', '商品可售建面_㎡', '回迁面积_㎡', '公配面积_㎡')
+LAYERS = ('权属指标', '红线与四至界面', '景观视野高度分界', '分期与建筑抓手')
+
+
+def substantive(value):
+    if not isinstance(value, str):
+        return False
+    text = re.sub(r'\s+', '', value)
+    if re.search(r'占位|请填|请补|TODO|TBD|^[(（【\[]?(填写|写明|写清|请说明|此处)', text, re.I):
+        return False
+    # 只剔除待办短语，保留同句中的临时取值、适用条件和改判动作。
+    text = re.sub(r'待填(?:写)?|待补(?:充)?(?:公示)?|待完善|待核验|暂缺', '', text)
+    if re.fullmatch(r'[（(【\[]?(?:暂无|待定|待确认|待核实|待公示|未提供|待查|未明确|未公示|待规划公示|待进一步核实)?'
+                    r'(?:相关|具体|详细|项目|规划|指标|后续)*(?:资料|数据|信息|说明|公示|内容|情况|条件|后确认|后补充|施工图)?[）)】\]。…]*', text):
+        return False
+    words = re.sub(r'[^\w]+', '', text).lower()
+    return (len(words) >= 4 and len(set(words)) >= 3 and re.search(r'[a-z一-龥]', words) is not None
+            and words not in {'暂未公示','暂无数据','暂无资料','待核实','待核验','有待确认','待规划公示','待进一步核实','null','none'}
+            and words not in LAYERS)
+
+
+def needs_full_site(card):
+    responsibilities = card.get('交付责任')
+    modules = card.get('需输出模块')
+    return ((isinstance(responsibilities, list) and '完整故事线' in responsibilities)
+            or (isinstance(modules, list) and '故事线' in modules))
+
+
+def check_site(site, full=True):
+    """同一份验算结果用于验收与汇报。未知量不按零计算。"""
+    errors, notices = [], []
+    result = {'理论计容': None, '偏差百分比': None, '分项合计': None, '已知分项合计': None, '失败': errors, '提示': notices}
+    if not isinstance(site, dict):
+        errors.append('项目本体缺失或不是对象')
+        result['状态'] = '未通过'
+        return result
+    data = site.get('指标底数')
+    if not isinstance(data, dict):
+        errors.append('项目本体缺少指标底数对象')
+        data = {}
+    values, unknown = {}, []
+    for key in INDICATORS:
+        x = data.get(key)
+        if key not in data:
+            errors.append('指标底数缺少' + key + '，未公示请显式填 null')
+        elif x is None:
+            unknown.append(key)
+        elif type(x) not in (float, int) or not Decimal(str(x)).is_finite() or x < 0:
+            errors.append(key + '须为非负有限数字或 null')
+        else:
+            values[key] = Decimal(str(x))
+    if unknown:
+        notices.append('待核验规划公示：' + '、'.join(unknown) + '，相关算式暂不能核全')
+    note = site.get('物理口径说明') or data.get('物理口径说明')
+    def discrepancy(message):
+        if substantive(note):
+            notices.append(message + '，请复核物理口径说明：' + note)
+        else:
+            errors.append(message + '，须核对规划公示或补充实质物理口径说明')
+
+    def number(x):
+        # 保证极大值也能以合法 JSON 输出。
+        return float(x) if x.adjusted() < 308 else str(x)
+
+    land, ratio, total, sale, relocation, public = (values.get(k) for k in INDICATORS)
+    if land is not None and ratio is not None:
+        expected = land * ratio
+        result['理论计容'] = number(expected)
+        if total and land and ratio:
+            delta = abs(expected - total)
+            pct = delta * 100 / total
+            result['偏差百分比'] = number(pct)
+            if delta > total * Decimal('0.05'):
+                discrepancy(f'用地面积×容积率为{expected}㎡，与计容总建面{total}㎡偏差{pct:.4f}%（超过5%）')
+    if any(x == 0 for x in (land, ratio, total)):
+        notices.append('用地面积、容积率或计容总建面为零，未作相对偏差判断，请核对规划公示')
+    # 已知面积是总和的下限，缺项不能抵消已经发生的超额。
+    known = [x for x in (sale, relocation, public) if x is not None]
+    parts = sum(known, Decimal('0'))
+    if known:
+        result['已知分项合计'] = number(parts)
+    if len(known) == 3:
+        result['分项合计'] = result['已知分项合计']
+    if total is not None:
+        if sale is not None and sale > total:
+            errors.append('商品可售建面超过计容总建面，口径说明不能豁免')
+        if (relocation is not None or public is not None) and parts > total * Decimal('1.05'):
+            discrepancy(f'已知分项合计{parts}㎡（已填{len(known)}/3项），超过计容总建面的105%')
+    if full:
+        layers = site.get('四层透视')
+        for key in LAYERS:
+            if not isinstance(layers, dict) or not substantive(layers.get(key)):
+                errors.append('四层透视·' + key + '须写具体事实或条件区间，不得留空或使用占位语')
+    result['状态'] = '未通过' if errors else ('待核验' if notices else '通过')
+    return result
+
 
 def audit(folder):
     folder=Path(folder)
@@ -53,6 +151,14 @@ def audit(folder):
     modes=card.get('需输出模块',[])
     if not isinstance(modes,list) or not modes or any(x not in {'市场','经营','价值','操盘','成品','故事线'} for x in modes):
         errors.append('需输出模块无效'); modes=[]
+    version = card.get('技能版本')
+    if version == '11.4':
+        full = needs_full_site(card)
+        if full or ('项目本体' in card and {'价值', '经营'}.intersection(modes)):
+            site = check_site(card.get('项目本体'), full)
+            sections['项目本体'] = site
+            errors.extend(site['失败'])
+            warnings.extend(site['提示'])
     ledger=read('证据台账.json')
     records=ledger.get('证据',[])
     if not isinstance(records,list) or not records:
@@ -180,12 +286,12 @@ def audit(folder):
         if qa.get('状态')=='通过' and any(x!='通过' for x in qa.get('逐项检查',{}).values()):
             errors.append('成品总状态通过但存在未通过的检查项')
         sections['成品']='核验文件与验收记录存在；视觉判断由记录责任人承担'
-    if card.get('技能版本') in {'11.2','11.3'}:
+    if version in ('11.2','11.3','11.4'):
         module('审查故事线成果').audit_outputs(folder,card,set(indexed),errors,warnings,sections)
     elif '故事线' in modes:
-        errors.append('故事线模块须使用技能版本11.2或11.3及对应交付责任')
+        errors.append('故事线模块须使用技能版本11.2、11.3或11.4及对应交付责任')
     review=card.get('策略复核',{})
-    if card.get('技能版本') in {'11.1','11.2','11.3'} and ({'价值','故事线','成品'} & set(modes)):
+    if version in ('11.1','11.2','11.3','11.4') and ({'价值','故事线','成品'} & set(modes)):
         expression=read('表达验收.json')
         require(expression,['稿件文件','SHA256','复核人','复核类型','内容去AI','文学表达','重点句','修改记录','复述记录'],'表达验收')
         p=folder/str(expression.get('稿件文件','__missing__'))
@@ -208,15 +314,34 @@ def audit(folder):
         sections['文学与去AI']= {'记录状态':'已读取','复核类型':expression.get('复核类型'),
                                 '边界':'脚本核稿件与复核记录，不检测作者身份或生成AI率；语感和版式由实际审阅判断'}
     sections['策略复核']=review or {'状态':'未完成'}
-    if review.get('状态')!='已复核': warnings.append('尚无完成的独立策略复核，不宣称市场或创意验收通过')
+    state = review.get('状态') if isinstance(review, dict) else None
+    if state == '已完成（作者自审）':
+        warnings.append('策略已完成作者自审，尚无独立复核，不能据此宣称市场或创意获认可')
+    elif state in ('已复核', '已完成（独立复核）'):
+        if review.get('复核类型') == '作者自审' or not all(
+                isinstance(review.get(k), str) and review[k].strip() for k in ('复核人','日期','意见')):
+            warnings.append('独立策略复核记录不完整或与作者自审冲突，请核对复核人、日期与意见')
+    else:
+        warnings.append('未记录已完成的策略复核，不能宣称独立复核通过')
     if not errors: warnings.append('机器通过只表示记录、引用与计算检查完成，不证明原文真实、市场效果、审美或发布许可')
     return {'版本':'11.0','机器检查':'未通过' if errors else '通过','失败':list(dict.fromkeys(errors)),
             '提示':list(dict.fromkeys(warnings)),'分项':sections}
 
 def main(argv=None):
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--目录',type=Path,default=Path('.'));p.add_argument('--输出',type=Path);p.add_argument('--项目名')
+    p.add_argument('--仅验本体', action='store_true', help='开工前只读决策卡，检查本体，不能代替最终验收')
     a=p.parse_args(argv)
-    try: result=audit(a.目录)
+    try:
+        if a.仅验本体:
+            card = json.loads((a.目录 / '项目决策卡.json').read_text(encoding='utf-8'))
+            if not isinstance(card, dict) or card.get('技能版本') != '11.4' or card.get('版本') != '11.0':
+                raise ValueError('本体预检需技能版本11.4、数据版本11.0的决策卡')
+            full = needs_full_site(card)
+            site = check_site(card.get('项目本体'), full)
+            result = {'范围': '仅验项目本体，未做最终交付验收', '机器检查': '未通过' if site['失败'] else '通过',
+                      '失败': site['失败'], '提示': site['提示'], '分项': {'项目本体': site}}
+        else:
+            result = audit(a.目录)
     except (ValueError,TypeError,KeyError,OSError) as exc:
         result={'机器检查':'未通过','失败':['输入结构异常：'+str(exc)]}
     text=json.dumps(result,ensure_ascii=False,indent=2,allow_nan=False)

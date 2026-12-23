@@ -99,7 +99,10 @@ def main():
     失败 = []
     for 名称, 参数 in 命令:
         print(f"\n===== {名称} =====")
-        r = subprocess.run([sys.executable, str(脚本 / 参数[0]), *参数[1:]], text=True)
+        目标脚本 = 脚本 / 参数[0]
+        if not 目标脚本.exists():
+            目标脚本 = 脚本 / "legacy" / 参数[0]
+        r = subprocess.run([sys.executable, str(目标脚本), *参数[1:]], text=True)
         if r.returncode != 0:
             失败.append(名称)
 

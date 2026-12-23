@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""11.2/11.3 交付、正文及引用关系；不代替论证、创意、事实或视觉判断。"""
+"""11.2–11.4 交付、正文及引用关系；不代替论证、创意、事实或视觉判断。"""
 from pathlib import Path
 import json
 import hashlib
@@ -94,7 +94,7 @@ def audit_outputs(folder,card,evidence_ids,errors,warnings,sections):
             if e.get('主题ID')!=selected:fail('传播延展未承接推荐主题')
             links(e,'价值ID',values,'传播延展');links(e,'证据ID',evidence_ids,'传播延展')
         sections['故事线']='主题选择、章节链、证明与传播引用已检查；主题质量和客户效果未自动判断'
-        if card.get('技能版本')=='11.3':
+        if card.get('技能版本') in ('11.3','11.4'):
             start_errors=len(errors)
             review=read('论证展开审阅.json')
             fields(review,['稿件文件','SHA256','复核人','复核类型'],'论证展开审阅')
@@ -165,8 +165,9 @@ def audit_outputs(folder,card,evidence_ids,errors,warnings,sections):
                 '状态':'未自动评定','记录复核人':review.get('复核人'),
                 '记录复核类型':review.get('复核类型'),'记录结论':dispositions,
                 '边界':'仅核正文和审阅记录关联；需按五项冷读实际判断，不以字数或字段齐全证明详实'}
-            warnings.append('11.3论证记录不等于内容深度合格；须检查正文中的解释、比较、取舍与创作')
-    if '图文提案' in responsibilities:
+            warnings.append(card['技能版本']+'论证记录不等于内容深度合格；须检查正文中的解释、比较、取舍与创作')
+    strict = card.get('技能版本') == '11.4'
+    if '图文提案' in responsibilities or (strict and '成品' in modes and (folder/'页面内容记录.json').exists()):
         qa=read('成品验收.json');content=read('页面内容记录.json')
         if content.get('成品SHA256')!=qa.get('SHA256') or not content.get('成品SHA256'):fail('页面内容记录未绑定当前成品')
         assets=index(rows(content,'素材','素材',False),'素材')
@@ -186,5 +187,21 @@ def audit_outputs(folder,card,evidence_ids,errors,warnings,sections):
             role=p.get('视觉责任')
             if role not in {'事实证据','关系解释','概念表达','文字决策'}:fail('页面视觉责任无效')
             linked=links(p,'素材ID',assets,'页面'+str(i),role!='文字决策')
-            if role=='事实证据' and linked and all(assets.get(a,{}).get('类型') in {'概念图','品牌素材'} for a in linked):fail('事实证据页仅有概念图或品牌素材')
+            materials = [assets[a] for a in linked if isinstance(a, str) and a in assets]
+            decorative = {'概念图', '品牌素材'}
+            has_fact = any(a.get('来源性质') == '项目事实' and a.get('类型') not in decorative
+                           for a in materials)
+            if role == '事实证据' and not has_fact:
+                msg = f'第{i}页事实证据须至少有一份非概念图、非品牌素材的项目事实'
+                if strict or (materials and all(a.get('类型') in decorative for a in materials)):
+                    fail(msg)
+                else:
+                    warnings.append(msg + '（旧版请人工复核）')
+            subject = re.sub(r'\s+', '', str(p.get('标题', '')) + '|' + str(p.get('图文作用', '')))
+            if re.search(r'(区位|位置|红线)(示意|关系|规划)?图|控规|竞品分布|交通路网|用地红线', subject) and not has_fact:
+                msg = f'第{i}页区位或规划图须绑定真实图源，不能缺图或用创意示意、概念图代替项目事实'
+                if strict:
+                    fail(msg)
+                else:
+                    warnings.append(msg + '（旧版请人工复核）')
         sections['图文内容']='页面内容、素材和当前成品关联已检查；实际显示、信息充分和审美需逐页复核'
