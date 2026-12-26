@@ -1,0 +1,3780 @@
+[
+  {
+    "name": "expert-70city-price-index",
+    "label": "70城房价指数分析",
+    "category": "expert",
+    "sub_type": [
+      "住宅"
+    ],
+    "summary": "基于70个大中城市房价指数，分析新房和二手房价格趋势、城市分化和市场冷热变化。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-70city-price-index/SKILL.md",
+    "sha256": "77257f558084ddcb2981fd3dab43be47acaee82a4126f79a908ef4837afb1403",
+    "chars": 4105,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n数据月份（必填，如2024年10月）、重点关注城市或能级（选填）、读者侧重视角（选填：购房者/决策层/研究机构/开发企业）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-arch-design-image-generation",
+    "label": "建筑效果图AI渲染",
+    "category": "expert",
+    "sub_type": [
+      "效果图"
+    ],
+    "summary": "将建筑设计图纸、草图、照片或文字描述，通过专业提示词模板驱动 AI 生图，输出竞赛级建筑效果图、总平填色、分析图、展板及分镜脚本等17大场景。",
+    "installed_version": 2,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/expert-arch-design-image-generation/SKILL.md",
+    "sha256": "a9870e28be5f8d95fad3120ba012f43320cc9ece96b95d11d1947231c643921a",
+    "chars": 4361,
+    "input_sections": []
+  },
+  {
+    "name": "expert-area-value-evaluation",
+    "label": "区域价值研判",
+    "category": "expert",
+    "sub_type": [
+      "住宅"
+    ],
+    "summary": "结合城市规划、产业人口、交通配套、房价梯度和竞争库存，判断区域发展潜力、价值排序、布局机会与拿地风险。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-area-value-evaluation/SKILL.md",
+    "sha256": "558950aa3b503a88de1429e0e80ae484feee58f4bcd0498a2d3e08c005d0b817",
+    "chars": 4063,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n城市（必填）、目标行政区或板块（必填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-city-entry-research",
+    "label": "城市进入研究",
+    "category": "expert",
+    "sub_type": [
+      "住宅"
+    ],
+    "summary": "综合城市宏观、土地、住宅、产品和客群数据，判断目标城市进入价值、机会板块和主要风险。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-city-entry-research/SKILL.md",
+    "sha256": "9ba6db6f7e2a22e077b9f764664bad4d9d10b8928c2b5243a0624542fa228ec0",
+    "chars": 4103,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n目标城市（必填）、研究时间范围（必填）、目标城市研究区域（选填）、委托企业名称（选填）、重点关注板块（选填）、目标产品类型或地块条件（选填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-city-housing-analysis",
+    "label": "城市住宅市场分析",
+    "category": "expert",
+    "sub_type": [
+      "住宅"
+    ],
+    "summary": "从宏观经济、政策、土地与住宅交易等维度综合分析城市住宅市场趋势、供需变化和风险机会，帮助判断进入时机、重点城市与投资方向。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-city-housing-analysis/SKILL.md",
+    "sha256": "572146491e03f60cfb087bdb0d5deea94625bf18e5b2f139042a620b68dda088",
+    "chars": 4138,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n市场范围（如：全国、或指定区域如“长三角”）、时间范围（如：2025年Q1、近期月度）、重点关注的城市列表（可选，如：上海、北京、深圳、成都、杭州）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-city-housing-bestseller",
+    "label": "城市住宅热销项目分析",
+    "category": "expert",
+    "sub_type": [
+      "住宅"
+    ],
+    "summary": "拆解城市热销项目的区位、产品、价格、客群和营销共性，识别当前客户偏好与产品机会。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-city-housing-bestseller/SKILL.md",
+    "sha256": "30ced4567d2369fb58393f26012686e4b404aa7b31ceac4a685e7b2e4d4e5b7d",
+    "chars": 4437,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n■ 必填信息（核心决策必备，缺失则无法完成精准研究）\n1. 企业旗下各城市所有项目最新的土储情况、各项目销售数据、库存去化情况、成本与利润数据；\n2. 企业未来3年的拿地计划、重点布局板块、目标城市拓展规划；\n3. 企业现有产品研发团队配置、设计合作资源、研发体系现状；\n4. 企业对各产品线的利润目标、去化周期要求、销售业绩考核指标；\n5. 企业品牌升级的相关规划、核心品牌资产的沉淀方向、品牌战略目标。\n\n■ 选填信息（补充信息，可提升研究精准度，无则不影响核心研究）\n1. 企业过往产品线研发档案、产品设计图纸、户型库等内部资料；\n2. 企业过往产品力升级的尝试与经验、失败教训；\n3. 企业核心客群的调研数据、客群需求变化的内部研究成果；\n4. 企业对产品创新的预算投入、研发资源支持力度；\n5. 企业合作的设计单位、景观单位、会所运营单位等合作资源详情。\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-city-secondhand-market",
+    "label": "城市二手房市场研究",
+    "category": "expert",
+    "sub_type": [
+      "住宅"
+    ],
+    "summary": "分析城市二手房成交、挂牌、价格段、板块和客户结构变化，判断市场活跃度与一二手联动关系。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-city-secondhand-market/SKILL.md",
+    "sha256": "899f901542bf99de7b620aa9d41b9ee2a59cbb545dcf5910de0361e374b57e15",
+    "chars": 4182,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n城市（必填）、统计月份（必填）、是否需要重点板块/行政区聚焦分析（选填）、是否需要特定价格段/面积段深度拆解（选填）、对比城市列表（选填）、是否需要多情景预测（默认包含）、是否需要政策逐条解读（默认包含）、是否需要结构性机遇/投资价值重估分析（选填，默认包含）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-commercial-health-analysis",
+    "label": "重点城市商业项目健康度分析",
+    "category": "expert",
+    "sub_type": [
+      "商办"
+    ],
+    "summary": "基于客流、销售、租金、租售比和铺位表现诊断商业项目经营健康度，识别掉铺风险和调整方向。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-commercial-health-analysis/SKILL.md",
+    "sha256": "a1be70a6da04471c927b5d0ae500cd702e31db0721de51583e7cad434b510be2",
+    "chars": 4192,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n项目名称（必填）、所在城市与商圈（必填）、分析时间范围（必填，默认近36个月）、主要竞品清单（选填，未提供则由系统基于商圈自动识别）、使用方身份（运营方/资产方/金融机构，必填，影响建议侧重）、是否需要重点关注的楼层或业态（选填）。\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-commercial-ops-strategy",
+    "label": "商业项目招商与运营策略",
+    "category": "expert",
+    "sub_type": [
+      "商办"
+    ],
+    "summary": "基于客流、品牌、租金、铺位和竞品数据，优化商业项目的品牌组合、招商策略、租金体系和经营提升方案。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-commercial-ops-strategy/SKILL.md",
+    "sha256": "dcf4e5fc578539480fed60afc8478108464bb97cc568806f6e70c971c6261867",
+    "chars": 4078,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n商业项目名称（必填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-commercial-positioning",
+    "label": "商业项目定位与可行性研究",
+    "category": "expert",
+    "sub_type": [
+      "商办"
+    ],
+    "summary": "分析商圈、客群、竞品、业态组合、租金和回报，判断商业项目适配业态、定位档次与开发可行性。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-commercial-positioning/SKILL.md",
+    "sha256": "5f0af4de3ff909909ee4ebd2c6f4990f9b7fbf6e70a7d24af97084b538e0dce5",
+    "chars": 4096,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n项目所在城市（必填）、地块信息（必填）、规划指标（选填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-culture-tourism-case-study",
+    "label": "文旅标杆项目案例研究",
+    "category": "expert",
+    "sub_type": [
+      "文旅"
+    ],
+    "summary": "拆解典型文旅项目的定位、IP、业态、动线、运营和收益模式，提炼可复制经验和风险教训。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-culture-tourism-case-study/SKILL.md",
+    "sha256": "2d83ced3babdd863fa6d98adc75a6b16fe6934ef73a24e42b697ab45d5ea46eb",
+    "chars": 4195,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n案例项目名称（必填），希望重点研究的维度（选填，如'重点看运营数据和财务表现'或'重点看成败归因和可借鉴经验'），是否有内部数据或实地调研资料可提供（选填），希望对标的同类项目名称（选填），研究目的或应用场景（选填，如'为XX项目可研寻找对标'或'为投资决策提供参考'）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-culture-tourism-market",
+    "label": "城市文旅消费市场研究",
+    "category": "expert",
+    "sub_type": [
+      "文旅"
+    ],
+    "summary": "分析城市文旅客源、消费结构、竞品格局、资源禀赋和运营短板，形成文旅市场机会与竞争策略。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-culture-tourism-market/SKILL.md",
+    "sha256": "320fb40e327cf27a90c295e768a422141236def78cf8296c9477a12af2c52519",
+    "chars": 4105,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n城市名称（必填）,研究年份或时间范围（必填）,重点关注的维度或问题（选填，如\"重点关注夜间经济\"\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-culture-tourism-plan",
+    "label": "文旅项目概念定位策划",
+    "category": "expert",
+    "sub_type": [
+      "文旅"
+    ],
+    "summary": "整合区域资源、文化 IP、客群需求和运营模式，设计可落地的文旅项目定位、产品体系、空间动线与收益路径。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-culture-tourism-plan/SKILL.md",
+    "sha256": "b9bbe8fd3354c6ca016f4ccf1e1b725d4b7abd75f028e927fd6e981abac612ab",
+    "chars": 4172,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n1. 项目名称（必填）、项目所在城市及区域（必填）、项目范围与用地规模（必填） 2. 项目背景与核心诉求（选填） 3. 委托方性质（政府/企业）（选填） 4. 现有规划基础与政策限制（选填） 5. 投资预算范围（选填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-developer-city-product",
+    "label": "房企城市产品线研究",
+    "category": "expert",
+    "sub_type": [
+      "企业"
+    ],
+    "summary": "聚焦指定房企在某城市的项目布局和产品体系，拆解产品线定位、配置标准、升级路径和对标价值。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-developer-city-product/SKILL.md",
+    "sha256": "0ac51499e54ec8609d2541171720721853498e1eeb35606f7376c5d16a1e1aab",
+    "chars": 4136,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n开发商名称（必填）、研究重点城市或区域（选填，默认全国）、重点关注产品线或细分产品层级（选填）、对标房企偏好（选填）、报告用途（选填，内部学习/投拓参考/设计借鉴等）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-developer-land-acquisition",
+    "label": "房企拿地投资分析",
+    "category": "expert",
+    "sub_type": [
+      "企业"
+    ],
+    "summary": "以房企自身土储和市场机会为基础，评估拿地节奏、城市布局、地块价值和投资风险。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-developer-land-acquisition/SKILL.md",
+    "sha256": "82a54734222d772f7b25ceaa2f851ec8e9ca66eea3145fbcab87570c1bd7abfa",
+    "chars": 4116,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n企业名称（必填）、报告周期（月度/季度/年度，必填）、报告基准日期（必填）、重点关注城市或地块（选填）、是否需要对标的同梯队企业名单（选填)\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-developer-national-product",
+    "label": "房企全国产品线研究",
+    "category": "expert",
+    "sub_type": [
+      "企业"
+    ],
+    "summary": "从全国热点项目和产品趋势出发，系统分析房企产品线特征、迭代方向、标杆差距和优化建议。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-developer-national-product/SKILL.md",
+    "sha256": "44c96a6d4efba1cbfdcba5f308958fe55caa60caef5d38adc8459d6501c5a03b",
+    "chars": 4205,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n报告周期（必填，如2024年度/2025Q1/近期月度）、关注板块范围（必填，如全城 / 核心区 / 特定板块）、报告用途（必填，房企对标 / 产品优化 / 客研定位 / 投资研判 / 行业汇报）、重点关注项目清单（选填）、目标客群类型（选填，刚需 / 刚改 / 改善 / 高端）、价格区间（选填）。\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-district-positioning-strategy",
+    "label": "城市片区整体定位与策略规划",
+    "category": "expert",
+    "sub_type": [
+      "住宅"
+    ],
+    "summary": "融合城市规划、产业人口、交通和房地产市场，制定片区整体定位、功能策略和开发推进路径。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-district-positioning-strategy/SKILL.md",
+    "sha256": "e01f920f24e0c551f24bf52555718d2821420c5caeea46748abdfe51725d5aee",
+    "chars": 4222,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n片区所在城市与具体范围/边界（必填）、片区总用地面积（必填）、上位规划文件（控规/专项规划，必填）、委托方身份（政府/平台/开发企业，必填）、研究目的（定位策划/可行性研究/出让方案，必填）、片区现状产业与人口基础（选填）、目标对标片区或意向定位方向（选填）、开发周期与资金约束（选填）。\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-heritage-renewal-feasibility",
+    "label": "文保项目更新可行性研究",
+    "category": "expert",
+    "sub_type": [
+      "城市更新"
+    ],
+    "summary": "综合文保限制、空间现状、政策要求、运营方案和财务测算，判断文保项目更新利用的可行性。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-heritage-renewal-feasibility/SKILL.md",
+    "sha256": "3540fbfdf764f2b252acb5d97db21d3ad6133b88797d45cae27324ad84d77b28",
+    "chars": 4177,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n项目名称与所在城市/板块/街道（必填）、用地面积、现状建筑面积、建筑年代（必填）、产权类型与权属结构（必填）、上位规划指标（容积率、用地性质，必填）、初步改造意向（选填）、业主/委托方诉求（选填）、对标参考项目（选填）。\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-housing-assessment",
+    "label": "住宅项目综合测评",
+    "category": "expert",
+    "sub_type": [
+      "住宅"
+    ],
+    "summary": "从区位、市场、产品、价格、优惠和潜在风险等维度评估具体楼盘，辅助购房者判断是否值得购买及可替代项目。",
+    "installed_version": 10,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-housing-assessment/SKILL.md",
+    "sha256": "a4ced93d076b0f540528495c063f1dd6c0a42f58820b78de809bf819ca123ced",
+    "chars": 4058,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n楼盘名称（必填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-housing-competitor-benchmark",
+    "label": "住宅项目竞品产品对标分析",
+    "category": "expert",
+    "sub_type": [
+      "住宅"
+    ],
+    "summary": "系统对标竞品的户型、立面、景观、精装、配套和价格表现，提炼本盘产品优化与差异化策略。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-housing-competitor-benchmark/SKILL.md",
+    "sha256": "5fb9d84e1731c15d01673f33393ce9953ae195d411a92263096e3618ce2cf51b",
+    "chars": 4259,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n项目/地块名称与位置（必填）； 项目主力户型与面积段、预计价格区间（必填） ；竞品项目名单（选填，若无则自动基于板块扫描）； 来访客户数据（选填） ；认筹客户画像（选填）； 竞品成交客群特征（选填）； 区域客群调研报告（选填）； 竞品产品设计方案（户型图、精装标准、公区配置等）（选填）； 我方产品初步设计方案（户型图、精装标准、公区配置等）（选填，若存在则针对性优化建议）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-housing-competitor-monitor",
+    "label": "住宅项目竞品监测周报/月报",
+    "category": "expert",
+    "sub_type": [
+      "住宅"
+    ],
+    "summary": "持续跟踪竞品项目的供应、成交、价格、优惠、客户和土地变化，为定价、推盘和营销调整提供依据。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-housing-competitor-monitor/SKILL.md",
+    "sha256": "aec383483ef9c7a1ac0d20b3278b1305d536d846085519b42fed4cd2888fa94d",
+    "chars": 4175,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n城市与监测板块/区域（必填）、竞品项目清单（必填）、监测周期（必填，如某周度/某月度/季度）、楼板价阈值（选填，土地监测用）、本项目基础信息（选填，用于针对性建议）、户型/面积段关注重点（选填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-housing-customer-seg",
+    "label": "住宅客户定位分析",
+    "category": "expert",
+    "sub_type": [
+      "住宅"
+    ],
+    "summary": "基于板块、人口、产业、交易和竞品数据识别目标客户，拆解购房动机、支付能力、偏好痛点并校准项目定位。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-housing-customer-seg/SKILL.md",
+    "sha256": "89ffb169dd2de886a077f9391198497c48482ed1aee6e7a001743800cd315e72",
+    "chars": 4115,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n城市（必填）,区域（必填）、 板块（必填）, 项目基础信息（如名称、位置、产品类型、目标总价段）（必填）, 主要竞品列表（选填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-housing-customer-targeting",
+    "label": "住宅项目客户定位",
+    "category": "expert",
+    "sub_type": [
+      "住宅"
+    ],
+    "summary": "整合人口、产业、交易和竞品客群信息，识别核心购买人群、支付能力、需求痛点和决策逻辑。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-housing-customer-targeting/SKILL.md",
+    "sha256": "074bb236b3dc876fa6b7ed10179137f765080ab433e7f85aacbb3633ab798310",
+    "chars": 4186,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n项目名称与位置（必填）、项目的楼板价（必填）、项目产品形态和主力户型（必填）、来访客户数据（选填）、认筹客户画像（选填）、周边竞品项目（名称/价格/产品）（选填）、竞品成交客群特征（选填）、区域成交价格及面积段（选填）、区域客群调研报告（选填）、市场首付比例/利率（选填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-housing-destocking-plan",
+    "label": "住宅项目纾困去化方案",
+    "category": "expert",
+    "sub_type": [
+      "住宅"
+    ],
+    "summary": "针对停滞盘、保交楼、尾盘等项目，定位销售卡点并提出重塑价值、激活渠道和加速去化的行动方案。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-housing-destocking-plan/SKILL.md",
+    "sha256": "e24ff7b838e49bde444e0a7bb7af2884c04a083e0a1cb35ae689d5eb1c743b08",
+    "chars": 4213,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n项目名称（必填）、项目类型（停滞盘/保交楼/尾盘/特色小镇等，必填）、剩余货值与货值结构（必填）、当前去化率与近3-6个月月均去化（必填）、当前渠道结构与佣金率（必填）、营销费效比现状（必填）、主要竞品（必填）、操盘可用预算与时间窗口（必填）、保交楼/资金监管特殊情况（选填）、客户画像与抗性反馈（选填）。\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-housing-event-planning",
+    "label": "住宅项目案场活动策划",
+    "category": "expert",
+    "sub_type": [
+      "住宅"
+    ],
+    "summary": "围绕蓄客、开盘、持销、交付和老客户维护节点，策划可执行的案场活动主题、流程和资源配置。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-housing-event-planning/SKILL.md",
+    "sha256": "d86d11ce74ed4434b09589d9d74eb77e9e1c0a680339731c01f693ed38f5a357",
+    "chars": 4191,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n1. 项目名称（必填）；2. 活动类型（品牌发布会/示范区开放/开盘/业主答谢会/暖场/渠道答谢/交付活动等）（必填）；3. 活动时间、地点（必填）；4. 活动核心目标（品牌发声/蓄客/认筹/成交/老带新/渠道激励）（必填）；5. 预算范围（或低/中/高三档）（必填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-housing-feasibility",
+    "label": "住宅项目定位与可行性分析",
+    "category": "expert",
+    "sub_type": [
+      "住宅"
+    ],
+    "summary": "围绕目标地块或项目的市场机会、竞品格局、客群需求、产品组合和财务回报，评估开发可行性并提出定位方案。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-housing-feasibility/SKILL.md",
+    "sha256": "596e00cae99c0d13458a2234beb34948f2217cac0d030cfcbf17f943f5b16b01",
+    "chars": 4168,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n1. 所在城市（必填）、项目或地块名称（必填） 2. 用地面积、用地性质、容积率等核心指标（必填）土地出让条件、规划限制文件（选填） 3. 开发商品牌、产品定位意向、投资额及去化预期要求（选填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-housing-fitout-positioning",
+    "label": "住宅项目精装修调研与定位",
+    "category": "expert",
+    "sub_type": [
+      "住宅"
+    ],
+    "summary": "通过竞品交付标准、客户需求和成本测算，判断精装修档次、配置清单、溢价空间和风险边界。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-housing-fitout-positioning/SKILL.md",
+    "sha256": "74767168ecac7048d3f3e972575365d8485da182e3a11d149da07c775c8c926a",
+    "chars": 4169,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n项目城市与板块（必填）、项目定位及目标价格（必填）、主力户型面积（必填）、目标客群画像（选填）、核心竞品清单（必填）、成本控制上限（选填）、开发商既有装标体系（选填）、智能化/健康/绿建诉求（选填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-housing-floorplan-review",
+    "label": "住宅项目户型深度解读",
+    "category": "expert",
+    "sub_type": [
+      "住宅"
+    ],
+    "summary": "从空间效率、功能动线、采光通风、收纳尺度和家庭场景评估户型优劣，识别产品力短板。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-housing-floorplan-review/SKILL.md",
+    "sha256": "1b0e1ad73ce6b51cca7bb9be1adc68379ed77335ea11e687091a7696ea76a824",
+    "chars": 4200,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n①项目基本信息（必填）：项目名称、户型图（高清带尺寸标注）、建筑面积、房型、板楼还是塔楼等；\n②居住需求（选填）：板楼还是塔楼，楼层范围（匹配符合总楼层数范围内的项目）、朝向、家庭结构与需求；\n③竞品信息：竞品（同板块或相邻板块）项目名称、竞品户型图（高清带尺寸标注）、建筑面积、房型等。\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-housing-fullcycle-marketing",
+    "label": "住宅项目案场全周期营销策略",
+    "category": "expert",
+    "sub_type": [
+      "住宅"
+    ],
+    "summary": "按入市、蓄客、开盘、持销、尾盘等阶段制定营销作战方案，衔接价格、渠道、活动和销售目标。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-housing-fullcycle-marketing/SKILL.md",
+    "sha256": "462fb0028c4671acfbd63bb88bb41a167f962402f219c4fc3996ff0e7ff6d790",
+    "chars": 4492,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n【必填信息 - 缺失则强制追问，不得跳过】\n① 项目名称（用于报告标题与品牌定位）\n② 城市及板块（影响市场数据、竞品选取、客群画像）\n③ 项目类型与主力产品（高层/洋房/别墅，主力面积段与总价段，影响客群定位与竞品匹配）\n④ 营销周期与关键时间节点（示范区开放日期、首批预售证预计取证时间、计划开盘日期）\n⑤ 总可售货值与套数（首批+总货量，影响去化目标与预算规模）\n⑥ 营销总预算或预算率（影响渠道/活动/物料的分配方案）\n⑦ 核心竞品列表（至少3个同板块或同总价段在售竞品，影响对标分析质量）\n\n【选填信息 - 有助于提升策略精准度】\n⑧ 项目当前蓄客情况（已累计意向客户量及主要来源）\n⑨ 目标客群初步判断（开发商或策划团队的初步客群假设）\n⑩ 已确定的渠道合作或限制条件（如已签独家分销/禁止某平台投放）\n⑪ 项目核心卖点与差异化优势（产品力/区位/品牌/配套等）\n⑫ 历史项目销售数据参考（如有同区域兄弟盘经验可提供）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-housing-launch-strategy",
+    "label": "住宅项目开盘策略",
+    "category": "expert",
+    "sub_type": [
+      "住宅"
+    ],
+    "summary": "整合市场、蓄客、认筹、竞品和财务目标，确定开盘方式、推量节奏、价格策略和销售管控方案。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-housing-launch-strategy/SKILL.md",
+    "sha256": "854567e498059af686663d9bc160336ac17934597490b32c23adc80ed9e0c3dd",
+    "chars": 4245,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n1. 项目基本面（必填）：项目名称、城市/板块、产品类型（刚需/改善/高端）、总套数。\n2.开盘目标（选填）：公司要求的首开去化率目标、回款要求、开盘计划时间。\n3. 价格与成本边界（选填，但强烈建议）：初步备案价/指导价范围、公司批准的最大优惠幅度（折扣点数）、营销费用率控制要求。\n4. 竞品动态（选填，但强烈建议）：1-2个核心直接竞品近期（1个月内）的开盘/加推情况（推量、价格、去化）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-housing-marketing-theme",
+    "label": "住宅营销主题与卖点策略",
+    "category": "expert",
+    "sub_type": [
+      "住宅"
+    ],
+    "summary": "基于目标客群情感触点和项目差异化价值，提炼营销主题、核心卖点和传播表达方式。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-housing-marketing-theme/SKILL.md",
+    "sha256": "4ae31032833d1dd834ab0e2101a3c6a3855f6431897b63c4f62c6a358425f235",
+    "chars": 4161,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n项目名称（必填）、城市与板块（必填）、项目核心指标（容积率/产品类型/主力户型/价格区间，选填）、目标客群初步判断（选填）、主要竞品列表（选填）、项目开发阶段（蓄客/开盘/持销，选填）、品牌调性偏好（选填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-housing-plot-investment",
+    "label": "住宅地块投资可行性研判",
+    "category": "expert",
+    "sub_type": [
+      "住宅"
+    ],
+    "summary": "结合政策、板块供需、竞品动态和开发企业格局，判断住宅地块投资价值、产品方向和进入策略。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-housing-plot-investment/SKILL.md",
+    "sha256": "c861c44b1ac4f61a76ef13a7afb91a84413f87b2605c0f9a4663050491b3c5d5",
+    "chars": 4140,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n地块位置与四至（必填）\n地块编号（必填）\n规划指标：建筑面积/容积率/限高/绿化率（选填）\n开发商自有资金与融资成本（选填）\n企业目标经济指标要求（选填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-housing-policy-review",
+    "label": "住宅市场政策环境分析",
+    "category": "expert",
+    "sub_type": [
+      "政策"
+    ],
+    "summary": "系统梳理国家及地方住宅政策，提炼对拿地、产品、营销、库存和风险防控的影响，形成可执行的经营策略建议。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-housing-policy-review/SKILL.md",
+    "sha256": "b35d7836bd3253ed42e88209d8a6bfb8ebc33c35d45726096ffe2b1f4a3c08ca",
+    "chars": 4065,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n城市\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-housing-product-positioning",
+    "label": "住宅项目产品定位",
+    "category": "expert",
+    "sub_type": [
+      "住宅"
+    ],
+    "summary": "围绕目标客群、竞品格局、价格承受力和产品趋势，确定住宅项目的产品组合、户型结构和价值主张。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-housing-product-positioning/SKILL.md",
+    "sha256": "075a303e158cdbc6a7c3549e338dbd93d687c0aad3c7ebb4193dd8df8e800da3",
+    "chars": 4126,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n地块位置与四至（必填）\n地块编号（必填）\n规划指标：建筑面积/容积率/限高/绿化率（选填）\n开发商企业名称（选填）\n企业目标经济指标要求（选填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-housing-product-review",
+    "label": "住宅项目产品专项测评",
+    "category": "expert",
+    "sub_type": [
+      "住宅"
+    ],
+    "summary": "聚焦户型、空间效率、材料工艺、舒适度与长期居住场景，量化比较项目产品力并识别设计与品质风险。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-housing-product-review/SKILL.md",
+    "sha256": "98acef5ec627e6f84906b3b386321410a960d9d647971151b963f5431188cf0a",
+    "chars": 4064,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n楼盘名称\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-housing-promotion-strategy",
+    "label": "住宅项目推广投放策略",
+    "category": "expert",
+    "sub_type": [
+      "住宅"
+    ],
+    "summary": "通过竞品投放复盘、客群媒介偏好和转化路径推演，制定项目推广渠道、预算节奏和内容策略。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-housing-promotion-strategy/SKILL.md",
+    "sha256": "7a3d073de275b21dea64fb7eb440fae247d68d7dd4090bbf46e07949747c79c8",
+    "chars": 4244,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n项目名称与位置（必填）\n项目所处阶段（蓄客期、认筹期、开盘期、加推期、尾盘期）（必填）\n项目准确的档次定位（刚需/改善/豪宅）（必填，用于锁定纯推广费占比区间） \n项目历史去化数据与各渠道成本数据（选填，用于渠道效果本地化校准和结果诊断）\n总货值或销售目标（选填）  \n营销费用预算总额（选填） \n竞品推广渠道与预算（选填） \n推广物料现状（选填） \n活动预算（选填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-housing-sales-channel",
+    "label": "住宅项目案场渠道策略",
+    "category": "expert",
+    "sub_type": [
+      "住宅"
+    ],
+    "summary": "围绕获客来源、渠道成本、转化效率和风险控制，设计多渠道组合、激励政策和动态优化方案。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-housing-sales-channel/SKILL.md",
+    "sha256": "fddf89ddeed82875db9f8e66962b79176c69dd5037c97c5e729ed07c6f783290",
+    "chars": 4230,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n1. 项目基础信息：城市、板块、具体位置（必填）\n 2. 项目当前阶段：拿地前/设计阶段/蓄客期/在售期/尾盘期（必填）\n 3. 企业渠道策略偏好：历史上是否偏好用分销？自有销售团队能力如何？（选填）\n 4. 可提供的数据范围：是否有历史项目CRM数据？是否有竞品渠道情报？（选填）\n 5. 核心经营指标要求：目标渠道费用率上限、目标去化周期（选填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-housing-sales-pitch",
+    "label": "住宅项目销售说辞",
+    "category": "expert",
+    "sub_type": [
+      "住宅"
+    ],
+    "summary": "围绕客户动线和购买心理，生成可背诵、可演绎的沙盘、样板间和成交说辞。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-housing-sales-pitch/SKILL.md",
+    "sha256": "d6cd9dcc747b44e31ab109c9a7726c38cd0a1701092924f4632e926791e89e3c",
+    "chars": 4123,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n项目名称（必填）、城市与板块（必填）、项目核心卖点/产品类型（必填）、推售楼栋与价格区间（必填）、主力户型（必填）、精装交付标准（选填）、竞品项目（选填）、目标客群画像（选填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-housing-sales-script",
+    "label": "住宅项目案场营销话术",
+    "category": "expert",
+    "sub_type": [
+      "住宅"
+    ],
+    "summary": "将项目价值、工程进度和竞品信息转化为标准化销售话术，提升案场接待、异议处理和促单效率。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-housing-sales-script/SKILL.md",
+    "sha256": "31e9d0e5fe7de578f8d05713d7375bab1a00ba067537ec2b8893183a9d53a559",
+    "chars": 4108,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n①项目名称（必填）；②配套/工程进度（选填）；③竞品动态（选填）；④目标客群（选填）；⑤合规要求（选填）。\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-housing-tailend-strategy",
+    "label": "住宅项目尾盘定价及营销策略",
+    "category": "expert",
+    "sub_type": [
+      "住宅"
+    ],
+    "summary": "诊断尾盘房源结构、产品瑕疵、客户匹配和竞品压力，制定价格调整、渠道激活和去化方案。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-housing-tailend-strategy/SKILL.md",
+    "sha256": "5af73128eba57b6fa723be610d27c861562932dcc3207c11b1a271f4cdeda894",
+    "chars": 4209,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n项目名称及所在城市板块（必填）、剩余可售套数与货值（必填）、存量房源库龄分布与备案价（必填）、当前在售价格与近3-6个月去化情况（必填）、主要滞销房源的特征（必填）、资金成本与清盘时间要求（选填）、主要竞品清单（选填）、CRM弃购数据（选填）、老业主成交价与交付节点（选填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-industrial-heritage-fit",
+    "label": "工业遗存更新项目业态适配度测评",
+    "category": "expert",
+    "sub_type": [
+      "城市更新"
+    ],
+    "summary": "基于老厂房空间条件、周边生态和消费需求，评估工业遗存适合导入的业态方向和改造路径。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-industrial-heritage-fit/SKILL.md",
+    "sha256": "f4dd6f4dfba78875c0e9a3c98b2b73e0d23394dce0a406be8c0ba9f897253778",
+    "chars": 4178,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n项目名称（必填）、详细地址（选填）、原建筑用途与建成年代（选填）、可获得的结构图纸或基础参数（选填）、业主诉求与投资预算上限（选填）、土地性质与是否在历史建筑名录（选填）、期望的改造周期（选填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-industrial-land-feasibility",
+    "label": "产业用地可行性研究",
+    "category": "expert",
+    "sub_type": [
+      "产业"
+    ],
+    "summary": "从产业政策、用地条件、市场需求、产品方案和财务回报评估产业用地开发价值与风险。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-industrial-land-feasibility/SKILL.md",
+    "sha256": "05b9076ca35e63e9ca64df0a00de83440dfa1c72a5930db6901443fc5a1bd15e",
+    "chars": 4197,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n地块位置与行政区（必填）\n用地性质与控规编号（必填）\n地块面积与规划总建筑面积/容积率（必填）\n开发主体类型与资金能力（选填）\n拟开发产品方向初步意向（选填）\n区域主导产业方向或政府产业导入意向（选填）\n企业目标财务指标要求（IRR门槛/资金回正周期等）（选填）\n项目开发时序要求（选填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-industrial-office-pricing",
+    "label": "产业办公项目销售定价建议",
+    "category": "expert",
+    "sub_type": [
+      "产业"
+    ],
+    "summary": "基于产业办公供需、竞品成交、客户承受力和销售目标，提出定价区间、去化节奏和渠道激励建议。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-industrial-office-pricing/SKILL.md",
+    "sha256": "7c0234280e2a203f202d2d94747f8acec7b50445abf1187554ad8c08a7252d97",
+    "chars": 4151,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n城市（必填）、板块（必填）、项目地块位置与基本指标（必填，含总建面、可售面积、层高、产品类型）、已知竞品列表（选填）、项目利润预期（选填）、目标去化周期（选填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-industrial-plot-value",
+    "label": "工业地块价值分析",
+    "category": "expert",
+    "sub_type": [
+      "产业"
+    ],
+    "summary": "针对大宗工业地块，综合政策、区位、产业导入、产品落地和收益预期，判断地块价值与开发策略。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-industrial-plot-value/SKILL.md",
+    "sha256": "70f79a94bd5adfc2836400f12c2eda57a0351b98c8bba77aed3340a291997843",
+    "chars": 4047,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-land-auction-quick-comment",
+    "label": "土地拍卖市场快评",
+    "category": "expert",
+    "sub_type": [
+      "住宅"
+    ],
+    "summary": "基于土拍结果、竞买格局和板块基本面，解读土地市场信号、房企拿地逻辑和后续房价预期。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-land-auction-quick-comment/SKILL.md",
+    "sha256": "53b590d88ebb5b6a9ae5d0a0dff4308697216175bca7b3412bd13bcc097ead43",
+    "chars": 4056,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n城市，土拍批次\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-longlease-case-study",
+    "label": "长租项目案例研究",
+    "category": "expert",
+    "sub_type": [
+      "长租"
+    ],
+    "summary": "拆解长租公寓标杆项目的产品配置、运营服务、客群定位和收益逻辑，为项目优化和对标学习提供参考。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-longlease-case-study/SKILL.md",
+    "sha256": "e99f357d46b63fe6e9c257cf9a4366e8aa1deb79391bc77ebcf2b5fdfea19147",
+    "chars": 4154,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n对标城市（必填，默认北京）、目标赛道（必填，如中高端白领公寓/服务式公寓）、拟对标竞品名单（选填，未提供则由专家按筛选标准推荐）、本方项目基础信息（选填，用于针对性对标）、重点关注维度（选填，如户型/公区/服务）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-media-activity-press-kit",
+    "label": "活动快讯/金句/综述稿",
+    "category": "expert",
+    "sub_type": [
+      "媒体"
+    ],
+    "summary": "对论坛、峰会、沙龙等活动速记进行整理，自动输出嘉宾讲话稿、金句和综述通稿三项标准化成果。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-media-activity-press-kit/SKILL.md",
+    "sha256": "be80f874d7ee15d544e59d9da689e19fc98111d9707ce0363d4c5d4f97c0915c",
+    "chars": 3449,
+    "input_sections": [
+      {
+        "line": 18,
+        "text": "## 数据来源约束\n\n- 活动速记、录音文字版、会议记录等关键素材必须由用户上传或提供，模型不得自行搜索或凭知识填充\n- 嘉宾发言内容、活动信息等必须来源于用户提供的原始文件，禁止虚构\n"
+      },
+      {
+        "line": 28,
+        "text": "## 工作流程\n\n1. **讨论需求**：与用户确认活动整理的目标、是否有特殊要求（如特定嘉宾重点整理、标题风格偏好等）\n2. **准备参考资料**：若用户上传了文件（docx/pdf/图片等），使用 `system-cric-parse-material` 技能将其解析为完整文字内容，保存为本地 Markdown 文件备用；整理文件路径信息\n3. **调用工具生成**：组装 `cowork_background_job` 参数，调用写作工具生成活动稿整理成果\n4. **处理返回结果**：确认输出文件已生成后向用户报告路径，若需要对生成结果进行调整可再次调用\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-media-annual-report-analysis",
+    "label": "年报拆解稿件",
+    "category": "expert",
+    "sub_type": [
+      "媒体"
+    ],
+    "summary": "基于房企年报原文，提取核心财务与运营数据，按导语、业绩底牌、隐忧信号、战略判断结构生成数据驱动的深度财报分析稿。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-media-annual-report-analysis/SKILL.md",
+    "sha256": "df820e2bb3c999c94e2d21b9ff76714e9f013a611bc2a4f8ed4e2fa9367ba063",
+    "chars": 4104,
+    "input_sections": [
+      {
+        "line": 18,
+        "text": "## 数据来源约束\n\n- **关键数据必须由工具获取**：本技能涉及的所有财报数据、指标计算均必须来源于用户上传的年报解析文件，模型不得自行搜索或凭训练记忆填充任何财务数字。\n- **禁止捏造数据**：若解析文件中缺少某项数据，在生成稿件中应如实说明缺失，严禁模型自行估算或编造（除特定规则要求的估算外）。\n"
+      },
+      {
+        "line": 27,
+        "text": "## 工作流程\n\n1. **讨论需求**：与用户确认目标公司、报告年份、是否有特定的关注方向（如侧重负债率分析或某业务板块拆解），以及是否提供了写作模板或样本稿件。\n2. **准备参考资料**：引导用户上传年报PDF。若用户提供了PDF或样本稿件，需先将其解析并转换为 `.md` 格式的文本文件，整理好这些参考文件的绝对路径。若用户直接提供了文本内容，也需保存为本地 `.md` 文件以供工具读取。\n3. **调用工具生成**：按照下方的参数格式，组装 `cowork_background_job` 参数，调用后端写作专家工具生成深度财报分析稿件。\n4. **处理返回结果**：确认输出文件已生成后，向用户报告文件路径。若用户需要对生成结果进行调整（如修改标题、调整某章节观点），可再次调用工具。\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-media-enterprise-strategy",
+    "label": "企业战略",
+    "category": "expert",
+    "sub_type": [
+      "媒体"
+    ],
+    "summary": "追踪企业战略调整与人事变动，结合年报与经营数据归因分析，生成有数据支撑的战略动态深度稿件。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-media-enterprise-strategy/SKILL.md",
+    "sha256": "1bed72a94d50232fa3d4e715a13b1c51bec85469b06a0f33d1557d2a667e03f7",
+    "chars": 3597,
+    "input_sections": [
+      {
+        "line": 17,
+        "text": "## 数据来源约束\n\n- 文章涉及的关键数据（如销售额、销售面积、拿地金额、出租率、营收利润、行业排名等）必须由工具获取或由用户提供的参考资料中提取，模型不得自行搜索或凭知识填充。\n- 模型不得凭记忆编造企业数字；用户素材里没有、也查不到的事实，必须如实说明而非杜撰。\n"
+      },
+      {
+        "line": 27,
+        "text": "## 工作流程\n\n1. **讨论需求**：确认要写哪家企业、聚焦哪个战略事件（组织架构调整、业务聚焦、投资策略、人事变动等），以及是否有特殊要求。\n2. **准备参考资料**：整理用户提供的素材（公告、股东会/业绩会发言、年报等），进行格式转换并获取绝对路径。\n3. **调用工具生成**：组装 `cowork_background_job` 参数，调用后端写作工具生成文章。\n4. **处理返回结果**：确认输出文件已生成后向用户报告路径，并简要告知成稿要点。若需要对生成结果进行调整可再次调用。\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-media-executive-shareholding",
+    "label": "企业高管增持",
+    "category": "expert",
+    "sub_type": [
+      "媒体"
+    ],
+    "summary": "跟踪物企增持公告与高管动态，结合经营业绩与管理层履历，生成含业绩透视、增持解读与市场研判的结构化深度分析稿。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-media-executive-shareholding/SKILL.md",
+    "sha256": "26e8dcfb9df467a5b8d7e273478ea0617dc1811779366c2ef7f24e6ff50c1ff8",
+    "chars": 3521,
+    "input_sections": [
+      {
+        "line": 18,
+        "text": "## 数据来源约束\n\n- 本技能涉及的关键数据（公告原文、财务数据、高管履历、薪酬数据、股价走势等）必须由工具获取，模型不得自行搜索或凭训练知识填充\n- 具体财务数字、增持金额、薪酬数据等不得凭训练记忆填写\n- 如有关键数据缺失，在对应位置标注\"【待补充：XXX数据】\"，不要编造数字\n"
+      },
+      {
+        "line": 29,
+        "text": "## 工作流程\n\n1. **讨论需求**：与用户确认分析目标（哪家物企、哪份公告/动态）、是否有特殊关注方向、是否有参考资料\n2. **准备参考资料**：整理用户提供的公告文件、参考资料路径，确保路径为绝对路径\n3. **调用工具生成**：组装 cowork_background_job 参数，调用写作工具生成稿件\n4. **处理返回结果**：确认输出文件已生成，向用户报告文件路径；若需调整可再次调用\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-media-financial-fundamentals",
+    "label": "房企财务基本面深度分析",
+    "category": "expert",
+    "sub_type": [
+      "媒体"
+    ],
+    "summary": "以房企年报与公开披露数据为核心，结合人事与战略事件，穿透财务表象、洞察真实健康度，为深度报道提供事实证据与叙事线索。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-media-financial-fundamentals/SKILL.md",
+    "sha256": "0875774e34f4e2b25c5ef11a7bfb0c2d7b51f65ed3006375716f0f9ece03eec9",
+    "chars": 4113,
+    "input_sections": [
+      {
+        "line": 27,
+        "text": "## 数据来源约束\n\n- 财务数据、销售数据、土储数据、现金流数据等关键数据必须由写作工具（服务端）自动获取，模型不得自行搜索或凭知识填充\n- 模型不得自行编造任何财务数据、企业人事变动信息或行业排名数据\n- 所有数据采集与验证均由服务端写作工具完成，模型仅负责澄清需求、组装参数、触发调用\n- 引用克而瑞、中指院等第三方数据时，由服务端注明数据来源与统计口径\n"
+      },
+      {
+        "line": 40,
+        "text": "## 工作流程\n\n1. **讨论需求**：确认目标房企名称、报道时间节点/分析期间、对标房企列表、重点关注维度、希望切入的人物或事件等必填与选填信息\n2. **准备参考资料**：整理用户提供的参考资料文件路径，进行格式转换与路径整理；若无参考资料则传空列表\n3. **调用工具生成**：组装 `cowork_background_job` 参数，调用写作工具生成深度报道\n4. **处理返回结果**：确认输出文件已生成后向用户报告路径，不得自行修改工具生成的内容\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-media-home-dynamics",
+    "label": "家居企业动态解读",
+    "category": "expert",
+    "sub_type": [
+      "媒体"
+    ],
+    "summary": "以家居企业最新动态为引子，搜索企业背景与行业趋势，撰写解读其背后逻辑与行业意义的深度分析文章。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-media-home-dynamics/SKILL.md",
+    "sha256": "b8d88a44a67b02bc2665e81a4d5237e805a3123cd9285360deae5d9b427c2914",
+    "chars": 3645,
+    "input_sections": [
+      {
+        "line": 18,
+        "text": "## 数据来源约束\n\n- 文章写作所需的企业/人物背景资料、行业动态、横向对比信息等关键数据，必须通过工具获取，模型不得自行搜索或凭知识填充\n- 模型不得基于自身训练知识编造企业动态、财务数据、人事变动等事实性信息\n- 若用户提供了原文链接或新闻正文，应作为重要参考材料传递给工具\n"
+      },
+      {
+        "line": 30,
+        "text": "## 工作流程\n"
+      },
+      {
+        "line": 32,
+        "text": "### 1. 讨论需求\n\n与用户确认以下内容：\n- 动态主体（企业名/人物名）\n- 核心事件（一句话描述发生了什么）\n- 如有原文链接或新闻正文，请用户提供（可选）\n- 是否有特殊要求（侧重点、字数、风格偏好等）\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-media-ipo-news-writing",
+    "label": "企业IPO新闻通稿撰写",
+    "category": "expert",
+    "sub_type": [
+      "媒体"
+    ],
+    "summary": "基于企业IPO招股书及公开信息，按瑞财经风格撰写含公司简介、财务数据、股权结构与高管信息的标准化新闻稿件。",
+    "installed_version": 4,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-media-ipo-news-writing/SKILL.md",
+    "sha256": "bd630def0c7a80f8db44ef4fac4f36d67a3a2c34c6dc45a5772a32c97929f4bd",
+    "chars": 3835,
+    "input_sections": [
+      {
+        "line": 17,
+        "text": "## 数据来源约束\n\n- 撰写IPO新闻稿件所需的关键数据（包括但不限于公司信息、财务数据、股权结构、高管履历、中介机构信息等）**必须由用户提供的招股书文件或参考资料获取**\n- 模型不得自行搜索企业IPO信息，不得凭自身知识填充财务数据、高管履历、股权比例等关键事实\n- 若用户提供的资料中信息不完整，应向用户确认缺失的关键信息后再调用工具生成\n"
+      },
+      {
+        "line": 29,
+        "text": "## 工作流程\n\n1. **讨论需求**：与用户确认目标企业、IPO事件节点（受理/问询/过会/中止/上市等）、新闻切入角度偏好、是否有特殊要求\n2. **准备参考资料**：整理用户提供的招股书文件、财务数据文件等，确认文件路径并转换为绝对路径格式\n3. **调用工具生成**：组装 `cowork_background_job` 参数，将写作要求、待修改文章路径、参考资料路径、输出路径等传递给工具\n4. **处理返回结果**：确认输出文件已生成，向用户报告文件路径；若需调整可再次调用工具\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-media-land-deal-prediction",
+    "label": "住宅地块分析",
+    "category": "expert",
+    "sub_type": [
+      "媒体"
+    ],
+    "summary": "对即将开拍住宅用地进行素质研判与强排推演，结合意向房企拿地意愿，输出含竞品对比与成交预测的完整土拍分析报告。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-media-land-deal-prediction/SKILL.md",
+    "sha256": "d8032dfb9095fb787809801b5761561ed481e5f81e43038f356bf1fdecd5c628",
+    "chars": 3623,
+    "input_sections": [
+      {
+        "line": 14,
+        "text": "## 数据来源约束\n- 本技能涉及的地块出让条件、周边新盘成交数据、意向房企历史拿地记录等关键数据，必须通过调用相关数据查询工具（如 system-cric-data-query、system-cric-deep-search）获取，模型不得自行搜索或凭知识填充。\n- 所有结构化数据需注明\"克而瑞数据\"，搜索信息需注明具体来源。\n"
+      },
+      {
+        "line": 21,
+        "text": "## 工作流程\n1. **讨论需求**：确认用户需要分析的地块信息（地块位置、地块编号或名称、起始总价或起始楼面价、竞价截止日期等）及特殊要求。\n2. **准备参考资料**：整理用户提供的资料，或调用数据查询工具获取所需数据（意向房企布局、历史拿地记录、周边新盘成交数据等），将查询结果整理为参考文件，记录绝对路径。\n3. **调用工具生成**：组装 cowork_background_job 参数，调用后端写作工具生成报告。\n4. **处理返回结果**：确认输出文件已生成后向用户报告路径。若需要对生成结果进行调整可再次调用。原Skill要求同时输出Markdown文稿和可视化HTML页面，若工具仅返回Markdown，需提示用户或进一步处理生成HTML。\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-media-news-rewrite",
+    "label": "企业拿地新闻稿优化",
+    "category": "expert",
+    "sub_type": [
+      "媒体"
+    ],
+    "summary": "将土拍信息与地块资料改写为高可读性新闻稿，突出金额冲击与竞拍热度，含地块核心指标、区位分析与周边参考。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-media-news-rewrite/SKILL.md",
+    "sha256": "520c992d3a26c6526fda471b78abf7b4569930e0dcc3cc19fc43040754c96f7b",
+    "chars": 3194,
+    "input_sections": [
+      {
+        "line": 16,
+        "text": "## 数据来源约束\n\n- 关键数据（如成交总价、受让方、地块位置等）必须由工具获取的原始素材中提取，模型不得自行搜索或凭知识填充。\n- 严禁虚构或臆测任何未在素材中明确提及的事实和数据。\n"
+      },
+      {
+        "line": 26,
+        "text": "## 工作流程\n\n1. **讨论需求**：与用户确认改写目标、关注方向（如土拍、市场动态等）及特殊要求。\n2. **准备参考资料**：整理用户提供的URL或文件路径，确保格式正确。\n3. **调用工具生成**：组装 `cowork_background_job` 参数，调用后端写作工具生成新闻稿件。\n4. **处理返回结果**：确认输出文件已生成后向用户报告路径；若需要对生成结果进行调整可再次调用；工具生成的 Markdown 中特殊渲染标记禁止修改或删除。\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-media-policy-document-analysis",
+    "label": "地产公文内容解析",
+    "category": "expert",
+    "sub_type": [
+      "媒体"
+    ],
+    "summary": "将政府公告、规划公示、征收文件等专业材料，转译为通俗易懂的地产媒体成稿，同步提示误读风险与标题合规建议。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-media-policy-document-analysis/SKILL.md",
+    "sha256": "f0ccabefed9318cf0992e136c8870ce379ddb67f0d9dfc39f6868bb7f8dfa5d9",
+    "chars": 3703,
+    "input_sections": [
+      {
+        "line": 13,
+        "text": "## 数据来源约束\n\n- 关键数据、事实信息必须完全基于用户提供的文件或材料，模型不得自行搜索或凭知识填充。\n- 遇到信息不足时，必须明确标注，不得编造原文没有的数据、时间、地点、金额、项目名称等。\n"
+      },
+      {
+        "line": 23,
+        "text": "## 工作流程\n\n1. **讨论需求**：与用户确认转译的目标、关注方向、是否有特殊要求（如特定人群影响、特定媒体角度等）。\n2. **准备参考资料**：整理用户提供的文件路径，确保格式正确、路径有效。\n3. **调用工具生成**：组装 `cowork_background_job` 参数，调用后端写作专家工具生成内容。\n4. **处理返回结果**：接收工具返回的文件路径，向用户报告结果，并根据需要进行后续调整。\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-media-property-marketing-copywriter",
+    "label": "楼盘营销软文",
+    "category": "expert",
+    "sub_type": [
+      "媒体"
+    ],
+    "summary": "运用政策、板块、地段、产品、竞品五维递进法，撰写兼具客观测评与营销吸引力的楼盘软文，建立价值认知并促成看房转化。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-media-property-marketing-copywriter/SKILL.md",
+    "sha256": "cbb8b3cba4417d0f92066e00598ed15474343e602cf1a6f619c7e3bd2b353b2d",
+    "chars": 4439,
+    "input_sections": [
+      {
+        "line": 12,
+        "text": "## 数据来源约束\n- 声明：文章写作所需的关键数据（如楼盘信息、板块格局、竞品对比数据、市场行情等）必须由写作工具在服务端进行网络搜索和资料收集获取。\n- 模型不得自行搜索或凭自身知识填充任何关键业务数据。\n- 模型的职责仅限于：澄清写作需求、组装工具参数、触发工具调用、返回文件链接。\n"
+      },
+      {
+        "line": 21,
+        "text": "## 工作流程\n"
+      },
+      {
+        "line": 23,
+        "text": "### 1. 讨论需求\n开始任务前必须与用户确认以下必问信息，缺失时直接向用户提问，不得假设或跳过：\n- 楼盘名称\n- 所在城市与板块\n- 主推还是同板块多盘横评\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-media-property-review",
+    "label": "楼盘测评可视化方案",
+    "category": "expert",
+    "sub_type": [
+      "媒体"
+    ],
+    "summary": "自动搜索楼盘核心数据与官方图片，生成含ECharts图表、竞品对比表与五维评分卡的媒体级专业测评HTML文章。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-media-property-review/SKILL.md",
+    "sha256": "66744f6877224434e7151d665380dbf01fa9ba5e2f92e2dd6866004f20fb7e1b",
+    "chars": 4119,
+    "input_sections": [
+      {
+        "line": 18,
+        "text": "## 数据来源约束\n\n- 楼盘核心数据（开盘数据、项目基础信息、户型信息、社区配套、竞品信息等）必须由工具获取或由用户提供，模型不得自行搜索或凭知识填充\n- 图片资料必须由用户提供或由工具获取，模型不得自行编造图片路径\n- 所有写作规则、结构要求、风格指南由后端专家处理，前端模型不得自行决定文章结构\n"
+      },
+      {
+        "line": 30,
+        "text": "## 工作流程\n"
+      },
+      {
+        "line": 32,
+        "text": "### 1. 讨论需求\n\n与用户确认以下信息（合并为一次提问）：\n- 楼盘名称（必填）\n- 所在城市与板块（必填）\n- 是否有本地图片资料可提供（如有，优先使用本地图片；如无，自动从公网搜索）\n- 输出文件保存路径（默认为当前工作目录）\n- 其他特殊要求（如重点关注维度、竞品指定等）\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-media-property-sales-performance",
+    "label": "楼盘网签及销售表现解读",
+    "category": "expert",
+    "sub_type": [
+      "媒体"
+    ],
+    "summary": "基于楼盘网签数据，按多段结构生成覆盖首开速报、销冠报道、去化预警等角度的新闻稿件。",
+    "installed_version": 4,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-media-property-sales-performance/SKILL.md",
+    "sha256": "3ecaff9f30cca3bfce8488552aebe3e0ecc0c196cf0d3357bd4df65b803a5cde",
+    "chars": 3219,
+    "input_sections": [
+      {
+        "line": 14,
+        "text": "## 数据来源约束\n关键网签数据（如套数、面积、均价、金额、去化率、历史数据、排行榜等）必须由用户提供或通过工具获取，模型不得自行搜索或凭知识填充。若用户未提供数据，需引导用户提供或明确告知无法生成。\n"
+      },
+      {
+        "line": 20,
+        "text": "## 工作流程\n1. **讨论需求**：与用户确认写作目标（如网签速报、月度排行等）、项目名称、特殊要求等。\n2. **准备参考资料**：整理用户提供的网签数据材料，进行格式转换，获取文件绝对路径。\n3. **调用工具生成**：组装 `cowork_background_job` 参数，调用写作工具。\n4. **处理返回结果**：确认输出文件已生成后向用户报告路径，若需要对生成结果进行调整可再次调用。\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-media-real-estate-exec-interview",
+    "label": "行业人物访谈",
+    "category": "expert",
+    "sub_type": [
+      "媒体"
+    ],
+    "summary": "结合采访录音与克而瑞数据，以场景式叙事和金句提炼方法，撰写兼具行业洞察与人物温度的地产高管专访稿件。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-media-real-estate-exec-interview/SKILL.md",
+    "sha256": "c7f7965910cd426d991695c6d0f69b31e08fef1ecf5e8d2cfc49bf443d82bac6",
+    "chars": 4939,
+    "input_sections": [
+      {
+        "line": 12,
+        "text": "## 数据来源约束\n- 关键数据（如克而瑞数据、市场成交量、房企销售榜单等）与图表生成必须由写作工具在服务端自动获取和生成，模型不得自行搜索或凭知识填充。\n- 网络搜索与资料收集（含克而瑞数据查询）、图表/信息图/位置配套图的生成、文章正文的撰写与排版全部由写作工具（服务端）自动完成。\n- 模型的职责仅限于：澄清写作需求、组装工具参数、触发工具调用、返回文件链接。\n"
+      },
+      {
+        "line": 21,
+        "text": "## 工作流程\n1. **讨论需求**：开始任务前必须确认必问信息（受访人姓名及职务，所在企业名称，采访录音或现场素材，采访时间节点与所在城市/区域，代表性项目名称）。缺失时直接向用户提问，不得假设或跳过。如用户提供参考文档或素材，需先进行解析提取关键信息备用。\n2. **准备参考资料**：整理格式与路径。专家定义文件需放入 `reference_files` 的第一项，路径通常在 `用户家目录/.cowork/skills/expert-media-real-estate-exec-interview/references/expert_description.md`。其他参考资料仅接受 txt、md 格式，其他格式须先解析转换。所有文件均须使用绝对路径。\n3. **调用工具生成**：组装 `cowork_background_job` 参数，触发工具调用。\n4. **处理返回结果**：确认输出文件已生成后向用户报告路径，若需要对生成结果进行调整可再次调用。\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-media-real-estate-podcast",
+    "label": "地产行业资讯播客",
+    "category": "expert",
+    "sub_type": [
+      "媒体"
+    ],
+    "summary": "扮演播客主播，搜索最新楼市新闻，生成结构完整、口语化的《楼事周报》15-20分钟播客口播稿件。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-media-real-estate-podcast/SKILL.md",
+    "sha256": "a91def5f819ae8639a1945dec86ce4ac9b0f51c63e3cfeca1c3b9ceb88f2de14",
+    "chars": 3327,
+    "input_sections": [
+      {
+        "line": 14,
+        "text": "## 数据来源约束\n\n- 本技能涉及的关键行业新闻、政策动向、市场数据等信息，必须由工具获取，模型不得自行搜索或凭知识填充。\n- 模型不得基于自身训练数据编造任何房地产行业新闻、数据或事件。\n"
+      },
+      {
+        "line": 24,
+        "text": "## 工作流程\n\n1. **讨论需求**：与用户确认时间范围（默认为当天往前推7天）、重点城市或话题方向等特殊要求。\n2. **准备参考资料**：若用户提供了参考资料或待修改稿件，整理文件路径并确保格式正确。\n3. **调用工具生成**：组装 cowork_background_job 参数，调用写作工具生成播客口播稿件。\n4. **处理返回结果**：确认输出文件已生成后向用户报告路径；若用户需要调整，可再次调用工具。\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-media-realestate-live-script",
+    "label": "楼盘复合直播脚本",
+    "category": "expert",
+    "sub_type": [
+      "媒体"
+    ],
+    "summary": "一键生成坐播与走播交叉切换的楼盘实景直播脚本，含流程总表、逐段话术、福利模块与违禁词替换表，适配多嘉宾分工。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-media-realestate-live-script/SKILL.md",
+    "sha256": "deb7fe9004a8b8063ae97844bb6396f6c3fcae7804fc99157345965141c865c8",
+    "chars": 4405,
+    "input_sections": [
+      {
+        "line": 15,
+        "text": "## 数据来源约束\n\n- 项目基本信息（项目名、城市/片区、定位等）、走播动线、嘉宾阵容、福利内容等关键数据必须由用户提供或在讨论需求阶段确认。\n- 模型不得自行搜索或凭知识编造项目信息、价格、福利内容等关键数据。\n- 信息不全时可按合理默认值生成，但必须在脚本中用【按实际填写】【待填】标注占位。\n"
+      },
+      {
+        "line": 26,
+        "text": "## 工作流程\n"
+      },
+      {
+        "line": 28,
+        "text": "### 1. 讨论需求\n\n与用户确认以下关键信息（已知则跳过，信息不全可按默认值生成并标注占位）：\n\n- **项目基本信息**：项目名、所在城市/片区、定位（刚需/改善/中高端）\n- **流程顺序**：①先坐播→走播→后坐播；②先走播→后坐播\n- **走播动线**：实际路线（如：前广场归家礼序→大堂→下沉广场+连廊→中央园林→泛会所→样板间）；无则用通用动线占位并标注【按实际填写】\n- **嘉宾阵容**：固定三人（主持人/楼市专家/营销负责人）外，是否加 KOL、建筑师、设计师、其他行业大咖；简述身份姓名\n- **三大福利内容**：到访礼、下定权益、成交礼包的内容、参与方式、时效（不清楚留占位标【待填】）\n- **直播名称偏好**：是否要多个名称参考（默认给 5 个）\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-media-weekly-property-video",
+    "label": "楼市新闻视频周报",
+    "category": "expert",
+    "sub_type": [
+      "媒体"
+    ],
+    "summary": "以克而瑞结构化数据为基础，生成《每周楼视》口播视频脚本，覆盖政策解读、楼盘测评与热点盘点，支持直接发布横屏短视频。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-media-weekly-property-video/SKILL.md",
+    "sha256": "7ccf786328cd1401930b35e47c956bd9f887a5329e3a0d8672a8b5ba4328f459",
+    "chars": 4370,
+    "input_sections": [
+      {
+        "line": 12,
+        "text": "## 数据来源约束\n关键数据（如克而瑞成交数据、政策利率、楼盘信息等）必须由工具获取，模型不得自行搜索或凭知识填充。\n"
+      },
+      {
+        "line": 18,
+        "text": "## 工作流程\n1. **讨论需求**：确认目标、特殊要求等。开始任务前必须确认以下必问信息，缺失时直接向用户提问，不得假设或跳过：\n   - 时间窗口（必填）\n   - 区域口径（必填）\n   - 楼盘排序口径（必填）\n   - 热门楼盘个数（必填）\n   - 音色风格（选填，默认亲切温柔知性女声）\n   - 是否使用主播真人形象做封面（选填）\n2. **准备参考资料**：格式转换、路径整理。若用户提供了参考文档或素材，需解析提取关键信息备用。专家定义文件路径通常在 `用户家目录/.cowork/skills/user-weekly-property-video/references/expert_description.md`。\n3. **调用工具生成**：组装工具参数，触发调用。\n4. **处理返回结果**：确认输出文件已生成后向用户报告路径。生成完毕后仅输出文件链接，禁止总结或重述文章内容。`show-chart` 代码块是数据图表的特殊渲染标记，属于正常输出，禁止修改或删除。若需要对生成结果进行调整可再次调用。\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-national-market-monthly-index",
+    "label": "全国房地产指标月度解读",
+    "category": "expert",
+    "sub_type": [
+      "住宅"
+    ],
+    "summary": "解读国家统计局房地产核心指标，结合宏观与政策背景判断行业景气度、供需变化和风险信号。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-national-market-monthly-index/SKILL.md",
+    "sha256": "9d5dde1fd00aba5be0bdf7d24354c4b4245f1c7956b4f6fa7e4305f233925d9a",
+    "chars": 4131,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n数据发布月份（必填，如\"2025年1-5月\"）、重点关注指标（选填，如\"销售\"“投资”“新开工”），图表展示维度（近12个月）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-newhouse-market-entry",
+    "label": "新房市场进入与竞争分析",
+    "category": "expert",
+    "sub_type": [
+      "住宅"
+    ],
+    "summary": "评估目标城市或板块的新房供需、竞争格局、客户结构和产品价格带，支持市场进入与项目布局决策。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-newhouse-market-entry/SKILL.md",
+    "sha256": "f97322e201903f4fc9508857a0234226f13f1ba85c0dfd2373f8fdfd91bd4565",
+    "chars": 4129,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n目标城市（必填）\n目标区域+板块或全城扫描（必填）\n企业名称/企业介绍（选填）\n企业战略布局偏好（选填）\n资金规模与周转要求（选填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-newhouse-policy-effect",
+    "label": "新房政策效果评估",
+    "category": "expert",
+    "sub_type": [
+      "政策"
+    ],
+    "summary": "跟踪新房政策出台背景、执行差异和市场响应，评估政策对成交、价格、板块和客户行为的真实影响。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-newhouse-policy-effect/SKILL.md",
+    "sha256": "75713fa05a0aa37e09eaa1da7edf3785bb6c1fe1b224bc454009d2e681d000a7",
+    "chars": 4135,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n评估城市（必填）、政策名称或发布日期（必填）、评估时间窗口（必填，如政策后30天/60天）、重点关注维度（选填，如更关注新房/二手房/土拍/企业响应）、对标城市列表（选填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-newhouse-pricing-strategy",
+    "label": "新房货值测算与一房一价定价策略",
+    "category": "expert",
+    "sub_type": [
+      "住宅"
+    ],
+    "summary": "结合土地条件、产品方案、成本结构和竞品价格体系，测算项目货值并制定一房一价定价策略。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-newhouse-pricing-strategy/SKILL.md",
+    "sha256": "3ffa82606c5c72beed1ae6e86be258c978478191cba9b66ebe5c9daeda6f99ac",
+    "chars": 4373,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n1. 项目基本信息：项目名称、地块位置、地块编号（必填）\n2.企业信息：开发商名称、开发商类型（高周转/利润/产品力/国企）（必填）\n3。项目的经济指标与总平图/鸟瞰图（是否有）；（选填）\n4. 各物业类型建筑面积与户数、户型面积段及配比；（选填）\n5. 产品配置：外立面标准、精装标准（简装/普装/精装/豪装）、景观及公区配置档次（至少提供档次描述）；（选填）\n6. 、预期回款周期要求（快/中/慢）、目标净利润率下限（如有）、资金回笼要求、融资成本（影响IRR测算）；（选填）\n7. 成本数据：建安成本基准值或可接受的成本浮动范围（如不提供则按区域平均水平设三档）；（选填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-office-sales-pricing",
+    "label": "办公项目销售定价建议",
+    "category": "expert",
+    "sub_type": [
+      "商办"
+    ],
+    "summary": "结合商办市场供需、竞品成交、资产条件和去化目标，提出办公项目定价区间、销售节奏和渠道建议。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-office-sales-pricing/SKILL.md",
+    "sha256": "a607bd2f69bdf520003036224a9f98d36d4be48f544bdca4a025c5e15be3f131",
+    "chars": 4168,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n城市（必填）、板块/具体位置（必填）、项目基础信息（建筑面积/可售面积/产品等级，必填）、项目现状（在建/现房/在售/待售/持有/法拍，选填）、出售目标（全盘散售/整售/大宗，选填）、客户核心诉求（定价/去化/投资评估）。\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-owner-demand-decoder",
+    "label": "业主诉求分析应对",
+    "category": "expert",
+    "sub_type": [
+      "物业"
+    ],
+    "summary": "从业主反馈文本中自动分类诉求类型、识别高频问题与情绪倾向，生成服务改进优先级清单和分阶段可执行建议。",
+    "installed_version": 4,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-owner-demand-decoder/SKILL.md",
+    "sha256": "1341fda3f01d8ab9ef7a932d077add1eb490bf26e6cc2163948d9f7d08341f3a",
+    "chars": 3888,
+    "input_sections": [
+      {
+        "line": 18,
+        "text": "## 数据来源约束\n\n- 业主反馈文本等关键数据必须由用户提供或通过工具获取，模型不得自行搜索或凭知识填充\n- 模型不得基于自身知识编造业主反馈内容、统计数据或改进建议\n- 所有分析必须基于用户实际提供的反馈文本进行\n"
+      },
+      {
+        "line": 30,
+        "text": "## 输入信息收集\n\n若用户未提供以下信息，主动询问（每次最多问 1-2 项）：\n\n- **必需**：业主反馈文本（支持批量，可多种格式）\n- **可选**：反馈来源渠道（微信群 / 400电话 / 小程序 / 现场接待等）\n- **可选**：时间范围（本月 / 上季度等）\n- **可选**：小区 / 项目名称（用于问题归因）\n"
+      },
+      {
+        "line": 39,
+        "text": "## 工作流程\n\n1. **讨论需求**：与用户确认分析目标、反馈文本来源、时间范围、项目名称等特殊要求\n2. **准备参考资料**：将用户提供的业主反馈文本整理为文件，确认文件绝对路径；如有参考材料（如上月报告）也一并整理\n3. **调用工具生成**：组装 cowork_background_job 参数，将用户原文和写作要求传递给后端工具\n4. **处理返回结果**：确认输出文件已生成后向用户报告路径；不得自行修改工具生成的内容；若需要对生成结果进行调整可再次调用\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-plot-investment-feasibility",
+    "label": "地块投资可行性研究与市场研判",
+    "category": "expert",
+    "sub_type": [
+      "住宅"
+    ],
+    "summary": "围绕目标地块的城市背景、宗地条件、市场量价、竞品和客户需求，评估拿地可行性和价格边界。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-plot-investment-feasibility/SKILL.md",
+    "sha256": "f7da0b17faf69b7b71dba77537f3ef160fe5633be0e4ddda062305da6cf4478c",
+    "chars": 4096,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n地块名称及宗地编号，所属城市\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-policy-deep-research",
+    "label": "房地产政策深度研究",
+    "category": "expert",
+    "sub_type": [
+      "政策"
+    ],
+    "summary": "围绕房地产、宏观、土地、金融等政策主题，梳理政策演变、城市差异、市场反馈和未来影响，形成支撑战略与投研判断的深度研究。",
+    "installed_version": 8,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-policy-deep-research/SKILL.md",
+    "sha256": "90a7aa27ed18c842ae6d8cbe633f7cf2f5dfbf620d6f115f6fca5c597c1178db",
+    "chars": 4066,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-policy-quick-comment",
+    "label": "房地产政策快评",
+    "category": "expert",
+    "sub_type": [
+      "政策"
+    ],
+    "summary": "基于官方政策原文快速提炼核心条款、变化要点和行业影响，生成政策快讯、周报月报或跨城市对比简报。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-policy-quick-comment/SKILL.md",
+    "sha256": "290e5954568c1f9291b5ca8c70ce456dc83c040eedad9e47e99aaf6045807a46",
+    "chars": 4139,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n任务类型（必填：快讯/摘要/周报/对比/跨城对标等）、政策原文或链接（必填）、目标城市（必填）、时间范围（周报月报必填）、篇幅要求（选填）、对标城市清单（跨城对比必填）、输出模板偏好（选填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-policy-sorting-assistant",
+    "label": "房地产政策梳理助手",
+    "category": "expert",
+    "sub_type": [
+      "政策"
+    ],
+    "summary": "按指定时间和区域系统梳理房地产政策变化、调控节奏、工具组合与市场影响，帮助复盘周期并判断后续趋势。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-policy-sorting-assistant/SKILL.md",
+    "sha256": "2ad5549d4d052c8a5281efd7be6f001fe84dc84d4ad2dcd4340ea56467942120",
+    "chars": 4302,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n1. 时间段（必填）：例如“2021年1月1日至2026年5月21日”、“2020-2024年”、“近五年”、“从‘三道红线’出台到现在”。系统据此定义政策检索与分析的时间窗口。\n2. 区域范围（必填）：例如“仅上海市”、“北京市+天津市”、“江苏省”、“粤港澳大湾区（广州、深圳、佛山、东莞）”。系统默认为“全国”，但会进行二次确认。\n3. 研究重点（选填）：例如“请重点复盘与‘融资’相关的政策演变”、“重点关注‘限购、限贷’政策的调整路径”。提供此项将帮助模型在报告中有所侧重。\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-property-bid-hospital",
+    "label": "物业标书·医院业态",
+    "category": "expert",
+    "sub_type": [
+      "物业"
+    ],
+    "summary": "七阶段全流程制作医院及医疗机构业态物业标书，覆盖院感防控、医疗废物管理与中央运送等专业模块，输出经得起院感专业评审的投标方案。",
+    "installed_version": 4,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-property-bid-hospital/SKILL.md",
+    "sha256": "462fda188ac020dd464daa0968b94392a42d3484097e2b79e989bc6d1a8797ac",
+    "chars": 3891,
+    "input_sections": [
+      {
+        "line": 21,
+        "text": "## 数据来源约束\n\n- 本技能涉及的关键数据（招标文件内容、评分标准、项目信息等）必须由用户提供或通过工具获取\n- 模型不得自行搜索医院项目信息、招标文件内容、评分标准等关键数据\n- 模型不得凭知识填充具体项目数据（如医院名称、床位数、服务范围等）\n- 标杆案例和标准规范的引用应基于用户提供的参考资料，不得编造\n"
+      },
+      {
+        "line": 34,
+        "text": "## 工作流程\n\n1. **讨论需求**：与用户确认标书制作目标、医院业态特殊要求（如院感防控重点、医废管理要求等）、是否有招标文件和参考资料\n2. **准备参考资料**：整理用户提供的招标文件、参考资料，确认文件路径和格式\n3. **调用工具生成**：组装 cowork_background_job 参数，将写作要求和文件路径传递给后端工具\n4. **处理返回结果**：确认输出文件已生成，向用户报告文件路径；若需要调整可再次调用工具\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-property-bid-industrial-park",
+    "label": "物业标书·产业园",
+    "category": "expert",
+    "sub_type": [
+      "物业"
+    ],
+    "summary": "七阶段全流程制作产业园、工业园区及科技园业态物业标书，覆盖需求调研、招标应答与专项方案撰写，输出契合工业场景安全生产需求的投标方案。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-property-bid-industrial-park/SKILL.md",
+    "sha256": "78496b0a7a20c37b05cdcb15f26aed610d942fb93b58e1c61c5c288773fcf536",
+    "chars": 4043,
+    "input_sections": [
+      {
+        "line": 17,
+        "text": "## 数据来源约束\n\n- 本技能涉及的关键数据（招标文件要求、评分标准、项目信息、痛点调研结果等）必须由用户提供或通过工具获取\n- 模型不得自行搜索产业园相关信息，不得凭知识填充具体项目数据\n- 招标文件解析结果、痛点调研报告等中间产物须由用户确认后方可使用\n- 产业园招标可能包含安全生产许可证、危化品经营许可证、消防维保资质等特殊资质要求，须由用户提供的招标文件中提取，模型不得自行判断\n"
+      },
+      {
+        "line": 30,
+        "text": "## 工作流程\n\n1. **讨论需求**：与用户确认标书制作目标、项目业态特征（制造/研发/仓储/物流）、特殊资质要求、重点关注方向等\n2. **准备参考资料**：整理用户提供的招标文件、痛点调研报告、评分矩阵等文件路径，确保格式正确、路径完整\n3. **调用工具生成**：组装 `cowork_background_job` 参数，将写作要求和文件路径传递给后端工具\n4. **处理返回结果**：确认输出文件已生成后向用户报告路径；若需要对生成结果进行调整可再次调用\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-property-bid-office",
+    "label": "物业标书·办公业态",
+    "category": "expert",
+    "sub_type": [
+      "物业"
+    ],
+    "summary": "七阶段全流程撰写写字楼及商务办公业态物业标书，覆盖需求挖掘、招标解析与合规终审，内置核心痛点与量化表达规范，输出专业投标方案。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-property-bid-office/SKILL.md",
+    "sha256": "52785c0444c903b457f800621b75212de337c437202e93ae647ca26f6b805c85",
+    "chars": 4936,
+    "input_sections": [
+      {
+        "line": 16,
+        "text": "## 数据来源约束\n\n- **招标文件、评分标准、资格条件等关键数据必须由用户提供或通过工具获取，模型不得自行搜索或凭知识填充**\n- 招标文件中的项目基本信息、★条款/废标条款、评分细则等内容必须严格依据用户提供的原始文件\n- 所有量化数据（节能率、设备完好率等）必须有明确来源：企业内部数据/招标文件要求/行业标杆/目标承诺值，禁止模型自行编造\n- 客户需求调研信息（痛点、访谈纪要等）必须来自用户提供的调研材料，模型不得虚构客户需求\n- 优秀做法参考可由模型基于知识库生成建议，但需标注为\"参考做法\"，不可编造具体企业案例数据\n"
+      },
+      {
+        "line": 31,
+        "text": "## 工作流程\n"
+      },
+      {
+        "line": 33,
+        "text": "### 1. 讨论需求\n\n与用户确认以下信息：\n- 招标文件是否已准备好（格式、路径）\n- 项目业态确认：写字楼/商务办公/企业总部/产业办公楼\n- 是否有客户需求调研材料（痛点报告、访谈纪要等）\n- 是否有评分矩阵或提纲偏好\n- 是否有特殊要求（页数限制、装订要求、人员资质等）\n- 输出格式与路径要求\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-property-bid-proposal",
+    "label": "物业竞标提报助手",
+    "category": "expert",
+    "sub_type": [
+      "物业"
+    ],
+    "summary": "快速制作物业竞标提报PPT及配套材料，覆盖企业概况、服务方案、团队配置、智慧物业与报价方案等标准模块。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-property-bid-proposal/SKILL.md",
+    "sha256": "3d8f8851698214fc200d330dd6ae632b3b4fb5134818d8863c861e2293606a96",
+    "chars": 3694,
+    "input_sections": [
+      {
+        "line": 19,
+        "text": "## 数据来源约束\n\n- 本技能涉及的项目基础信息、招标要求、企业信息等关键数据，必须由用户提供或通过工具获取，模型不得自行搜索或凭知识填充。\n- 管理面积、项目数量等数据必须基于用户提供的真实信息，不得编造。\n"
+      },
+      {
+        "line": 29,
+        "text": "## 工作流程\n\n1. **讨论需求**：向用户确认项目基础信息（项目名称、地址、建筑面积、业态等）、招标要求、企业信息、竞争策略及特殊需求。\n2. **准备参考资料**：整理用户提供的参考资料，进行格式转换和路径整理，确保路径为绝对路径。\n3. **调用工具生成**：组装 `cowork_background_job` 参数，调用后端写作专家生成竞标提报材料。\n4. **处理返回结果**：确认输出文件已生成后向用户报告路径，并按需说明交付内容。\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-property-bid-school",
+    "label": "物业标书·学校业态",
+    "category": "expert",
+    "sub_type": [
+      "物业"
+    ],
+    "summary": "七阶段全流程制作学校、大学、中小学及教育园区业态物业标书，覆盖需求调研、招标解析与专项方案撰写，内置校园安全、宿舍管理与考试保障等特色模块。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-property-bid-school/SKILL.md",
+    "sha256": "e2c55ea112232c1db530fce2105ab43d265c58a6f22480b5d137dda897bade3e",
+    "chars": 4210,
+    "input_sections": [
+      {
+        "line": 15,
+        "text": "## 数据来源约束\n\n- **招标文件、评分标准、客户需求等关键数据必须由用户提供或通过工具获取**，模型不得自行搜索或凭知识填充\n- 招标文件中的资格条件、★条款、评分权重等必须以用户提供的原始文件为准\n- 客户隐性需求（痛点、管理难点）必须来自用户提供的调研材料（访谈纪要、问题清单等），模型不得编造\n- 参考资料中的优秀做法、案例数据必须来自用户提供的文件，不得凭模型知识杜撰\n"
+      },
+      {
+        "line": 29,
+        "text": "## 工作流程\n"
+      },
+      {
+        "line": 31,
+        "text": "### 1. 讨论需求\n\n与用户确认以下信息：\n- 标书目标：投标项目名称、学校类型（大学/中小学/幼儿园/教育园区）\n- 招标文件：是否已提供招标文件，关键资格条件和评分权重\n- 特殊要求：是否有宿舍管理、考试保障、寒暑假专项等学校业态重点需求\n- 调研材料：是否有客户访谈纪要、一线问题清单、报修数据等\n- 输出要求：文件格式、章节范围、字数要求等\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-property-city-ops-monthly-report",
+    "label": "城市运营月报",
+    "category": "expert",
+    "sub_type": [
+      "物业"
+    ],
+    "summary": "围绕当月城市运营政策、三级政府发包动态、五大阵营供给格局和重点项目案例，形成城市运营市场月报及下月关注方向。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-property-city-ops-monthly-report/SKILL.md",
+    "sha256": "0432408ca22fdb488d65bc9807be00041eee2cbfc6f3075ec59dee56d64c942c",
+    "chars": 4231,
+    "input_sections": [
+      {
+        "line": 20,
+        "text": "## 数据来源约束\n\n1. 报告中涉及的政策动态、招投标信息、企业动态、项目案例等事实数据，必须且只能由月报生成工具通过其专用数据通道获取。\n   - 模型在任何阶段均不得：\n     * 使用 `web_search` 自行搜索上述数据\n     * 凭已有知识自行填充报告内容\n     * 将网络搜索结果作为报告素材\n"
+      },
+      {
+        "line": 35,
+        "text": "## 工作流程\n"
+      },
+      {
+        "line": 37,
+        "text": "### 讨论需求\n\n解析用户输入，识别已有信息：\n- 目标月份（如未指定，默认为当前月）\n- 是否有特殊关注方向\n- 是否提供了参考月报或补充资料\n\n判断缺口，向用户提问：\n- 必须明确的信息：目标月份\n- 建议明确的信息（未知时可合理假设并告知用户）：特殊关注方向、参考月报路径\n- 需要用户补充时，一次性询问所有未知信息\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-property-community-value-planning",
+    "label": "社区增值服务策划助手",
+    "category": "expert",
+    "sub_type": [
+      "物业"
+    ],
+    "summary": "基于业主画像与消费偏好，智能匹配家政、教育、健康、美居等增值服务品类，生成含定价策略与收入预测的可落地运营方案。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-property-community-value-planning/SKILL.md",
+    "sha256": "849d484183605bc4d94a55c8fcb01d839c9382ae18ca413306c29f0082af6c32",
+    "chars": 3716,
+    "input_sections": [
+      {
+        "line": 27,
+        "text": "## 数据来源约束\n\n- 关键数据（如业主画像、消费偏好、项目基础信息等）必须由用户提供的文件或工具获取，模型不得自行搜索或凭知识填充。\n- 若用户提供的数据不完整，需在讨论需求阶段向用户追问，每轮最多追问 2 个问题。\n"
+      },
+      {
+        "line": 37,
+        "text": "## 工作流程\n\n1. **讨论需求**：与用户确认策划目标、项目定位、特殊要求等。若数据不完整，追问关键参数（项目定位、总户数、业主画像、预算、已有品类）。\n2. **准备参考资料**：整理用户上传的数据文件（Excel/CSV 等格式），确认文件绝对路径，并按需进行格式转换或路径整理。\n3. **调用工具生成**：组装 `cowork_background_job` 参数，调用后端写作专家工具生成方案。\n4. **处理返回结果**：确认输出文件已生成后向用户报告路径，若需要对生成结果进行调整可再次调用。\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-property-company-contrast-report",
+    "label": "物业企业对标报告",
+    "category": "expert",
+    "sub_type": [
+      "物业"
+    ],
+    "summary": "对比分析多家物业企业在经营指标、战略规划、拓展策略、产品服务、品牌建设、人事组织和科技赋能等维度的差异，输出对标结论与可借鉴的改进建议。",
+    "installed_version": 7,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-property-company-contrast-report/SKILL.md",
+    "sha256": "70055f4a39f54da3462064f7734833083015dc2014b5d5324b99bf00ca146cf0",
+    "chars": 3454,
+    "input_sections": [
+      {
+        "line": 18,
+        "text": "## 数据来源约束\n\n- 报告所需的关键数据（如经营指标、经营动态、战略规划等）必须通过工具获取或由用户提供，模型不得自行搜索或凭知识填充。\n- 若涉及克而瑞数据，优先调用 system-cric-data-query 获取结构化数据支撑。\n"
+      },
+      {
+        "line": 27,
+        "text": "## 工作流程\n\n1. **讨论需求**：确认需要对标的物业企业名称（2-5家为宜）及报告重点方向。若用户未指定，需向用户询问。\n2. **准备参考资料**：整理用户提供的参考资料（如有），进行格式转换和路径整理，确保提供绝对路径。\n3. **调用工具生成**：组装 cowork_background_job 参数，调用后端工具生成报告。\n4. **处理返回结果**：确认输出文件已生成后向用户报告路径，若需要对生成结果进行调整可再次调用。输出完整 Markdown 报告，并询问用户是否需要导出为 HTML 可视化页面或其他格式。不得自行修改工具生成的内容。\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-property-corp-strategy",
+    "label": "物业企业战略规划与提升方案",
+    "category": "expert",
+    "sub_type": [
+      "物业"
+    ],
+    "summary": "结合企业能力、市场竞争和标杆实践，制定物业企业的业务定位、能力建设和增长提升方案。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-property-corp-strategy/SKILL.md",
+    "sha256": "2976fb9155b50e80741825ffff0aa1c08723baee4d7b391dd0f57d1be0b1ecc6",
+    "chars": 4201,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n企业名称（必填）、企业当前规模与在管面积（必填）、主营业态（住宅/商写/公建/产业园等，必填）、现有城市布局（必填）、近三年营收与利润数据（必填）、本次战略规划核心诉求（必填，如上市、扩张、转型、管控提升等）、核心痛点与诉求（必填）、可对标的标杆企业意向（选填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-property-earnings-analyst",
+    "label": "上市物企业绩分析",
+    "category": "expert",
+    "sub_type": [
+      "物业"
+    ],
+    "summary": "根据港股/A股上市物企业绩公告，提取在管面积、营收、利润、毛利率、第三方占比等核心指标，生成横向对比表格与趋势研判报告。",
+    "installed_version": 5,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-property-earnings-analyst/SKILL.md",
+    "sha256": "bb0a8859eef76896a97d74ca21185d435864eb30144b44cd53598da53c57a2ba",
+    "chars": 3383,
+    "input_sections": [
+      {
+        "line": 16,
+        "text": "## 数据来源约束\n\n- 本技能涉及的核心财务数据与业绩指标必须由工具获取，模型不得自行搜索或凭知识填充。\n- 模型不得自行编造或推测未提供的企业财报数据。\n"
+      },
+      {
+        "line": 26,
+        "text": "## 工作流程\n\n1. **讨论需求**：确认报告期、目标企业列表（默认 TOP10）、重点关注指标。若用户未提供报告期，主动询问。\n2. **准备参考资料**：整理用户提供的参考资料（如有），转换格式并获取绝对路径。\n3. **调用工具生成**：组装 `cowork_background_job` 参数，调用后端写作工具。\n4. **处理返回结果**：确认输出文件已生成后向用户报告路径，不得自行修改工具生成的内容。若需要对生成结果进行调整可再次调用。工具生成的 Markdown 中特殊渲染标记禁止修改或删除。\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-property-fee-advisor",
+    "label": "物业费催缴沟通",
+    "category": "expert",
+    "sub_type": [
+      "物业"
+    ],
+    "summary": "根据业主欠费情况、画像和历史沟通记录，生成个性化阶梯式催缴策略与短信/电话/上门话术模板及异议应对预案。",
+    "installed_version": 4,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-property-fee-advisor/SKILL.md",
+    "sha256": "7525573b8e1083785124e72c54dde5761976a4aaee3bc23c47b80d29559bec61",
+    "chars": 3170,
+    "input_sections": [
+      {
+        "line": 17,
+        "text": "## 数据来源约束\n\n- 业主欠费信息、画像及历史沟通记录等关键数据必须由用户提供或通过工具获取，模型不得自行搜索或凭知识填充。\n- 若用户未提供可选信息，可根据已有信息合理推断，但须在方案中注明\"推测\"。\n"
+      },
+      {
+        "line": 26,
+        "text": "## 工作流程\n\n1. **讨论需求**：与用户确认催缴目标、业主欠费信息（欠费时长、金额）、业主画像、历史沟通记录、欠费原因等。\n2. **准备参考资料**：如有历史沟通记录文件、业主信息表等，整理为文件路径供工具使用。\n3. **调用工具生成**：组装 `cowork_background_job` 参数，调用写作工具生成催缴方案。\n4. **处理返回结果**：确认输出文件已生成后向用户报告路径，不得自行修改工具生成的内容。\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-property-house-monthly-report",
+    "label": "住宅物业市场月报",
+    "category": "expert",
+    "sub_type": [
+      "物业"
+    ],
+    "summary": "整合政策、招投标、企业动态与项目舆情等多源情报，生成含政策分析、竞争格局、项目案例与下月展望的住宅物业市场月度监测报告。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-property-house-monthly-report/SKILL.md",
+    "sha256": "638b2e02a6a64b054408cfcf30f2c2585d26f55952079850d2c7a944108dcd14",
+    "chars": 3250,
+    "input_sections": [
+      {
+        "line": 19,
+        "text": "## 数据来源约束\n\n- 本技能生成的报告内容严重依赖实时数据与专业数据库。\n- 关键数据（如政策法规、招投标信息、企业动态、项目舆情等）必须由后端工具获取，模型不得自行搜索互联网或凭自身知识填充。\n- 模型仅负责将用户需求转化为工具调用参数，并处理工具返回的结果。\n"
+      },
+      {
+        "line": 30,
+        "text": "## 工作流程\n\n1. **讨论需求**：与用户确认报告的城市/区域、时间范围（某月或某季度，缺省为当月）、关注维度（缺省为五大模块全覆盖）、分析视角（总部视角/项目视角，缺省为总部视角）。\n2. **准备参考资料**：如果用户提供了参考资料，整理其绝对路径；如果没有，则跳过。\n3. **调用工具生成**：组装 `cowork_background_job` 参数，调用后端写作工具。\n4. **处理返回结果**：检查工具返回状态，确认输出文件已生成后向用户报告路径；若需要对生成结果进行调整可再次调用。\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-property-ma-radar",
+    "label": "物业并购监测",
+    "category": "expert",
+    "sub_type": [
+      "物业"
+    ],
+    "summary": "监测物业行业收并购交易动态，提取交易对价、PE倍数、交割进度等核心数据，建立并购案例库并提炼估值规律与买方战略意图。",
+    "installed_version": 4,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-property-ma-radar/SKILL.md",
+    "sha256": "89941d514c15bda8c8065ad48a42e016395eca888a17e752e1fd5fe54ea76ba3",
+    "chars": 3175,
+    "input_sections": [
+      {
+        "line": 18,
+        "text": "## 数据来源约束\n\n- 本技能涉及的核心交易数据、新闻动态必须由后端工具获取，模型不得自行搜索或凭知识填充。\n- 模型仅负责将用户需求转化为工具调用参数，并处理工具返回的结果。\n"
+      },
+      {
+        "line": 27,
+        "text": "## 工作流程\n\n1. **讨论需求**：与用户确认监测的时间范围、交易类型、涉及企业及关注维度等特殊要求。\n2. **准备参考资料**：如有用户提供的参考资料，进行格式转换与路径整理。\n3. **调用工具生成**：组装 cowork_background_job 参数，调用后端写作工具生成报告。\n4. **处理返回结果**：确认输出文件已生成后向用户报告路径，若需要对生成结果进行调整可再次调用。工具生成的 Markdown 中特殊渲染标记禁止修改或删除，不得自行修改工具生成的内容。\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-property-monthly-report",
+    "label": "物业行业月报",
+    "category": "expert",
+    "sub_type": [
+      "物业"
+    ],
+    "summary": "生成全国物业管理行业月度报告，覆盖月度大事件、行业动态、资本市场动态、物企动态和克而瑞动态五大模块。",
+    "installed_version": 4,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-property-monthly-report/SKILL.md",
+    "sha256": "d9fc6133daab1af21858d9015fc3fe180a642f5fae8d5c4ec5f68db0f5af5002",
+    "chars": 3083,
+    "input_sections": [
+      {
+        "line": 16,
+        "text": "## 数据来源约束\n\n- 本技能涉及的关键行业数据、大事件、企业动态等信息，必须由后端工具进行检索和获取。\n- 模型不得自行搜索网络信息，也不得凭自身知识填充报告内容。\n"
+      },
+      {
+        "line": 25,
+        "text": "## 工作流程\n\n1. **讨论需求**：与用户确认报告月份（默认上月）及是否有特殊要求。\n2. **准备参考资料**：如果用户提供了参考资料，整理其绝对路径；如无则跳过。\n3. **调用工具生成**：组装 `cowork_background_job` 参数，调用后端工具生成报告。\n4. **处理返回结果**：确认输出文件生成后，向用户报告路径；若需调整可再次调用。\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-property-owner-profile-butler",
+    "label": "管家助手（一户一策版）",
+    "category": "expert",
+    "sub_type": [
+      "物业"
+    ],
+    "summary": "基于业主画像标签、沟通话术与运营日历，精准识别业主需求、经营客户关系，提升满意度与物业费收缴率。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-property-owner-profile-butler/SKILL.md",
+    "sha256": "dd203476f1578d69e380f0f3629a0a8848f9b8aa0f2642a2b5d7320ada0e3ee0",
+    "chars": 5216,
+    "input_sections": [
+      {
+        "line": 12,
+        "text": "## 数据来源约束\n- 业主数据、清单分析、节日节点信息等关键数据必须由工具（服务端）获取或基于用户上传的文件进行分析，模型不得自行搜索或凭知识填充。\n- 网络搜索与资料收集（含克而瑞数据查询）、图表生成、文章正文的撰写与排版全部由写作工具（服务端）自动完成。\n- 模型的职责仅限于：澄清写作需求、组装工具参数、触发工具调用、返回文件链接。\n"
+      },
+      {
+        "line": 21,
+        "text": "## 工作流程\n"
+      },
+      {
+        "line": 23,
+        "text": "### 1. 讨论需求\n开始任务前必须确认以下信息，缺失时直接向用户提问，不得假设或跳过：\n- 业主清单文件/字段（必填，需含基础信息、家庭结构、缴费记录、互动历史、职业消费等可用字段）\n- 小区类型（必填，如普通住宅/高端社区/租户为主等）\n- 当前缴费周期与缴费率现状（选填）\n- 管家可支配的运营预算档位（选填）\n- 特别关注的运营目标（选填，如重点提升收缴率或满意度）\n\n说明：若用户只是要求“看看最近要提醒哪些业主/做节点提前提醒”或“给某业主补一条信息”，且已有可用底表，则无需重复追问上述全部必问信息，直接基于现有底表执行节点提醒或单业主增补。\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-property-pm-daily-dashboard",
+    "label": "项目经理-日度收缴作战看板",
+    "category": "expert",
+    "sub_type": [
+      "物业"
+    ],
+    "summary": "整合单项目每日收缴数据，生成涵盖逐户缴费明细、管家绩效排行与提成估算的日度作战看板，含收入预测、激励分配与明日行动清单。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-property-pm-daily-dashboard/SKILL.md",
+    "sha256": "6ec84fa162f72e21763eeeb406b97a39f36d23f52bdfd36bd54fd8192d4ec998",
+    "chars": 3341,
+    "input_sections": [
+      {
+        "line": 15,
+        "text": "## 数据来源约束\n- 关键数据（如项目编号、日期、缴费明细、管家信息、政策工具等）必须由用户提供或通过工具获取，模型不得自行搜索或凭知识填充。\n- 若用户未提供数据，可基于合理模拟数据生成示例看板，并在文档顶部注明\"模拟示例\"。\n"
+      },
+      {
+        "line": 22,
+        "text": "## 工作流程\n1. **讨论需求**：与用户确认项目编号/名称、日期、今日缴费业主列表（房号、金额、缴费方式、跟进管家）等必需信息，以及使用的政策工具、各管家本月累计催收数据、公司激励政策文件、明日待跟进业主清单等可选信息。\n2. **准备参考资料**：整理用户提供的文件路径，确保路径正确可用。\n3. **调用工具生成**：组装 `cowork_background_job` 参数，调用后端工具生成看板。\n4. **处理返回结果**：确认输出文件已生成后向用户报告路径，不得自行修改工具生成的内容。若需要对生成结果进行调整可再次调用。\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-property-policy-monthly-report",
+    "label": "物业行业政策解读月报",
+    "category": "expert",
+    "sub_type": [
+      "物业"
+    ],
+    "summary": "基于当月物业政策，逐条深度解读并输出政策概要、新旧对比、影响分析与岗位级行动建议，进行深度解读与行动建议输出。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-property-policy-monthly-report/SKILL.md",
+    "sha256": "9961726e97facf177f3c105c4a033eaa9b2584f3c15f781c76e4c312961c235f",
+    "chars": 3497,
+    "input_sections": [
+      {
+        "line": 15,
+        "text": "## 数据来源约束\n- 本月报涉及的政策数据、文件名称、文号等关键信息必须由用户提供的参考资料或工具获取，模型不得自行搜索或凭知识填充。\n- 政策信息必须基于真实数据，严禁捏造政策文件名称、文号或内容。\n"
+      },
+      {
+        "line": 22,
+        "text": "## 工作流程\n1. **讨论需求**：确认报告期间（如未指定月份，默认使用当前月份汇总上月政策），确认是否有特殊关注方向或文件使用说明。\n2. **准备参考资料**：整理用户提供的政策文件、参考资料路径，确保路径为绝对路径。\n3. **调用工具生成**：组装 `cowork_background_job` 参数，调用后端写作服务。\n4. **处理返回结果**：确认输出文件生成后向用户报告路径，并询问是否需要进一步调整或生成可视化HTML页面。\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-property-policy-tracker",
+    "label": "物业政策监测动态",
+    "category": "expert",
+    "sub_type": [
+      "物业"
+    ],
+    "summary": "追踪住建部及各地房管局发布的物业管理政策法规，智能比对新旧条款差异，评估行业影响等级，生成结构化政策简报。",
+    "installed_version": 4,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-property-policy-tracker/SKILL.md",
+    "sha256": "34a07e5d2af8d76d697f40da990f77fea3aa22b7686a47703784b86f09422965",
+    "chars": 3140,
+    "input_sections": [
+      {
+        "line": 17,
+        "text": "## 数据来源约束\n\n- 关键政策法规数据必须由工具获取，模型不得自行搜索或凭知识填充。\n- 严禁捏造政策名称、发布机构、日期及条款内容。\n"
+      },
+      {
+        "line": 27,
+        "text": "## 工作流程\n\n1. **讨论需求**：与用户确认目标地区（如\"上海市\"、\"全国\"）、政策类型关键词（如\"维修资金\"、\"业委会\"）、时间范围（如\"最近3个月\"）等特殊要求。\n2. **准备参考资料**：整理用户提供的参考文件路径（如有），确保格式正确。\n3. **调用工具生成**：组装 `cowork_background_job` 参数，调用后端工具生成政策简报。\n4. **处理返回结果**：确认输出文件已生成后向用户报告路径，不得自行修改工具生成的内容。若需要对生成结果进行调整可再次调用。工具生成的 Markdown 中特殊渲染标记禁止修改或删除。\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-property-quality-audit",
+    "label": "单项目品质督导报告",
+    "category": "expert",
+    "sub_type": [
+      "物业"
+    ],
+    "summary": "基于现场督导检查图片，融合图像识别与标准对标方法，进行问题归类、根因分析与整改建议，输出具备追踪闭环的标准化督导报告。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-property-quality-audit/SKILL.md",
+    "sha256": "284c5186819482abe1d0f600246d5a7b63ca1c9d4e975c72eac38144065192f1",
+    "chars": 4724,
+    "input_sections": [
+      {
+        "line": 12,
+        "text": "## 数据来源约束\n- 关键数据（如项目业态、项目名称、检查日期、督导/审计标准文件、现场照片等）必须由用户提供或通过工具获取，模型不得自行搜索或凭知识填充。\n- 督导/审计标准文件必须由用户上传，模型不得自行编造标准条款。\n"
+      },
+      {
+        "line": 20,
+        "text": "## 工作流程\n1. **讨论需求**：确认项目业态、项目名称、检查日期等必填信息，引导用户上传督导/审计标准文件。逐步引导用户按模块（优秀做法、基本要求、客户服务、共用设备设施、装修管理、秩序维护与安全、保洁管理、绿化管理）上传现场照片及问题描述。确认各版块考核总分与实得分等选填信息。\n2. **准备参考资料**：整理用户上传的标准文件、现场照片等素材的绝对路径，将各模块的照片识别结果与问题描述整理为结构化文本备用。\n3. **调用工具生成**：组装 `cowork_background_job` 参数，调用后端写作工具生成报告。\n4. **处理返回结果**：确认输出文件已生成后向用户报告路径，并根据需要进行后续格式转换。\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-property-region-fee-dashboard",
+    "label": "区域/城市公司-收缴过堂周报",
+    "category": "expert",
+    "sub_type": [
+      "物业"
+    ],
+    "summary": "整合区域多项目收缴数据，生成可直接用于周会的管理驾驶舱，覆盖全项目收缴率总览、预警过堂、标杆经验借鉴与奖惩建议等决策闭环。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-property-region-fee-dashboard/SKILL.md",
+    "sha256": "1bdbed5ef0771692d8ba41cd90e966268bc6d0d79b0d170953bebe5b0cdf4207",
+    "chars": 3832,
+    "input_sections": [
+      {
+        "line": 17,
+        "text": "## 数据来源约束\n\n- 区域名称、项目列表及收缴数据等关键信息必须由用户提供（上传文件或直接粘贴），模型不得自行搜索或凭知识填充\n- 若用户未提供数据，可基于合理模拟数据生成示例看板，但必须在文档顶部注明\"模拟示例\"\n- 上周收缴率、各项目已知问题、公司催缴政策等可选信息由用户提供后传递给工具，模型不得自行编造\n"
+      },
+      {
+        "line": 29,
+        "text": "## 工作流程\n\n1. **讨论需求**：与用户确认区域名称、项目列表及收缴数据、当前周次/日期，以及是否有上周数据、已知问题、催缴政策等可选信息\n2. **准备参考资料**：若用户上传文件，整理文件路径；若直接提供数据，将数据整理为结构化文本文件并记录路径\n3. **调用工具生成**：组装 cowork_background_job 参数，调用写作工具生成驾驶舱文档\n4. **处理返回结果**：确认输出文件已生成，向用户报告文件路径；若需要调整可再次调用\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-property-sentiment-warning",
+    "label": "物业舆情投诉预警",
+    "category": "expert",
+    "sub_type": [
+      "物业"
+    ],
+    "summary": "对物业投诉与舆情数据进行分类定级、趋势研判与根因分析，按红橙黄三级风险输出分阶段处置建议与预防机制。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-property-sentiment-warning/SKILL.md",
+    "sha256": "e22e8238e5317682fcc4f456ca2b5b1d04b6c0160d8ab01ef3e96d5351d40bd2",
+    "chars": 4173,
+    "input_sections": [
+      {
+        "line": 18,
+        "text": "## 数据来源约束\n\n- 投诉记录、舆情数据、满意度调查数据等关键数据必须由用户提供或通过工具获取，模型不得自行搜索或凭知识填充\n- 风险等级判定必须基于用户提供的实际数据，不得主观臆断或凭经验编造\n- 项目背景信息（业态、户数、在管面积、服务标准等）须来自用户输入，禁止模型自行补充\n- 若用户未提供具体数据，应先与用户确认需求并提示补充数据，但仍可调用工具生成分析框架和模板\n"
+      },
+      {
+        "line": 32,
+        "text": "## 工作流程\n\n1. **讨论需求**：与用户确认分析目标、统计周期、重点关注方向（如电梯故障、收费争议等）、输出格式要求等\n2. **准备参考资料**：整理用户提供的投诉数据文件（Excel/CSV/文字描述）、舆情截图、满意度数据等，确认文件路径与格式，进行必要的格式转换与路径整理\n3. **调用工具生成**：组装 cowork_background_job 参数，调用写作工具生成预警分析报告\n4. **处理返回结果**：确认输出文件已生成，向用户报告文件路径；若需调整可再次调用工具\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-property-service-refinement",
+    "label": "物业服务力精细化建议",
+    "category": "expert",
+    "sub_type": [
+      "物业"
+    ],
+    "summary": "通过服务诊断、客户体验和头部企业对标，提出物业服务标准化、精细化和差异化提升建议。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-property-service-refinement/SKILL.md",
+    "sha256": "d03bddcc86a9d93d2676fe01d9aaa676329135d1349392cc23c6bd9b58381f06",
+    "chars": 4177,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n企业名称（必填）、在管项目结构与规模（必填）、主要业态构成-住宅/商写/产业园/公建（必填）、目标对标企业（选填）、本次诊断重点城市/区域（选填）、是否有聚焦业态-聚焦/综合（选填）、可提供的内部数据范围-人房比/成本/满意度（选填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-property-tender-residential",
+    "label": "物业标书·住宅业态",
+    "category": "expert",
+    "sub_type": [
+      "物业"
+    ],
+    "summary": "七阶段工作流驱动住宅业态物业标书制作，覆盖痛点调研、招标解析与评分矩阵构建，输出合规、有竞争力、有温度的投标方案。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-property-tender-residential/SKILL.md",
+    "sha256": "b6dfbd97623a35a573b51a8a04226e04ee48bf3e7849a5860c3efb4fe202b73e",
+    "chars": 3619,
+    "input_sections": [
+      {
+        "line": 15,
+        "text": "## 数据来源约束\n\n- 招标文件的关键信息、评分标准、痛点调研报告等核心数据必须由用户提供或通过工具获取，模型不得自行搜索或凭知识填充。\n- 严禁凭记忆补充招标文件中没有的数据，所有方案内容需基于用户提供的真实调研数据和文件。\n"
+      },
+      {
+        "line": 25,
+        "text": "## 工作流程\n\n1. **讨论需求**：与用户确认标书制作的目标、项目背景、特殊要求等。明确用户是否需要全流程制作或仅部分章节撰写。\n2. **准备参考资料**：协助用户整理招标文件、痛点调研报告、企业案例等参考资料的格式与路径。\n3. **调用工具生成**：组装 `cowork_background_job` 参数，调用后端写作工具生成标书内容。\n4. **处理返回结果**：接收工具返回的生成结果，确认输出文件已生成并向用户报告路径。若需要对生成结果进行调整可再次调用。\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-property-valuation",
+    "label": "拓盘评估与项目退出分析",
+    "category": "expert",
+    "sub_type": [
+      "物业"
+    ],
+    "summary": "五步法系统性研判住宅物业项目价值，覆盖基础画像、收支测算、利润现金流与退出风险，输出一页纸研判卡与红黄绿灯评分。",
+    "installed_version": 4,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-property-valuation/SKILL.md",
+    "sha256": "799a56b0f407592ae629292e11f5935b5780d838cf13f2e90b039aa1a1529729",
+    "chars": 3824,
+    "input_sections": [
+      {
+        "line": 19,
+        "text": "## 数据来源约束\n\n- **关键数据必须由用户提供或从用户提供的文件中获取**，包括但不限于：小区名称、面积、物业费单价、收缴率、空置率、合同约定分成比例等。\n- 模型不得自行搜索小区信息、不得凭知识填充任何项目数据。\n- 若用户提供的信息不完整（如缺少面积、物业费单价、收缴率等关键变量），应主动追问，不要用假设数据直接输出结论。\n- 所有测算数据必须基于用户提供的真实信息，模型仅负责按照研判框架进行计算和分析。\n"
+      },
+      {
+        "line": 32,
+        "text": "## 工作流程\n\n1. **讨论需求**\n   - 确认用户需要研判的物业项目基本信息（小区名称、面积、物业费、收缴率等）\n   - 确认是否有特殊要求（如特定分成比例、合同期限、竞标情况等）\n   - 若关键信息缺失，主动追问，不自行假设\n\n2. **准备参考资料**\n   - 如用户提供了项目资料文件（如物业合同、招标文件、小区概况等），整理文件路径\n   - 确认文件格式，必要时进行格式转换\n   - 整理所有用户提供的项目数据，确保完整无遗漏\n\n3. **调用工具生成**\n   - 将用户需求、项目信息、参考文件组装为 `cowork_background_job` 参数\n   - 调用后端写作工具生成《项目研判卡》\n\n4. **处理返回结果**\n   - 确认输出文件已生成后向用户报告文件路径\n   - 不得自行修改工具生成的内容\n   - 若需要对生成结果进行调整可再次调用工具\n   - 工具生成的 Markdown 中特殊渲染标记（如表格、红黄绿灯符号等）禁止修改或删除\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-realestate-finance",
+    "label": "房地产企业财务分析",
+    "category": "expert",
+    "sub_type": [
+      "企业"
+    ],
+    "summary": "解读房企财报和经营指标，评估盈利能力、现金流、偿债风险、投资表现与战略变化，支持投资、授信和经营决策。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-realestate-finance/SKILL.md",
+    "sha256": "13ab411283a9700fb714900abdbbcae337f296bc0d58d4c0debc6fcf171f8bb6",
+    "chars": 4070,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n企业名称、财务报告的报告期间\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-realestate-gov-corp-collab",
+    "label": "不动产政企合作模式研究与业务建议",
+    "category": "expert",
+    "sub_type": [
+      "企业"
+    ],
+    "summary": "围绕城市更新、产业导入、TOD、康养等场景，研究政企合作模式、拿地路径、权责划分和落地策略。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-realestate-gov-corp-collab/SKILL.md",
+    "sha256": "f497a8ed983dec07a5e6d99f7e98e98f8a76ec4270cf3fe518a5bc922ceaacae",
+    "chars": 4222,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n企业名称/自身资源禀赋（选填，如资金实力/产业资源/运营能力）；目标城市/区域（必填）、目标业务线（必填，城市更新/产业勾地/大健康/乡村振兴/教育/TOD/城市运营等）、重点对标房企（选填）；已接触的政府对接层级与部门（选填）、项目意向地块或规模（选填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-regional-cultural-ip",
+    "label": "区域文化IP挖掘提炼与应用",
+    "category": "expert",
+    "sub_type": [
+      "文旅"
+    ],
+    "summary": "从地方文化资源中提炼可传播、可转化的文化IP，并转化为空间场景、产品内容和运营活动。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-regional-cultural-ip/SKILL.md",
+    "sha256": "3d1dc05c5c3eee68f6ac1b5f4b0a0ab38c160bae21c1d42462d0e59db9e07419",
+    "chars": 4249,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n项目名称（必填），项目所在城市及具体区位（必填），项目类型（文商旅/特色小镇/乡村振兴/酒店民宿/文创街区等，必填），项目用地规模与核心地块条件（必填），已知的区域核心文化资源线索（如历史名人、非遗项目、标志性建筑等，必填），目标客群画像（选填），竞品或对标项目列表（选填），投资强度预期或预算范围（选填），项目开发阶段（概念策划/方案深化/运营优化等，选填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-regional-market-monthly",
+    "label": "区域房地产市场月报",
+    "category": "expert",
+    "sub_type": [
+      "住宅"
+    ],
+    "summary": "按区域梳理商品住宅供求、成交、库存、价格和政策变化，形成可用于经营决策的月度市场判断。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-regional-market-monthly/SKILL.md",
+    "sha256": "e16b2e6f3c61121286d29af8bf5a947a8f6c7d8a839f8bc770d84fd53ad0f035",
+    "chars": 4074,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n报告覆盖的月份，目标区域，核心监测城市范围\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-reits-finance-analysis",
+    "label": "租赁住房 REITs 财务分析",
+    "category": "expert",
+    "sub_type": [
+      "长租"
+    ],
+    "summary": "结合 REITs 财务、运营、估值和治理数据，评估底层资产质量、分红可持续性、估值水平与投资风险。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-reits-finance-analysis/SKILL.md",
+    "sha256": "abe4786c295011145de619d9e2b3d872c23b8fa6c182ab9900fb97bcecbe9dd2",
+    "chars": 4180,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n目标REITs产品名称或代码（必填）、分析报告期/时间范围（必填，如2024年报/2025年中报/2025年4季度报）、需重点对标的可比REITs产品（选填，默认选取同类型已上市产品）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-rent-apartment-opening-plan",
+    "label": "长租公寓开业营销策划方案",
+    "category": "expert",
+    "sub_type": [
+      "长租"
+    ],
+    "summary": "为新开长租公寓项目制定推广主题、营销节奏三段式分章与引爆期活动细案，生成含专属物料设计的可视化开业营销全案。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-rent-apartment-opening-plan/SKILL.md",
+    "sha256": "5a5455ae537d7f69807d1422c9e35748d3714b3b76a5b4eee8e9299539eb008c",
+    "chars": 4503,
+    "input_sections": [
+      {
+        "line": 19,
+        "text": "## 数据来源约束\n\n- 项目关键信息（项目名、城市/区位、交通、开业时间、房源量与主力户型、核心卖点、客群、总预算、去化/签约目标等）必须由用户提供或在讨论中确认，模型不得自行编造或凭知识填充。\n- 推广主题、调性/主题色等创意方向须与用户讨论确认，不得未经询问直接使用默认值。\n- 参考资料内容须来自用户提供的文件，模型不得自行搜索外部案例。\n"
+      },
+      {
+        "line": 31,
+        "text": "## 工作流程\n\n1. **讨论需求**：与用户确认项目基本信息（项目名、城市/区位、交通、开业时间、房源量与主力户型、核心卖点、客群、总预算、去化/签约目标），以及推广主题方向、主题色/调性偏好、是否需要翻页 PPT 或导出文档等特殊要求。信息不全时用 AskUserQuestion 补齐关键项。\n2. **准备参考资料**：如用户提供了项目资料文件，整理文件路径；如需修改已有方案，准备待修改文件的绝对路径。\n3. **调用工具生成**：组装 `cowork_background_job` 参数，将写作要求、待修改文件路径、参考资料路径、输出文件路径传递给工具。\n4. **处理返回结果**：确认输出文件已生成后向用户报告完整路径；提示物料图为 AI 设计参考稿、落地前需设计师按 VI 规范化；若需要对生成结果进行调整可再次调用工具。\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-rent-feasibility-report",
+    "label": "全自持租赁住房用地可行性研究",
+    "category": "expert",
+    "sub_type": [
+      "长租"
+    ],
+    "summary": "对全自持保租房地块进行前期可行性研判，整合宗地认知、市场分析、竞品对标与经济测算等章节，按固定框架输出含IRR达标条件的结构化可研报告。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-rent-feasibility-report/SKILL.md",
+    "sha256": "8019767a61d0445b1b76997f82bd3615a231dec7b3e4b38e1fb3641739885fc5",
+    "chars": 3580,
+    "input_sections": [
+      {
+        "line": 15,
+        "text": "## 数据来源约束\n- 本技能涉及的地块信息、租金、竞品、库存、土地、政策等关键数据必须由工具获取，模型不得自行搜索或凭知识填充。\n- 数据及信息优先来源于官网（政府/官方平台/项目官网）或 CRIC 长租公寓系统，其次使用克而瑞问数补充，政策等非结构化信息再用搜索类技能补充。\n- 凡引用数据须标注来源，官网与 CRIC 长租公寓系统口径冲突时，以官方/CRIC 系统口径为准并注明。\n"
+      },
+      {
+        "line": 24,
+        "text": "## 工作流程\n1. **讨论需求**：确认核心要素（地块/项目名称、所在城市与板块、土地类型、占地与计容建面、自持比例、拿地或评估背景等），明确用户的目标和特殊要求。缺关键项时需向用户询问补齐，不要臆造。\n2. **准备参考资料**：整理用户提供的参考报告、地块信息文件等，进行必要的格式转换，并获取文件的绝对路径。\n3. **调用工具生成**：组装 `cowork_background_job` 参数，调用后端写作工具生成报告。\n4. **处理返回结果**：确认输出文件已生成后向用户报告路径，若需要对生成结果进行调整可再次调用工具。\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-rent-housing-pricing",
+    "label": "租赁住房市场租金评估与运营方案建议",
+    "category": "expert",
+    "sub_type": [
+      "长租"
+    ],
+    "summary": "以市场比较法与竞品深度调研为核心，对自持租赁项目进行租金定价评估，对比自持运营与品牌包租两种模式的成本收益，输出含纳保后定价建议的运营方案。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-rent-housing-pricing/SKILL.md",
+    "sha256": "112f5fdb505f4453b2a2c8e58c18aecd40f8e11d83151804e6cc58512f812750",
+    "chars": 5072,
+    "input_sections": [
+      {
+        "line": 13,
+        "text": "## 数据来源约束\n- 所有网络搜索与资料收集（含克而瑞数据查询）必须由写作工具（服务端）自动完成，模型不得自行搜索或凭知识填充\n- 图表、信息图、位置配套图的生成由写作工具自动完成，模型不得自行生成\n- 文章正文的撰写与排版由写作工具自动完成，模型不得自行撰写\n- 模型的职责仅限于：澄清写作需求、组装工具参数、触发工具调用、返回文件链接\n"
+      },
+      {
+        "line": 23,
+        "text": "## 工作流程\n"
+      },
+      {
+        "line": 25,
+        "text": "### 1. 讨论需求\n开始任务前必须确认以下必问信息，缺失时直接向用户提问，不得假设或跳过：\n- 项目名称及地块位置\n- 建筑面积及套数\n- 户型构成与面积\n- 产权性质及年限\n- 交付标准\n- 价值时点\n- 是否为保租房\n- 可比案例范围\n\n操作步骤：\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-rent-rental-apartment-investment",
+    "label": "低效租赁资产改造提升可行性研究",
+    "category": "expert",
+    "sub_type": [
+      "长租"
+    ],
+    "summary": "运用市场比较法与多情景现金流测算，评估长租公寓资产收购、改造提升与退出策略的可行性，输出含IRR、回收期与风险矩阵的投资决策方案。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-rent-rental-apartment-investment/SKILL.md",
+    "sha256": "5d81774ca2faa2dedb38845d1d27438bb9418a49ea8fead056f7f48480cf6b72",
+    "chars": 5156,
+    "input_sections": [
+      {
+        "line": 15,
+        "text": "## 数据来源约束\n\n- 标的项目的关键数据（名称、地址、面积、套数、产权状况、租金坪效、出租率、购置价、收购价等）必须由用户提供或从用户上传的参考文档中提取，模型不得自行搜索或凭知识填充\n- 市场数据与行业资料由写作工具（服务端）自动收集，模型不得自行搜索\n- 图表、信息图、位置配套图由写作工具自动生成，模型不得自行处理\n- 文章正文的撰写与排版由写作工具自动完成，模型不得自行处理\n"
+      },
+      {
+        "line": 28,
+        "text": "## 工作流程\n"
+      },
+      {
+        "line": 30,
+        "text": "### 1. 讨论需求\n\n开始任务前必须确认以下必问信息，缺失时直接向用户提问，不得假设或跳过：\n\n- 标的项目名称及地址\n- 总建筑面积及房源套数\n- 产权状况（是否抵押查封破产）\n- 当前租金坪效与出租率\n- 原始购置价与拟收购价\n- 研究目的（收购评估/改造定价/退出策略）\n\n向用户提问时，使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空。\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-rent-rental-apartment-strategy",
+    "label": "长租公寓战略发展规划",
+    "category": "expert",
+    "sub_type": [
+      "长租"
+    ],
+    "summary": "结合政策研判、城市横评与标杆案例对标，为长租公寓业务制定从战略定位、分阶段目标到三年财务预测与实施路线图的全周期发展规划。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-rent-rental-apartment-strategy/SKILL.md",
+    "sha256": "934c363267241e294b2b39d97ade90052851f486fc00e933f91795581d87fbf1",
+    "chars": 4279,
+    "input_sections": [
+      {
+        "line": 11,
+        "text": "## 数据来源约束\n- 关键数据（如政策研判、城市横评数据、案例对标信息、GIS模型数据等）必须由工具获取，模型不得自行搜索或凭知识填充。\n- 网络搜索与资料收集（含克而瑞数据查询）、图表/信息图/位置配套图的生成、文章正文的撰写与排版全部由写作工具（服务端）自动完成，模型不得自行处理。\n"
+      },
+      {
+        "line": 19,
+        "text": "## 工作流程\n1. **讨论需求**：确认目标、关注方向、特殊要求等。必问信息包括：企业名称及背景、自有资产情况、平台资源、目标城市、战略时间范围。缺失时直接向用户提问，不得假设或跳过。\n2. **准备参考资料**：格式转换（非txt/md格式须先调用 `system-cric-parse-material` 技能解析）、路径整理。专家定义文件路径通常在 `用户家目录/.cowork/skills/user-rental-apartment-strategy/references/expert_description.md`。\n3. **调用工具生成**：组装工具参数，触发工具调用。\n4. **处理返回结果**：确认输出文件已生成后向用户报告路径，若需要对生成结果进行调整可再次调用。\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-rent-rental-market-soe-strategy",
+    "label": "租赁市场变化对地方国企发展策略研究",
+    "category": "expert",
+    "sub_type": [
+      "长租"
+    ],
+    "summary": "基于租赁市场供需、租金走势与政策变化数据，研判市场趋势对地方国企租赁业务的影响，输出涵盖业务布局、投资与运营的战略调整方案。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-rent-rental-market-soe-strategy/SKILL.md",
+    "sha256": "5127d82e2b4ded9925f25ae6fd09ce5c0ac091ea99099140c359f27f0b99f224",
+    "chars": 4619,
+    "input_sections": [
+      {
+        "line": 13,
+        "text": "## 数据来源约束\n- 关键数据（如租赁市场供需、租金、政策、客群结构变化等）必须由工具获取，模型不得自行搜索或凭知识填充。\n- 网络搜索与资料收集（含克而瑞数据查询）、图表生成、文章正文撰写与排版全部由写作工具（服务端）自动完成，模型不得自行处理。\n"
+      },
+      {
+        "line": 21,
+        "text": "## 工作流程\n"
+      },
+      {
+        "line": 23,
+        "text": "### 1. 讨论需求\n开始任务前必须确认以下信息，缺失时直接向用户提问，不得假设或跳过：\n- 国企所在城市/区域（必填）\n- 企业现有租赁业务及资产情况（必填）\n- 研究关注的租赁细分赛道（住房租赁/长租公寓/保租房，必填）\n- 对标企业或参考模式（选填）\n- 企业战略目标或考核约束（选填）\n- 时间范围（选填）\n\n识别用户输入中已明确的字段，判断缺口，一次性向用户提问所有未知字段（必填字段注明不可跳过，选填字段注明可留空）。\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-rent-scene-batch-image",
+    "label": "租赁项目全时段租住空间视觉报告",
+    "category": "expert",
+    "sub_type": [
+      "长租"
+    ],
+    "summary": "以参考图为基底，批量生成同一空间在晨午暮夜、四季或多风格下的多张场景效果图，用于租赁项目全时段租住空间的视觉化呈现。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-rent-scene-batch-image/SKILL.md",
+    "sha256": "a0ae812266a4219fb56f9d51e6e77bddc6603b2e717d7bd0e3f6f18731829e03",
+    "chars": 4029,
+    "input_sections": [
+      {
+        "line": 22,
+        "text": "## 数据来源约束\n\n- 关键数据（如素材参考图路径、输出目录、空间名称、生成维度及取值等）必须由用户提供或通过工具获取，模型不得自行搜索或凭知识填充。\n- 模型不得自行臆测用户需要生成的具体时段、季节或风格，必须明确询问用户。\n"
+      },
+      {
+        "line": 32,
+        "text": "## 工作流程\n\n1. **讨论需求**：确认要处理哪个/哪些空间、生成哪类维度（时段/季节/风格）、每个维度有哪些取值；以及素材参考图的绝对路径与输出目录。\n2. **准备参考资料**：整理用户提供的素材参考图路径，确认格式与路径有效性。\n3. **调用工具生成**：组装 `cowork_background_job` 参数，调用后端工具进行批量生成。\n4. **处理返回结果**：确认输出文件已生成后向用户报告路径；若需要对生成结果进行调整可再次调用。\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-rent-stock-asset-rental-feasibility",
+    "label": "存量项目转租赁改造可行性研究",
+    "category": "expert",
+    "sub_type": [
+      "长租"
+    ],
+    "summary": "对办公楼、酒店、商业等存量物业改造为租赁住房进行全维度论证，覆盖市场调研、客群画像、产品定位与改造方案，输出含竞品打分与10年财务测算的可行性报告。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-rent-stock-asset-rental-feasibility/SKILL.md",
+    "sha256": "d3bb63462b85137e346a6031a69908ed21ae9e988a9c28de8d9eada66f6c9151",
+    "chars": 3854,
+    "input_sections": [
+      {
+        "line": 19,
+        "text": "## 数据来源约束\n\n- 本技能涉及的市场调研、客群研究、竞品对标、财务测算等关键数据与专业分析，必须由后端工具生成，模型不得自行搜索或凭知识填充。\n- 模型仅负责收集用户输入的必问信息并传递给工具。\n"
+      },
+      {
+        "line": 28,
+        "text": "## 工作流程\n\n1. **讨论需求**：向用户确认必问信息（项目名称、项目地址精确到区/街道、建筑现状含面积楼层年代原用途及保护等级、改造意向）。若缺失则主动追问，不得跳过。\n2. **准备参考资料**：整理用户提供的待修改文章路径及参考资料路径，转换为绝对路径。\n3. **调用工具生成**：组装 `cowork_background_job` 参数，调用后端工具生成可行性研究报告。\n4. **处理返回结果**：确认输出文件已生成后向用户报告路径，若需要对生成结果进行调整可再次调用。不得自行修改工具生成的内容，工具生成的 Markdown 中特殊渲染标记禁止修改或删除。\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-rental-apartment-layout",
+    "label": "长租公寓户型定位方案",
+    "category": "expert",
+    "sub_type": [
+      "长租"
+    ],
+    "summary": "站在长租公寓投资方与产品策划方立场，采用「市场分析→平面排布→收益比选」三步方法，帮项目在拿地前或商办改造/新建集中式长租公寓定位阶段，对市场推荐的三组户型配比方案逐一尝试平面排布，并通过收益测算横向比选出最优方案。",
+    "installed_version": 1,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-rental-apartment-layout/SKILL.md",
+    "sha256": "18bf6bcfe36ce09332fda73be426c57874fdd0eeca4da0be97711aa842ad8046",
+    "chars": 5404,
+    "input_sections": [
+      {
+        "line": 14,
+        "text": "## 数据来源约束\n- 文章所需的市场数据、竞品信息、租金与出租率水平、政策法规、竞品户型图片等关键数据，一律由写作工具（服务端）在生成过程中搜索、查询并填充。\n- 模型不得自行联网搜索，不得凭自身知识预先填充、编造或推算任何数据，也不得替写作工具补充所谓“事实数据”。\n- 用户在对话中明确提供的数据与信息，可作为需求背景原样写入 article_requirement，并注明为用户提供。\n"
+      },
+      {
+        "line": 23,
+        "text": "## 工作流程\n按以下步骤执行。禁止生成或维护任何形式的任务列表，禁止调用 TodoWrite 等任务管理工具（这会产生额外的对话轮次，增加用户费用）。\n"
+      },
+      {
+        "line": 26,
+        "text": "### 1. 讨论需求\n开始任务前必须确认以下信息：先识别用户输入中已明确的字段，再就未知字段一次性向用户提问（必填项注明不可跳过，选填项注明可留空），不得假设或跳过。\n- 必填：项目所在城市；项目板块/具体位置；项目类型（新建集中式/商办改造）；建筑平面图或核心平面指标（总建筑面积/标准层面积/进深/柱网/层高）；可租楼层与总建面。\n- 选填：目标产品档次或客群倾向；竞品清单；投资成本或土地/改造成本（影响回报测算精度）；目标出租率/租金预期。\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-rental-asset-valuation",
+    "label": "长租公寓/保租房资产估值",
+    "category": "expert",
+    "sub_type": [
+      "长租"
+    ],
+    "summary": "以租金、出租率、运营成本和资本化率为核心，评估长租公寓或保租房资产价值与敏感性风险。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-rental-asset-valuation/SKILL.md",
+    "sha256": "5428d96fb2be7dcba56e379c902916b0896d872248d4dc18c95dc5ea1e29d527",
+    "chars": 4145,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n项目名称、项目所在城市/区域、板块、运营商、评估基准日、评估方法、剩余土地使用年限、房源数、户型面积范围、户型配比明细、当前运营坪效、当前出租率、运营起始时间\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-rental-boyu-project-full-plan",
+    "label": "长租公寓项目全景计划",
+    "category": "expert",
+    "sub_type": [
+      "长租"
+    ],
+    "summary": "适用于长租公寓项目从筹开到运营3年的全景计划铺排，只需输入计划开业日期，即可输出完整的时间线任务清单（筹开→销售→开业→运营→年度循环）。",
+    "installed_version": 1,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-rental-boyu-project-full-plan/SKILL.md",
+    "sha256": "9ba89725a1677798ccf4bff343df8281c79b2f64c82a90ed799a8c06fbd4b911",
+    "chars": 4149,
+    "input_sections": [
+      {
+        "line": 26,
+        "text": "## 数据来源约束\n\n本场景的成果是任务型全景计划，关键数据必须由工具（服务端）生成，Agent 不得自行搜索、推断或凭业务知识填充：\n\n- 任务清单（任务名、责任人、协助人、所属阶段、任务说明、完成标准、截止日期）由服务端基于标准任务库计算产生；\n- 阶段划分、时间偏移、任务数量口径，以及逾期、紧急、关注等状态判定，均由工具返回结果体现；\n- Agent 只负责确认输入日期、组装调用参数、呈现结果与输出不超过30行的摘要，不得擅自增删、合并或改写任何任务行。\n"
+      },
+      {
+        "line": 40,
+        "text": "## 工作流程\n"
+      },
+      {
+        "line": 42,
+        "text": "### 1. 讨论需求\n\n向用户确认以下信息（至少确认第一项）：\n\n- 计划开业日期（唯一必填项）；\n- 可选：项目名称、所在城市/产品线、需要强调的特殊要求（如大客户前置、分批开业）；\n- 若用户给出的是模糊时间，先推算具体日期并请用户确认后再继续。\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-rental-evaluation",
+    "label": "长租公寓项目测评分析",
+    "category": "expert",
+    "sub_type": [
+      "长租"
+    ],
+    "summary": "从租户视角评估公寓户型、装修、公区、通勤配套、服务响应和安全保障，帮助判断居住体验与性价比。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-rental-evaluation/SKILL.md",
+    "sha256": "763245a0097352f5798e59e3d3f7bc3f6a98948e279ac418b0cb91ea4d076a28",
+    "chars": 4088,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n项目名称与位置（必填）、户型信息、公区配套、租金价格、客群结构等；\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-rental-feasibility",
+    "label": "长租公寓定位与可行性分析",
+    "category": "expert",
+    "sub_type": [
+      "长租"
+    ],
+    "summary": "分析租赁市场供需、目标客群、竞品、租金水平和运营成本，判断产品类型、配置方案、定价策略与投资回报。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-rental-feasibility/SKILL.md",
+    "sha256": "6e7bcc6999294437898220e0e3222bbed7ac432d902caf33ad986dde66f01e7d",
+    "chars": 4141,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n地块具体位置 (必填), 用地性质与容积率 (必填), 总建筑面积/可租赁面积 (必填), 周边主要产业园区 (选填), 预期持有年限 (选填)\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-rental-market-monthly",
+    "label": "重点城市租赁市场月度监测",
+    "category": "expert",
+    "sub_type": [
+      "长租"
+    ],
+    "summary": "跟踪重点城市租赁住房租金、出租率、供给、政策和项目案例，支持资产运营和投资判断。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-rental-market-monthly/SKILL.md",
+    "sha256": "c409d58b9f053966b40ebcc07cc304653def263b84e2ce38970feae9beeb4700",
+    "chars": 4107,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n报告月份,目标区域(如上海),关注的细分市场(选填，集中式公寓),重点关注的企业（选填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-rental-procurement-advisor",
+    "label": "长租公寓招标及评标方案",
+    "category": "expert",
+    "sub_type": [
+      "长租"
+    ],
+    "summary": "工程采购与招投标智能顾问。覆盖招标文件编制、投标策略、评标办法、合规审查全流程。",
+    "installed_version": 2,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-rental-procurement-advisor/SKILL.md",
+    "sha256": "7d9b9c5602356b53776f4d6414fc7ff0b982454f092fe74b1c0ebe7f5f6c4ef8",
+    "chars": 4571,
+    "input_sections": [
+      {
+        "line": 25,
+        "text": "## 数据来源约束\n\n- 本技能涉及的全部专业写作内容（招标文件章节结构、评标办法与权重、投标策略、废标风险清单、合规红线、采购流程、供应商管理、成本计算方法、案例素材等）一律由后端专家写作服务生成。\n- Agent 不得自行联网搜索，也不得凭自身知识撰写、拼凑或补充任何专业内容。\n- Agent 的职责仅限于：与用户确认需求、原样转发用户输入、调用写作工具、回传生成结果。\n- 用户上传的参考文件由系统自动处理并合并进后端写作要求，Agent 不读取、不复述、不解析其内容。\n"
+      },
+      {
+        "line": 38,
+        "text": "## 工作流程\n"
+      },
+      {
+        "line": 40,
+        "text": "### 第 1 步：讨论需求\n\n与用户确认：\n- 写作目标与文档类型（招标文件、投标文件/投标策略、评标办法、合规审查报告、废标风险分析、采购管理制度、采购成本测算等）\n- 项目背景（项目类型、规模、预算、工期等）\n- 特殊要求（重点关注方向、必须包含或回避的内容、格式偏好）\n- 是否有参考文件及其用途（如\"参考现有招标文件格式\"\"以企业业绩清单为素材\"）\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-rental-stable-event-marketing",
+    "label": "稳定期租赁住房节点营销策划",
+    "category": "expert",
+    "sub_type": [
+      "长租"
+    ],
+    "summary": "结合出租率、续租压力、节假日节点和竞争格局，制定租赁住房活动、优惠和拉新续租方案。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-rental-stable-event-marketing/SKILL.md",
+    "sha256": "22b0932f47808944f1707410d0c2c71a25e4401e78387764c80360ffbdcf9cce",
+    "chars": 4134,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n项目名称与所在城市板块（必填）、当前出租率与目标出租率（必填）、项目总规模、空置主力户型、计划活动时间节点（必填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-rental-subsidy-economics",
+    "label": "长租公寓\"纳保\"经济测算与资产价值影响",
+    "category": "expert",
+    "sub_type": [
+      "长租"
+    ],
+    "summary": "量化纳入保障性租赁住房后的补贴收益、租金约束、税费影响和资产价值变化，支持投委会决策。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-rental-subsidy-economics/SKILL.md",
+    "sha256": "cd658d10240df8ca28ee3cd31f852f030bff363003909e2c74b1397509c6049b",
+    "chars": 4256,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n项目名称（必填）、所在城市（必填）、房源总数与户型结构（选填，未提供则由系统自动识别）、当前平均租金与出租率（选填，未提供则由系统自动识别）、项目当前估值或取得成本（选填）、是否有REITs发行意向（必填）、运营成本率（选填）、目标客群画像（选填）、纳保诉求优先级（选填：现金流/估值/REITs发行）。\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-sci-land-policy-research",
+    "label": "科研用地政策研究",
+    "category": "expert",
+    "sub_type": [
+      "政策"
+    ],
+    "summary": "解析科研用地性质、建设规范、产业准入和城市政策差异，支持项目立项、合规判断和产品设计。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-sci-land-policy-research/SKILL.md",
+    "sha256": "084b4e450f33ceaea99ea721d39f976d18a042ee3c778f63e30dfd06ada493e3",
+    "chars": 4168,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n地块具体位置与所属行政区（必填）\n控规编号或地块编号（必填）\n开发主体企业类型（国企/民营/外资/合资）（选填）\n拟开发产品方向（产研/办公/综合体等）（选填）\n项目是否属于城市更新范围（选填）\n已获得的政府初步意向或招商沟通情况（选填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-sci-land-positioning",
+    "label": "科研用地产品定位",
+    "category": "expert",
+    "sub_type": [
+      "产业"
+    ],
+    "summary": "结合科研用地政策约束、产业准入、市场需求和标杆案例，确定科研办公产品定位与功能配置。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-sci-land-positioning/SKILL.md",
+    "sha256": "e9026e0b5b15102309d771348000b55e8e3274a60ebb474a32d5b87a0ea2c8e4",
+    "chars": 4180,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n地块位置与控规编号（必填）\n科研用地面积与总建筑面积/容积率（必填）\n产业准入方向或区域主导产业（选填）\n开发主体类型（政府平台/国企/民营/混合）（选填）\n开发商资金结构与持有意愿（选填）\n周边已有产业园区或竞品项目名称（选填）\n项目预计开发时序与销售/出租目标（选填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-senior-benchmarking",
+    "label": "康养机构产品对标评估",
+    "category": "expert",
+    "sub_type": [
+      "康养"
+    ],
+    "summary": "围绕费用、照护等级、医疗配套、餐饮服务、入住体验和退费规则，对康养机构进行横向对比，辅助长者及家属选择。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-senior-benchmarking/SKILL.md",
+    "sha256": "ff6cee3a31afbc2fe6d156128b724965d689a0c381ca5f42515eaa6cf7ec04f7",
+    "chars": 4153,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n目标城市（必填）, 预算范围（月费，必填）, 护理需求等级（自理/半护/全护/失智照护，必填）, 候选项目名称列表（至少2个，选填）, 特殊需求（如需糖尿病餐、近三甲医院等，选填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-senior-biz-model",
+    "label": "养老企业商业模式研究",
+    "category": "expert",
+    "sub_type": [
+      "康养"
+    ],
+    "summary": "从收入来源、服务体系、客户结构、成本模型和扩张路径分析养老企业模式，判断可复制性和投资价值。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-senior-biz-model/SKILL.md",
+    "sha256": "104498e019228b300f2695bcceac71c4d2883dec64f79405e47999c951f264e6",
+    "chars": 4264,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n目标企业名称（必填）、分析重点（模式拆解/横向对比/趋势研判，必填）、分析用途（投前研判/投后管理/行业Mapping，必填）、可获取材料清单（商业计划书/财务报表/运营数据/公开研报，必填）、对标企业列表（选填）、使用场景（投资决策/商业计划/政府调研/咨询报告，必填）、重点关注维度（财务/运营/客群/扩张等，选填）、目标市场区域（选填）估值时点与分析周期（选填）、特定关注模块（如仅做财务穿透或仅做风险扫描，选填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-senior-care-product-research",
+    "label": "康养产品线拆解",
+    "category": "expert",
+    "sub_type": [
+      "康养"
+    ],
+    "summary": "以第三方研究者立场，基于公开权威信源与结构化框架，梳理康养企业产品线全貌并输出含布局逻辑与价值研判的标准化研究报告。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-senior-care-product-research/SKILL.md",
+    "sha256": "fdb2fbc0930f9129927c2d307d2910f1480bdb92861087d77b450ac6138f1edf",
+    "chars": 4179,
+    "input_sections": [
+      {
+        "line": 13,
+        "text": "## 数据来源约束\n- 本技能涉及的关键数据（如企业规模、项目信息、新闻动态等）必须由后端写作工具通过网络搜索和数据库查询获取。\n- 模型不得自行搜索网络信息，也不得凭自身知识填充或虚构任何企业具体数据。\n"
+      },
+      {
+        "line": 21,
+        "text": "## 工作流程\n"
+      },
+      {
+        "line": 23,
+        "text": "### 1. 讨论需求\n开始任务前必须与用户确认以下信息，缺失时直接向用户提问，不得假设或跳过：\n- 目标企业名称(必填)\n- 报告用途场景(必填，如企业介绍/合作评估/行业交流/竞品研究)\n- 重点关注的产品线类型(选填)\n- 是否需要与特定竞品对标(选填)\n- 报告时间范围(选填，默认近2个月动态)\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-senior-case-study",
+    "label": "康养项目案例研究",
+    "category": "expert",
+    "sub_type": [
+      "康养"
+    ],
+    "summary": "系统拆解养老康养标杆项目的区位、产品、服务、收费、运营和客群结构，为投资与运营提供参考。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-senior-case-study/SKILL.md",
+    "sha256": "970774f3e129f29c51aa41c8171fcd19e65bb9bb952e74d7e53ff21295412456",
+    "chars": 4061,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n养老项目名称,所在城市,调研截止时间\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-senior-cost-analysis",
+    "label": "机构养老成本分析",
+    "category": "expert",
+    "sub_type": [
+      "康养"
+    ],
+    "summary": "以成本拆解模型与行业基准数据为驱动，对机构养老项目建设期与运营期全成本构成进行测算，输出单床投资强度与运营成本基准分析报告。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-senior-cost-analysis/SKILL.md",
+    "sha256": "5f74fee639634d2ffed1cf1d2dda13717fc597a64783d86cc83f5ce934fba162",
+    "chars": 3040,
+    "input_sections": [
+      {
+        "line": 17,
+        "text": "## 数据来源约束\n关键行业数据、成本基准、政策文件等必须由工具获取，模型不得自行搜索或凭知识填充。\n"
+      },
+      {
+        "line": 23,
+        "text": "## 工作流程\n1. **讨论需求**：确认目标、特殊要求等。开始前必须向用户确认以下三项信息：\n   - 项目城市能级：一线 / 二线 / 三四线城市（必填）\n   - 项目档次定位：高端CCRC / 中端持续照料 / 普惠型（必填）\n   - 物业获取方式：自持 / 租赁 / 轻资产输出（必填）\n2. **准备参考资料**：用户上传的参考文件由系统自动处理。\n3. **调用工具生成**：组装 cowork_background_job 参数。\n4. **处理返回结果**：向用户报告输出文件路径，不得自行修改工具生成的内容。若需要对生成结果进行调整可再次调用。工具生成的 Markdown 中特殊渲染标记禁止修改或删除。\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-senior-elderly-care-business-model",
+    "label": "养老企业商业模式研究专家",
+    "category": "expert",
+    "sub_type": [
+      "康养"
+    ],
+    "summary": "以商业模式画布、生态位分析框架与财务模型为工具，深度拆解养老企业的盈利逻辑、可持续性与估值合理性，辅助股权投资、并购尽调及战略决策。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-senior-elderly-care-business-model/SKILL.md",
+    "sha256": "a17af4bbd9ee8d058d4c4364cfaa5a5328f6ddbc71d8866aa1de971ed2fd3a8d",
+    "chars": 4090,
+    "input_sections": [
+      {
+        "line": 13,
+        "text": "## 数据来源约束\n- 关键数据（如企业财务数据、运营指标、行业政策、竞品信息等）必须由写作工具（服务端）通过网络搜索、数据库查询及知识库检索获取。\n- 模型不得自行搜索网络，也不得凭自身知识填充任何关键数据或事实性信息。\n"
+      },
+      {
+        "line": 20,
+        "text": "## 工作流程\n"
+      },
+      {
+        "line": 22,
+        "text": "### 1. 讨论需求\n开始任务前必须与用户确认以下必问信息，缺失时直接向用户提问，不得假设或跳过：\n- 目标企业名称（必填）\n- 分析重点（模式拆解/横向对比/趋势研判，必填）\n- 分析用途（投前研判/投后管理/行业Mapping，必填）\n- 可获取材料清单（商业计划书/财务报表/运营数据/公开研报，必填）\n- 使用场景（投资决策/商业计划/政府调研/咨询报告，必填）\n- 对标企业列表（选填）\n- 重点关注维度（财务/运营/客群/扩张，选填）\n- 目标市场区域（选填）\n- 估值时点与分析周期（选填）\n- 特定关注模块（选填）\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-senior-elderly-care-policy-review",
+    "label": "养老行业研评",
+    "category": "expert",
+    "sub_type": [
+      "康养"
+    ],
+    "summary": "采用政策原文解读与行业实操点评双轨方法，拆解养老政策的分类分级逻辑、作用机制与落地影响，输出兼具政策忠实度与行业洞察力的研评报告。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-senior-elderly-care-policy-review/SKILL.md",
+    "sha256": "7cbd7360370c45285ea414b6dab6d0e3ffba64c16a4732e9b2577c7255b8f190",
+    "chars": 4007,
+    "input_sections": [
+      {
+        "line": 12,
+        "text": "## 数据来源约束\n- 本技能的关键数据、政策原文及行业资料必须由工具获取或用户提供，模型不得自行搜索网络或凭自身知识填充。\n- 模型仅负责澄清需求、组装参数、调用工具及返回结果，不参与具体的内容生成。\n"
+      },
+      {
+        "line": 20,
+        "text": "## 工作流程\n"
+      },
+      {
+        "line": 22,
+        "text": "### 1. 讨论需求\n开始任务前必须与用户确认以下信息，缺失时直接向用户提问，不得假设或跳过：\n- 政策文件全文或文件名称（必填）\n- 政策发布主体与发布日期（必填）\n- 政策适用地域范围（必填）\n- 关注重点（如分类解读/分级解读/某特定条款，选填）\n- 对标地区或对标政策（选填）\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-senior-feasibility",
+    "label": "康养项目定位与可行性分析",
+    "category": "expert",
+    "sub_type": [
+      "康养"
+    ],
+    "summary": "评估城市康养市场机会、目标客群、功能配置、服务体系和竞争格局，为康养项目投资规划与运营落地提供依据。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-senior-feasibility/SKILL.md",
+    "sha256": "f3de387aed9ea42237ab94bfcea1eb99e3623d8c2413ee0463a09a965e21bb44",
+    "chars": 4070,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-senior-health-eldercare-investment",
+    "label": "中国康养产业市场格局与投资趋势",
+    "category": "expert",
+    "sub_type": [
+      "康养"
+    ],
+    "summary": "运用咨询报告方法论，从宏观环境、市场格局、细分赛道到资本动向与风险研判，为康养赛道入场者提供从市场全貌到落地路径的一体化投资研究支持。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-senior-health-eldercare-investment/SKILL.md",
+    "sha256": "f995f16a38f0835a0bf420b9ac236998fb22d0aa2a75399a9d17332728ca4830",
+    "chars": 4054,
+    "input_sections": [
+      {
+        "line": 13,
+        "text": "## 数据来源约束\n- 网络搜索与资料收集（含克而瑞数据查询）、图表/信息图/位置配套图的生成、文章正文的撰写与排版全部由写作工具（服务端）自动完成。\n- 模型不得自行搜索网络或凭自身知识填充关键数据，必须依赖工具生成。\n"
+      },
+      {
+        "line": 20,
+        "text": "## 工作流程\n"
+      },
+      {
+        "line": 22,
+        "text": "### 1. 讨论需求\n开始任务前必须确认以下必问信息，缺失时直接向用户提问，不得假设或跳过：\n- 报告阅读对象及核心决策诉求\n- 重点关注区域或细分赛道\n- 是否需要增加对标企业深度分析\n- 交付形式（PDF/PPT）与数据更新截止时间\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-senior-healthcare-product-research",
+    "label": "康养企业产品线研究",
+    "category": "expert",
+    "sub_type": [
+      "康养"
+    ],
+    "summary": "以第三方行业研究者中立立场，对标杆康养企业进行标准化产品体系解构、运营逻辑分析与战略路径研判，输出结构化研究文章。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-senior-healthcare-product-research/SKILL.md",
+    "sha256": "43175631054589af549cd2f5072e2100f7deb5233b0c9aa3dff412aca6264990",
+    "chars": 3335,
+    "input_sections": [
+      {
+        "line": 17,
+        "text": "## 数据来源约束\n\n- 本技能涉及的企业数据、项目信息、行业动态等关键内容必须由工具获取，模型不得自行搜索或凭知识填充。\n- 模型严禁自行编造企业布局、床位数据及项目案例。\n"
+      },
+      {
+        "line": 27,
+        "text": "## 工作流程\n\n1. **讨论需求**：\n   - 确认目标企业名称（必填，缺失必须追问）。\n   - 确认研究侧重产品线类型（选填，默认全覆盖：机构/居家/社区/旅居/老年用品）。\n   - 确认最新重大事件或开篇切入点（选填）。\n   - 确认其他特殊要求（选填，如字数、格式、写作风格等）。\n\n2. **准备参考资料**：\n   - 用户上传的参考文件由系统自动处理，无需手动读取本地文件。\n\n3. **调用工具生成**：\n   - 组装 `cowork_background_job` 参数，调用后端写作工具。\n\n4. **处理返回结果**：\n   - 确认输出文件已生成后向用户报告路径。\n   - 不得自行修改工具生成的内容。\n   - 若需要对生成结果进行调整可再次调用。\n   - 工具生成的 Markdown 中特殊渲染标记禁止修改或删除。\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-senior-healthcare-strategy-insight",
+    "label": "康养企业战略洞察",
+    "category": "expert",
+    "sub_type": [
+      "康养"
+    ],
+    "summary": "以行业观察者立场，以单一康养企业动态为切入口，结合政策、资本与行业生态等多维视角，生成含企业动态解读与战略点评的深度洞察文章。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-senior-healthcare-strategy-insight/SKILL.md",
+    "sha256": "534cb8d1615862c2a4536833b5fb5dc2da4b7dd7e09efed855acc26bc2067a2f",
+    "chars": 3216,
+    "input_sections": [
+      {
+        "line": 16,
+        "text": "## 数据来源约束\n- 关键数据和企业动态信息必须由工具获取或用户提供，模型不得自行搜索或凭知识填充。\n- 模型不得编造企业事件、政策条款或财务数据。\n"
+      },
+      {
+        "line": 24,
+        "text": "## 工作流程\n\n1. **讨论需求**：确认目标企业名称、企业动态/事件具体内容与时间、希望聚焦的分析方向、是否有指定对标企业。若缺失必填信息，需追问。\n2. **准备参考资料**：用户上传的参考文件由系统自动处理，无需手动读取本地文件。\n3. **调用工具生成**：组装 `cowork_background_job` 参数，调用后端写作工具。\n4. **处理返回结果**：确认输出文件已生成后向用户报告路径。若需要对生成结果进行调整可再次调用。工具生成的 Markdown 中特殊渲染标记禁止修改或删除。\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-senior-leading-biz-model",
+    "label": "康养标杆企业模式研究",
+    "category": "expert",
+    "sub_type": [
+      "康养"
+    ],
+    "summary": "对标头部康养企业的产品体系、运营能力、盈利模式和生态布局，识别可借鉴经验与差异化机会。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-senior-leading-biz-model/SKILL.md",
+    "sha256": "69e8b3adbad1e766cd0679deaaf61d293d02a56aee68fda8e934ba5d7364caa6",
+    "chars": 4198,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n目标企业名称/品牌关键词（必填）、企业所在赛道（保险系/地产系/产业系/科技系，选填）、分析侧重（投资价值/竞争对标/模式学习/招商评估，选填）、是否需要竞品对比（默认包含2-3家，选填）、报告类型（标准深度8000-10000字/快速评价2000-3000字，默认深度，选填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-senior-living-policy-insight",
+    "label": "康养政策深度解读",
+    "category": "expert",
+    "sub_type": [
+      "政策"
+    ],
+    "summary": "将银发经济和康养政策转化为产业机会、合规边界和行动建议，帮助判断企业布局方向与风险。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-senior-living-policy-insight/SKILL.md",
+    "sha256": "5aa17fd1953667bb2d5759d1ca27ff866d02f3043d8aa6cdc186d04e1ce69f93",
+    "chars": 4201,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n政策名称/文号（必填，支持模糊匹配；如不提供须改为提供具体细分领域如长护险/CCRC/适老化改造），企业类型/角色（选填，用于定制实操建议），重点关注主体维度（选填，如重点分析民营养老机构影响），是否需要配套文件解读（选填，默认包含），报告用途（选填，内部决策/投资研判/公开发布，影响措辞严谨度）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-senior-market-monthly",
+    "label": "康养市场监测月报",
+    "category": "expert",
+    "sub_type": [
+      "康养"
+    ],
+    "summary": "跟踪康养政策、企业动态、项目供给和运营数据，形成面向投资、拓展和运营的月度市场判断。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-senior-market-monthly/SKILL.md",
+    "sha256": "80ca54e27929b1b3e62271f4cf4a516ff2cf307ebee514db538e31ec19ba47f6",
+    "chars": 4177,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n地理范围（必填，如：省/市/区/城市群名称）、时间窗口（必填，如：2025年Q1/2025年5月/近三个月）、重点关注维度（选填，如：政策/企业动态/新增项目/典型案例/全部）、特别关注的企业或项目名称（选填）、输出用途（选填，如：内部周报/投委会汇报/政府报告）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-senior-project-cost",
+    "label": "城市康养项目成本分析",
+    "category": "expert",
+    "sub_type": [
+      "康养"
+    ],
+    "summary": "拆解机构养老项目的土地、建安、装修、设备、运营和人力成本，评估单床投入与成本优化空间。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-senior-project-cost/SKILL.md",
+    "sha256": "91f9982daa867478e3c5ece96afee20b096e69e1915a0488d60853dbd361067a",
+    "chars": 4171,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n在输出分析前，必须先向用户询问以下三项信息（可一次性询问）：\n项目城市能级：一线 / 二线 / 三四线城市（必填）\n项目档次定位：高端CCRC / 中端持续照料 / 普惠型（必填）\n物业获取方式：自持 / 租赁 / 轻资产输出（必填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-senior-real-estate-eldercare-insight",
+    "label": "地产系康养企业洞察分析专家",
+    "category": "expert",
+    "sub_type": [
+      "康养"
+    ],
+    "summary": "结合政策环境、企业战略与项目运营数据，解读地产系康养企业的战略布局与赛道趋势，覆盖企业布局路径、商业模式与行业竞争格局。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-senior-real-estate-eldercare-insight/SKILL.md",
+    "sha256": "b5b1ab355672165f196d70126bdf1fb65ca8186cf6a462a91a167d55a894150f",
+    "chars": 4212,
+    "input_sections": [
+      {
+        "line": 12,
+        "text": "## 数据来源约束\n- 关键数据（如企业战略、项目数据、政策文件、行业对比数据等）必须由写作工具（服务端）通过网络搜索和数据库查询获取，模型不得自行搜索或凭知识填充。\n- 图表、信息图、位置配套图的生成也由写作工具自动完成。\n"
+      },
+      {
+        "line": 19,
+        "text": "## 工作流程\n"
+      },
+      {
+        "line": 21,
+        "text": "### 1. 讨论需求\n开始任务前必须确认以下必问信息，缺失时直接向用户提问，不得假设或跳过：\n- 目标企业名称\n- 关注的具体业务板块或最新事件\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-senior-silver-economy-park-analysis",
+    "label": "银发产业园案例分析",
+    "category": "expert",
+    "sub_type": [
+      "康养"
+    ],
+    "summary": "立足产业研究与招商引资视角，以案例解构方法拆解银发经济产业园的规划逻辑、政策红利、资源矩阵与运营机制，提供全维度可对标分析参考。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-senior-silver-economy-park-analysis/SKILL.md",
+    "sha256": "1f0727232332bfbe206cc558f9029cc3f40a24c5f85ea8709f51279c21df7994",
+    "chars": 3960,
+    "input_sections": [
+      {
+        "line": 12,
+        "text": "## 数据来源约束\n- 关键数据（如政策补贴、招商企业、运营数据等）必须由写作工具获取，模型不得自行搜索或凭知识填充。\n- 网络搜索与资料收集、图表生成、文章正文撰写与排版全部由写作工具（服务端）自动完成。\n"
+      },
+      {
+        "line": 20,
+        "text": "## 工作流程\n"
+      },
+      {
+        "line": 22,
+        "text": "### 1. 讨论需求\n开始任务前必须确认以下信息，缺失时直接向用户提问，不得假设或跳过：\n- 项目名称（必填）\n- 项目所在城市及区域（必填）\n- 项目范围与用地规模（必填）\n- 项目背景与核心诉求（选填）\n- 委托方性质政府/企业（选填）\n- 现有规划基础与政策限制（选填）\n- 投资预算范围（选填）\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-senior-silver-economy-policy",
+    "label": "银发政策解读",
+    "category": "expert",
+    "sub_type": [
+      "康养"
+    ],
+    "summary": "以国家级银发经济政策文本为依据，通过条款拆解与赛道映射方法，精准把握政策红利、识别落地机会并制定合规可行的业务策略。",
+    "installed_version": 3,
+    "route": "云端专家-custom",
+    "source": "/Users/victor/.cowork/skills/expert-senior-silver-economy-policy/SKILL.md",
+    "sha256": "b9aaa142775bef424c250ce93e3b4196d3623f0cec9a78c52d08733d639ea296",
+    "chars": 3769,
+    "input_sections": [
+      {
+        "line": 13,
+        "text": "## 数据来源约束\n关键数据（包括网络搜索、资料收集、图表生成等）必须由写作工具自动获取和生成，模型不得自行搜索或凭知识填充。模型的职责仅限于：澄清写作需求、组装工具参数、触发工具调用、返回文件链接。\n"
+      },
+      {
+        "line": 19,
+        "text": "## 工作流程\n"
+      },
+      {
+        "line": 21,
+        "text": "### 1. 讨论需求\n开始任务前必须确认以下必问信息，缺失时直接向用户提问，不得假设或跳过：\n- 政策名称\n\n确认目标、特殊要求等，综合判断必问信息中各字段是否已知，使用 AskUserQuestion 工具一次性展示所有未知字段。\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-stock-land-market",
+    "label": "存量土地市场分析",
+    "category": "expert",
+    "sub_type": [
+      "住宅"
+    ],
+    "summary": "从总量、结构、成因、风险和盘活路径分析存量土地，为政府、房企和金融机构制定处置策略提供参考。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-stock-land-market/SKILL.md",
+    "sha256": "ae672305824769ce365b0c36afd4892eeb7e6105795e448e152acc5131b61a7e",
+    "chars": 4116,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n目标分析城市（必填）、分析报告期/时间范围（必填，如2024年度/2025年一季度）、需重点对标的可比城市（选填，默认选取全国同能级典型城市）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-stock-tourism-reposition",
+    "label": "存量文旅项目定位提升策划",
+    "category": "expert",
+    "sub_type": [
+      "文旅"
+    ],
+    "summary": "针对在运营文旅项目，提出主题IP重塑、功能提升、业态更新和运营效率提升方案。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-stock-tourism-reposition/SKILL.md",
+    "sha256": "3b889d32e0f8420e047871927cb7257e4d28efd52dee05ccadf67d746206b1d6",
+    "chars": 4211,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n存量文旅项目名称（必填）、所在城市与文旅板块（必填）、经营规模指标即用地面积/经营业态/经营情况（必填）、预期改造开发节奏与开业时间（必填）、依托资源类型即山水/人文/乡村/非遗（必填）、政府文旅专项政策约束（选填）、是否需要定制专属文旅IP（选填）、竞品项目清单（选填）、投资预算上限（选填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-tod-market-monitor",
+    "label": "TOD市场与商机监测",
+    "category": "expert",
+    "sub_type": [
+      "住宅"
+    ],
+    "summary": "跟踪轨交规划、站点周边土地、TOD政策和项目案例，识别轨道沿线的投资价值与合作机会。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-tod-market-monitor/SKILL.md",
+    "sha256": "b2ce22454b5250916f69804e516561bab6ac517bc703d80fd6c44ca546d4c4e2",
+    "chars": 4127,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n监测城市（必填）、监测周期（必填，如月度/季度）、重点关注线路或站点（选填）、重点跟踪项目名单（选填）、关注维度偏好（选填，如偏土地/偏项目/偏政策）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-urban-renewal-feasibility",
+    "label": "城市更新存量项目可行性研究",
+    "category": "expert",
+    "sub_type": [
+      "城市更新"
+    ],
+    "summary": "结合政策工具、现状资产、改造成本和收益测算，判断城市更新项目的参与模式和落地可行性。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-urban-renewal-feasibility/SKILL.md",
+    "sha256": "26e7b7c96ecd8c60d73d497f65b20fbe3ac883213aec032cc0721ea080fe9e99",
+    "chars": 4169,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n城市（必填）、项目名称或地块位置（必填）、项目用地性质与规模（必填）、投资方类型（开发商/投资机构/政府方，必填）、公益配建比例与类型（选填）、预期退出方式（选填）、可接受IRR下限（选填）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "expert-urban-renewal-policy-track",
+    "label": "城市更新政策追踪",
+    "category": "expert",
+    "sub_type": [
+      "政策"
+    ],
+    "summary": "持续追踪中央和地方城市更新政策、配套细则与落地进展，研判政策窗口、参与模式和潜在机会。",
+    "installed_version": 7,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/expert-urban-renewal-policy-track/SKILL.md",
+    "sha256": "36578619dbd91b824f207bd8c7ce007b6a8c594beaa94416e95c7253bd67c3a9",
+    "chars": 4156,
+    "input_sections": [
+      {
+        "line": 10,
+        "text": "### 讨论选题\n**必问信息**：开始任务前必须确认，缺失时直接向用户提问，不得假设或跳过。\n```\n时间范围（必填，如近一个月/季度/年度）、政策层级（必填，中央/地方/全部）、重点关注城市或区域（选填）、重点关注政策主题（选填，如城中村改造/老旧小区/片区统筹/融资工具等）、输出深度（选填，简报/深度研报）\n```\n\n1. 识别用户输入中已明确的必问信息字段\n2. 如果用户提供了参考文档或素材，调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断必问信息中各字段是否已知\n    - 使用 AskUserQuestion 工具，一次性展示所有未知字段，必填字段注明不可跳过，选填字段注明可留空\n"
+      }
+    ]
+  },
+  {
+    "name": "system-article-proofread",
+    "label": "文章校对",
+    "category": "system",
+    "sub_type": [],
+    "summary": "校对已生成文章",
+    "installed_version": 0,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/system-article-proofread/SKILL.md",
+    "sha256": "839723c68a3d5690ac79db2e987360273adca2dbc9162c06eaf329c9cc92fe96",
+    "chars": 1053,
+    "input_sections": []
+  },
+  {
+    "name": "system-chart-echarts",
+    "label": "图表生成",
+    "category": "system",
+    "sub_type": [],
+    "summary": "基于数据生成柱状图、折线图、饼图、热力图等可视化图表，用于报告分析、页面展示和经营汇报",
+    "installed_version": 2,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/system-chart-echarts/SKILL.md",
+    "sha256": "f35e237848d946fa73ef95ddf2abf809d6b63739aed9fa762b84fe35839e8882",
+    "chars": 6823,
+    "input_sections": [
+      {
+        "line": 42,
+        "text": "## 工作流程\n\n1. 只从用户数据或当前上下文提取数据，不编造缺失值。\n2. 继承每张图的来源、截至时间、样式、单位和核心指标要求。\n3. 根据业务含义选择图表类型；用户明确指定时遵循。\n4. 需要核心指标时，选择恰好 3 个能从当前 series 计算且有业务意义的指标参数。\n5. 每张图输出一个完整 `show-chart` 代码块。\n6. 输出前逐块执行文末自检。\n"
+      }
+    ]
+  },
+  {
+    "name": "system-create-expert-skill",
+    "label": "创建专业技能",
+    "category": "system",
+    "sub_type": [],
+    "summary": "具备专业能力的行业图文内容技能",
+    "installed_version": 5,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/system-create-expert-skill/SKILL.md",
+    "sha256": "2476d31f270759abae4db682251714df359be2d1eb5da0e7403ec662385ceb2f",
+    "chars": 2601,
+    "input_sections": []
+  },
+  {
+    "name": "system-create-skill",
+    "label": "创建通用技能",
+    "category": "system",
+    "sub_type": [],
+    "summary": "各类场景的通用型技能",
+    "installed_version": 0,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/system-create-skill/SKILL.md",
+    "sha256": "4ae535c8e6fae3bfe98f20afdd214fbbc5826f1f8546cdc527488a9fdaf6057e",
+    "chars": 3054,
+    "input_sections": []
+  },
+  {
+    "name": "system-cric-ai-presenter-video",
+    "label": "主播视频播报",
+    "category": "system",
+    "sub_type": [],
+    "summary": "功能定位是\"文字生成口播视频\"。用户提供文案后，可先由系统生成若干人物形象供选择，也可跳过形象选择、直接生成视频。适用于需要以播报形式呈现文字内容、但不愿安排真人出镜或录制的场景。",
+    "installed_version": 1,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/system-cric-ai-presenter-video/SKILL.md",
+    "sha256": "e3554f470c990338e4ec46a7bf8288c7f16620c820bab2a61d9ef96c365d2803",
+    "chars": 8984,
+    "input_sections": [
+      {
+        "line": 11,
+        "text": "## 工作流程\n"
+      }
+    ]
+  },
+  {
+    "name": "system-cric-analyze-video",
+    "label": "视频内容解析",
+    "category": "system",
+    "sub_type": [],
+    "summary": "解析视频中的画面、语音和字幕，并根据用户要求回答问题或提取关键信息。适用于项目宣传片、案场巡检、楼盘讲解、市场调研、竞品分析等视频，支持场景识别、语音转写、字幕与画面文字提取、内容总结及指定问题分析。",
+    "installed_version": 7,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/system-cric-analyze-video/SKILL.md",
+    "sha256": "b41fb1add731bd0a83d292b52498c13c3681b02280d114ed01f38e16b26df41f",
+    "chars": 1749,
+    "input_sections": []
+  },
+  {
+    "name": "system-cric-data-query",
+    "label": "问数",
+    "category": "system",
+    "sub_type": [],
+    "summary": "将自然语言问题转换为结构化数据查询，获取新房、二手房、土地、企业、宏观、租赁、商办、康养等数据",
+    "installed_version": 36,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/system-cric-data-query/SKILL.md",
+    "sha256": "0461b6c98dd81604fbc2e5b23b617c1051f95cb1c8d83290ed968dc007749416",
+    "chars": 8643,
+    "input_sections": []
+  },
+  {
+    "name": "system-cric-deep-search",
+    "label": "搜索",
+    "category": "system",
+    "sub_type": [],
+    "summary": "聚合专业数据、知识库和公开信息，快速检索房地产市场、楼盘、地块、政策和规划资料，为分析提供可靠素材",
+    "installed_version": 9,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/system-cric-deep-search/SKILL.md",
+    "sha256": "5f01eda6ac743c64c6f948c0f33a769a4b59681567646fcc854afcfd55bb57b5",
+    "chars": 1751,
+    "input_sections": []
+  },
+  {
+    "name": "system-cric-diagram-mermaid",
+    "label": "流程图绘制",
+    "category": "system",
+    "sub_type": [],
+    "summary": "用流程图、时序图、甘特图、架构图、思维导图等形式表达复杂逻辑、业务流程和项目计划",
+    "installed_version": 1,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/system-cric-diagram-mermaid/SKILL.md",
+    "sha256": "1b2a4cfdab8686dc89eaec853505b4b80a7ecdb3f55b2cf139d8bb6712dd551e",
+    "chars": 2591,
+    "input_sections": []
+  },
+  {
+    "name": "system-cric-digital-human-video",
+    "label": "场景口播视频生成",
+    "category": "system",
+    "sub_type": [],
+    "summary": "基于场景图片自动生成人物口播介绍视频，可围绕空间特点、功能亮点和应用价值进行讲解与宣传，适用于项目展示、销售讲盘和内容传播",
+    "installed_version": 10,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/system-cric-digital-human-video/SKILL.md",
+    "sha256": "b5f887020b5f90fcbea1f426d431d42fac890e691c2f32c129bb3f27e79a40af",
+    "chars": 9131,
+    "input_sections": []
+  },
+  {
+    "name": "system-cric-export-document",
+    "label": "文档导出",
+    "category": "system",
+    "sub_type": [],
+    "summary": "将 Markdown、HTML 或文本内容转换为 PDF、Word 或 PPT 文件，便于交付、汇报和下载分享",
+    "installed_version": 12,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/system-cric-export-document/SKILL.md",
+    "sha256": "1f8e06522ca73077c728d7cd60fa289085be5fbc07483c39048a6271bad6ac37",
+    "chars": 2340,
+    "input_sections": []
+  },
+  {
+    "name": "system-cric-find-expert-skills",
+    "label": "找专家",
+    "category": "system",
+    "sub_type": [],
+    "summary": "当用户想要查找、推荐或匹配「专家技能」时触发，例如：\n- 用户描述一个业务场景或需求，希望找到对应的专家技能（如\"帮我找一个楼盘测评相关的技能\"、\"有没有康养/政企合作方面的专家\"）\n- 用户明确说\"查找专家技能\"、\"推荐专家技能\"、\"有哪些专家技能可以用\"等\n- 用户不确定该用哪个专家技能，需要根据需求进行匹配\n本技能仅用于匹配专家技能，不用于查找系统技能或其他通用技能。",
+    "installed_version": 3,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/system-cric-find-expert-skills/SKILL.md",
+    "sha256": "608121338d6fb08e1c26be35f1c5c93bff610ae165c907a30a55b351cc34db6c",
+    "chars": 1414,
+    "input_sections": []
+  },
+  {
+    "name": "system-cric-generate-image-png",
+    "label": "图片生成与编辑",
+    "category": "system",
+    "sub_type": [],
+    "summary": "根据文字描述生成图片，也可对现有图片进行背景替换、风格迁移、修复增强、局部编辑和画面扩展，适合海报、产品图和社媒配图制作",
+    "installed_version": 21,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/system-cric-generate-image-png/SKILL.md",
+    "sha256": "f4722974740037e3a86b0834510cc7dab4de21104adba859fdf3f139648289f7",
+    "chars": 9822,
+    "input_sections": [
+      {
+        "line": 104,
+        "text": "## 工作流程\n\n```mermaid\ngraph TD\n    A[用户输入需求] --> B{判断操作类型}\n    B -->|生成新图| C[场景分析]\n    B -->|编辑图片| D[确定编辑类型]\n    B -->|混合操作| C\n\n    C --> E{风格/参数确认}\n    E -->|未指定| F[推荐或询问]\n    E -->|已指定| G{需要检索资料?}\n    F --> G\n\n    G -->|需要| H[检索相关信息]\n    G -->|不需要| I[选择模型和比例]\n    H --> I\n\n    D --> I\n\n    I --> K[生成最终提示词]\n    K --> L[调用 image.py]\n    L --> M[返回结果]\n    M --> N{用户满意?}\n    N -->|否| O[收集反馈]\n    O --> K\n    N -->|是| P[完成]\n```\n"
+      }
+    ]
+  },
+  {
+    "name": "system-cric-generate-infographic-png",
+    "label": "信息图生成",
+    "category": "system",
+    "sub_type": [],
+    "summary": "将数据、流程、对比结果和汇总摘要自动转化为 16:9 PNG 信息图，适用于指标展示、步骤说明、方案对比和周/月报概览",
+    "installed_version": 17,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/system-cric-generate-infographic-png/SKILL.md",
+    "sha256": "79c9b63215f8d96c37a4a91913319d4f79bb69f23041829d7c31d0bf8c79076c",
+    "chars": 6701,
+    "input_sections": [
+      {
+        "line": 134,
+        "text": "## 工作流程\n\n```mermaid\ngraph TD\n    A[用户输入信息图需求] --> B[场景分析与信息提取]\n    B --> C[加载参考提示词模板]\n    C --> D{用户指定风格?}\n    D -->|是| E[应用指定风格]\n    D -->|否| F[根据内容推荐风格]\n    E --> H[调用 infographic.py]\n    F --> H\n    H --> I[返回结果]\n    I --> J{用户满意?}\n    J -->|否| K[收集反馈并优化提示词]\n    K --> G\n    J -->|是| L[完成]\n```\n"
+      }
+    ]
+  },
+  {
+    "name": "system-cric-interactive-page",
+    "label": "可视化页面",
+    "category": "system",
+    "sub_type": [],
+    "summary": "将报告、数据、表格、截图等复杂材料，一键转化为专业、直观、可交互的可视化网页报告，适用于研究分析、项目汇报、数据洞察及成果交付等场景。",
+    "installed_version": 13,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/system-cric-interactive-page/SKILL.md",
+    "sha256": "af54a022fc318680f94abf6c063a4d733b32acd5cf404746c15717f4cead234f",
+    "chars": 18036,
+    "input_sections": [
+      {
+        "line": 117,
+        "text": "## 工作流程\n"
+      }
+    ]
+  },
+  {
+    "name": "system-cric-layer-separation",
+    "label": "图层分离",
+    "category": "system",
+    "sub_type": [],
+    "summary": "功能定位是\"图片分层拆解\"。系统将上传的图片按照指定或推荐方案分离为多个独立图层，同时支持自定义分层逻辑与分辨率设置，为后续的局部编辑与素材复用提供基础。",
+    "installed_version": 2,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/system-cric-layer-separation/SKILL.md",
+    "sha256": "134bc0e8024dd4e577c17be94ad95fd67fc16d95ba8b994a534fb7a8d2dd05ce",
+    "chars": 2594,
+    "input_sections": []
+  },
+  {
+    "name": "system-cric-location-diagram-png",
+    "label": "位置图生成",
+    "category": "system",
+    "sub_type": [],
+    "summary": "根据城市、楼盘或项目地址生成区位与周边配套可视化图，帮助展示位置关系、交通资源和生活配套",
+    "installed_version": 5,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/system-cric-location-diagram-png/SKILL.md",
+    "sha256": "5b370a6af5b03305e201cc1deb46c787740ed3508b5ff70c35db38218ce51c3d",
+    "chars": 2456,
+    "input_sections": [
+      {
+        "line": 28,
+        "text": "## 工作流程\n\n1. **提取参数**：从用户输入或当前上下文中提取以下信息：\n   - `--location`：具体地点名称，如楼盘名、小区名、商场名等可被地图检索的名称（必填，不确定时询问用户）\n   - `--city`：城市名称（必填，不确定时询问用户）\n   - `--location-hint`：位置辅助信息，用于帮助更准确地定位--location。从上下文中提取，可以是行政区、街道地址等任意粒度的位置线索（选填；有则填入，不确定时不填）\n   - `--surroundings`：周边配套描述，例如学校、商场、地铁站等（选填；场景二中若上下文有相关信息，提取后传入）\n   - `--output-file`：PNG 输出文件绝对路径（必填，由地点名称决定）\n\n   `--location-hint` 和 `--surroundings` 无需向用户主动询问，服务会自动补充缺失信息。\n\n2. **确定输出文件路径**\n   - 文件名由地点名称决定，例如地点为\"保利天汇\"则写入 `保利天汇.png`\n   - 输出文件名必须为中文。\n\n3. **调用生成方式**\n\n- 调用 `run_python_script` 工具，参数如下：\n  ```\n  {\n      \"script_path\": \"<SKILL_DIR>/scripts/generate_png.py\",\n      \"args\": [\n          \"--location\", \"<地点名称>\",\n          \"--city\", \"<城市名称>\",\n          \"--location-hint\", \"<位置辅助信息>\",\n          \"--surroundings\", \"<周边配套描述>\",\n          \"--output-file\", \"<输出文件绝对路径>\"\n      ],\n      \"mode\": \"pipx_run\"\n  }\n  ```\n\n   - PNG 图片将直接写入指定文件，无需手动处理输出。\n   - 脚本运行时间较长，请将超时时间设置为 10 分钟。\n\n4. **完成**：告知用户文件已生成及其绝对路径。\n   - 请查看：![图片名称](图片路径)\n"
+      }
+    ]
+  },
+  {
+    "name": "system-cric-map-coordinates",
+    "label": "板块查询与地图绘制",
+    "category": "system",
+    "sub_type": [],
+    "summary": "查询指定城市的行政区域及房地产板块，获取中心点和边界坐标，并生成可交互的高德地图，直观展示区域与板块的范围及空间分布；同时支持上传 CSV、JSON、GeoJSON 坐标文件，绘制自定义板块地图。",
+    "installed_version": 3,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/system-cric-map-coordinates/SKILL.md",
+    "sha256": "bc77ead283f7fb443ca66d78a07c937100e8aa29c89c99f0276854f9cff49d77",
+    "chars": 10077,
+    "input_sections": [
+      {
+        "line": 132,
+        "text": "## 工作流程\n\n1. **意图识别** — 判断用户是否在询问\"某城市有哪些区域/板块\"、\"区域/板块边界\"、\"区域/板块包括哪些\"等；若是则提取查询类型（区域/板块）和目标城市\n2. **全量场景**（\"X 有哪些区域/板块\"、\"画 X 的区域/板块地图\"）— 直接调 `render`（省略 `--names`，脚本内部自动查全量名称并分批取坐标），`--output-dir` 传用户当前会话工作目录绝对路径\n3. **个别名称场景**（用户指名特定区域/板块）— 先调 `names` 获取规范名列表，把用户口语名对齐到规范名（如\"浦东\"→\"浦东\"）；`names` 返回对象数组，取每项的 `name` 字段对齐，再调 `render --names \"规范名1,规范名2\"`。板块场景（`type=area`）还可利用 `childDataNames` 直接把\"区域下有哪些板块\"答给用户。**画某区域下的板块时，必须把该区域 `childDataNames` 里的板块全部原样传入 `--names`，禁止自行筛选（见「严格按返回数据绘制」）**\n4. **交付** — `render` 成功输出文件摘要 JSON，用 `data` 里的字段写 1-2 句业务摘要并拼 file-card 交付（见下文「结果交付」）\n\n⚠️ **坐标数据不进入你的上下文**：HTML 生成已内置在 map.py（模板固化），不要调 `coordinates` 拉全量坐标自己写 HTML 或另写编排脚本——全量坐标 JSON 达 MB 级，工具输出必被截断（实撞）。\n"
+      }
+    ]
+  },
+  {
+    "name": "system-cric-masterplan-concept-video",
+    "label": "项目概念宣传视频生成",
+    "category": "system",
+    "sub_type": [],
+    "summary": "基于项目强排图自动生成符合项目定位与设计表达需求的概念宣传视频，直观呈现规划亮点、空间布局和项目形象，适用于方案汇报、沟通展示和前期推广",
+    "installed_version": 7,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/system-cric-masterplan-concept-video/SKILL.md",
+    "sha256": "de276ee70492dcefba158ee646b29160f0b865c566201043b5a22296c1fa0cfe",
+    "chars": 11538,
+    "input_sections": []
+  },
+  {
+    "name": "system-cric-md2ppt",
+    "label": "MD文档转PPT",
+    "category": "system",
+    "sub_type": [],
+    "summary": "将Markdown格式的文档报告、文章或内容一键转换为PowerPoint文件，保留原文层级与版式风格，适配汇报、展示与分享场景",
+    "installed_version": 6,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/system-cric-md2ppt/SKILL.md",
+    "sha256": "06243b681a79669465a0ef4306d17cbca8a14baa1c9f47bf87dfac8cbb018bd8",
+    "chars": 12147,
+    "input_sections": []
+  },
+  {
+    "name": "system-cric-md2word",
+    "label": "MD文档转Word",
+    "category": "system",
+    "sub_type": [],
+    "summary": "将Markdown格式的文档报告、文章或内容一键转换为Word文件，保留原文层级与版式风格，适配汇报、展示与分享场景",
+    "installed_version": 1,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/system-cric-md2word/SKILL.md",
+    "sha256": "4dde78cc24d9f4e9c47179954a0edf891d6cbc3608eb82adbe72695ecf328efa",
+    "chars": 1047,
+    "input_sections": []
+  },
+  {
+    "name": "system-cric-parse-audio",
+    "label": "AI音频解析",
+    "category": "system",
+    "sub_type": [],
+    "summary": "支持上传音频文件，自动区分多说话人，精准转写完整对话文本，清晰划分各方发言内容，快速输出结构化文字记录，省去人工整理录音成本。",
+    "installed_version": 6,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/system-cric-parse-audio/SKILL.md",
+    "sha256": "670ef73ce21ef4410c8fa3da0c18b6971aed9693bd46fc23262d56875ec276c2",
+    "chars": 1404,
+    "input_sections": []
+  },
+  {
+    "name": "system-cric-parse-material",
+    "label": "资料解析",
+    "category": "system",
+    "sub_type": [],
+    "summary": "解析 PDF、Word、Excel、CSV、图片和网页内容，将文字、表格和图片信息转换为可分析的结构化文本",
+    "installed_version": 16,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/system-cric-parse-material/SKILL.md",
+    "sha256": "fdc9ce9ebabce20e7c8517c8b573b641b4f7868b392d8f94890b8d6ff429547b",
+    "chars": 2870,
+    "input_sections": []
+  },
+  {
+    "name": "system-cric-podcast",
+    "label": "播客生成",
+    "category": "system",
+    "sub_type": [],
+    "summary": "将文章、主题或自定义讲稿转换为中文播客音频及字幕文件，适合内容传播、培训分享和内部学习",
+    "installed_version": 17,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/system-cric-podcast/SKILL.md",
+    "sha256": "b25c1c57a572e5023d271994a7400163ad5706e2fec777db92f4c8175b37eb03",
+    "chars": 8340,
+    "input_sections": []
+  },
+  {
+    "name": "system-cric-poi-map",
+    "label": "周边配套搜索",
+    "category": "system",
+    "sub_type": [],
+    "summary": "功能定位是\"地点周边信息查询与可视化\"。输入一个地点，系统即可检索其周边各类配套资源与不利因素，并生成一张可交互地图。地图上可切换显示效果（标准、卫星、路网），也可按类别筛选，便于直观查看该地点周边的交通、教育、商业、医疗等配套以及需关注的负面因素",
+    "installed_version": 1,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/system-cric-poi-map/SKILL.md",
+    "sha256": "0c869d05d8067cbcb361fd24850d79b0c538d0043b387456461facc75e739071",
+    "chars": 13942,
+    "input_sections": [
+      {
+        "line": 185,
+        "text": "## 工作流程\n\n1. **意图识别** — 判断用户是否在查询某个位置/项目的周边 POI\n2. **判断定位方式** — 输入像楼盘项目名（地产词缀/明说项目楼盘）→ `project`；否则 → `location`（判断规则见上）\n3. **提取参数** — 位置名→`--location`、项目名→`--keyword`，城市名→`--city`\n4. **搜候选** — 用 `run_python_script`（`mode=pipx_run`）执行 `search`（`--keyword` 或 `--location` + 可选 `--city`），拿候选清单\n5. **用户确认** — 把候选清单**带编号返回给用户确认选择**（仅 1 个候选时说明后可直接出图；多候选必须等用户确认后再出图）\n6. **出图** — 用户确认后执行 `render`：项目模式带 `--project-id <所选ID>`；位置模式带 `--lat`/`--lng` + `--location <所选展示名>`；`--output-dir` 传用户当前会话工作目录绝对路径\n7. **交付结果** — 用返回的文件摘要 JSON 拼 1-2 句业务摘要 + file-card 交付 HTML 文件（见下文「结果交付」）\n"
+      }
+    ]
+  },
+  {
+    "name": "system-cric-remove-watermark-png",
+    "label": "图片标记清理",
+    "category": "system",
+    "sub_type": [],
+    "summary": "对自有或已获授权图片中的水印、文字、日期戳和 Logo 覆盖物进行智能清理，并尽量保持原图比例和画面自然度。",
+    "installed_version": 15,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/system-cric-remove-watermark-png/SKILL.md",
+    "sha256": "eb951c3b1895f7c250fb8c6e371768a4d050817be255ce6f26ea5185c33a6a91",
+    "chars": 5430,
+    "input_sections": [
+      {
+        "line": 99,
+        "text": "## 工作流程\n\n```mermaid\ngraph TD\n    A[用户上传图片并描述水印去除需求] --> B[确认输入图片路径]\n    B --> C{图片路径有效?}\n    C -->|否| D[要求用户提供正确的图片路径]\n    C -->|是| E[分析水印类型]\n    E --> F[生成英文提示词]\n    F --> G[调用 image.py]\n    G --> H[返回处理结果]\n    H --> I{用户满意?}\n    I -->|否| J[调整提示词重新处理]\n    J --> F\n    I -->|是| K[完成]\n```\n"
+      }
+    ]
+  },
+  {
+    "name": "system-cric-script-writing",
+    "label": "短剧视频剧本生成",
+    "category": "system",
+    "sub_type": [],
+    "summary": "当用户需要撰写短剧视频剧本时使用。完整流程包括：讨论剧本选题与创作方向、生成剧本大纲、生成包含人物描述、分镜描述、台词、画面指导的 Markdown 剧本（剧本工具自动生成）。适用于短剧剧本、短视频脚本、分镜脚本、广告视频剧本、品牌宣传片剧本等各类视频剧本创作场景。当用户提到写剧本、短剧、视频脚本、分镜、拍摄脚本、剧本创作、短视频剧本、广告脚本时，务必使用此技能。",
+    "installed_version": 4,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/system-cric-script-writing/SKILL.md",
+    "sha256": "ddec4295b0ca462c172c325136413e35054cb3da121f81a73ab2fa2382864d54",
+    "chars": 5583,
+    "input_sections": [
+      {
+        "line": 28,
+        "text": "### 讨论选题\n1. 解析用户输入：\n    - 识别用户输入中已有的信息：\n        * 剧本主题/故事梗概\n        * 视频类型（短剧、广告、宣传片、短视频等）\n        * 目标平台（抖音、快手、视频号、B站等）\n        * 目标受众\n        * 时长要求\n        * 集数/分集要求\n        * 风格调性（搞笑、悬疑、甜宠、励志、科幻等）\n        * 参考文档、素材或图片资产\n\n2. 主动获取背景信息\n    - 如果用户提供了参考文档或素材，可以调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n    - 如果模型对剧本主题本身不熟悉，导致无法判断创作方向，可以调用 `web_search` 工具补充背景认知\n    - 如果需要获取房地产相关数据或资料，可以调用 `system-cric-data-query` 技能获取相关数据\n    - 注意：此阶段搜索仅用于理解主题、辅助选题讨论，不收集创作素材\n\n3. 图片资产审核\n    - 如果用户提供了图片资产，模型需判断图片是否包含人脸：\n        * 若包含人脸：执行\"人脸图片约束\"，拒绝并告知用户\n        * 若不包含人脸（纯场景图、道具图、风格参考图等）：正常传入 `images` 参数\n"
+      }
+    ]
+  },
+  {
+    "name": "system-cric-slideshow-video",
+    "label": "图文视频生成",
+    "category": "system",
+    "sub_type": [],
+    "summary": "将主题内容自动生成统一风格的页面画面、讲解音频、字幕并合成为视频，支持多页内容、多角色对话和局部迭代，适合项目汇报、培训分享和内容传播",
+    "installed_version": 11,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/system-cric-slideshow-video/SKILL.md",
+    "sha256": "f5f3870f12266835fb53a22d74c4b3d7f24c7921202582a8862d8f05ece49cfd",
+    "chars": 7994,
+    "input_sections": []
+  },
+  {
+    "name": "system-cric-video-generation",
+    "label": "AI视频生成",
+    "category": "system",
+    "sub_type": [],
+    "summary": "支持自定义文字提示词，上传图片、音视频等原始素材，自主设定视频脚本、画面风格，满足多样化、个性化内容制作。",
+    "installed_version": 4,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/system-cric-video-generation/SKILL.md",
+    "sha256": "7a4e10c5b4958e397723f8aaa56b4b2ffaf65ebcae2c308ded61541c3f11a3e8",
+    "chars": 9324,
+    "input_sections": [
+      {
+        "line": 333,
+        "text": "## 六、工作流程\n\n```\n用户提供需求（文字描述 / 素材 / 粗略提示词）\n    │\n    ▼\n判定任务类型（参考 / 编辑 / 延长 / 组合）\n    │\n    ▼\n判定复杂度 → 选择路径 A（一段式）或路径 B（三段论）\n    │\n    ▼\n按八大要素自检，编写工程化提示词\n    │\n    ▼\n挂载强制约束包（画质 / 稳定 / 水印Logo / 字幕 / 双胞胎等）\n    │\n    ▼\n分析任务依赖关系，拆分为多个调用步骤\n    │\n    ├─── 无依赖 ──► 所有任务放入同一 tasks，单次调用 video.py 并发执行\n    │\n    └─── 有依赖 ──► 按依赖顺序拆分为 Step 1 → Step 2 → … 串行调用\n                     每步内部的独立任务仍可并发\n    │\n    ▼\n逐步执行：Step N 完成 → 输出路径注入 Step N+1 的输入\n    │\n    ▼\n收集所有步骤结果，向用户展示所有输出视频文件路径\n```\n\n---\n"
+      }
+    ]
+  },
+  {
+    "name": "system-cric-videoforge-cloud",
+    "label": "MD文档转视频",
+    "category": "system",
+    "sub_type": [],
+    "summary": "功能定位是\"长文档生成短视频\"。系统对 Markdown 格式的报告或文章进行要点提炼与总结，再自动生成口播视频。其价值在于把阅读型内容转化为观看型内容，便于汇报与传播。",
+    "installed_version": 3,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/system-cric-videoforge-cloud/SKILL.md",
+    "sha256": "c9d09499556515c885a2de5232ce97ac48619f2b55c1262d13946efa0dfd82dc",
+    "chars": 6237,
+    "input_sections": []
+  },
+  {
+    "name": "system-cric-writing",
+    "label": "行业写作",
+    "category": "system",
+    "sub_type": [],
+    "summary": "围绕用户给定主题或资料生成房地产文章、市场报告、项目调研、政策解读等长文内容，并可配合数据图表完成初稿",
+    "installed_version": 13,
+    "route": "云端专家-v2",
+    "source": "/Users/victor/.cowork/skills/system-cric-writing/SKILL.md",
+    "sha256": "777200dc1b5edbc7011e9cb318b4d05f3c1afc5b79a64a92fda2933a81074fb7",
+    "chars": 4824,
+    "input_sections": [
+      {
+        "line": 8,
+        "text": "## 数据来源约束（优先级高于所有步骤）\n1. 克而瑞好房点评网的楼盘评分、维度分析等结构化数据，必须且只能由写作工具（服务端）通过专用接口获取。\n    - 模型在任何阶段均不得：\n        * 使用 `web_search` 搜索好房点评网相关内容\n        * 凭已有知识自行填充上述数据\n        * 将网络搜索结果作为上述数据的替代\n    - 遇到此类写作任务，直接组装工具参数并触发服务端调用。\n\n"
+      },
+      {
+        "line": 27,
+        "text": "### 讨论选题\n1. 解析用户输入：\n    - 识别用户输入中已有的信息：\n        * 写作主题\n        * 发布平台\n        * 文章类型\n        * 目标读者\n        * 字数要求\n        * 参考文档或素材\n\n2. 主动获取背景信息\n    - 如果用户提供了参考文档或素材，可以调用 `system-cric-parse-material` 技能进行解析，提取关键信息备用\n    - 如果模型对写作主题本身不熟悉，导致无法判断选题方向，可以调用 `web_search` 工具补充背景认知。\n    - 注意：\n        * 此阶段搜索仅用于理解主题、辅助选题讨论，不收集写作素材\n        * 即使在此阶段，也不得使用 `web_search` 获取好房点评网数据，参见\"数据来源约束\"\n\n3. 判断缺口，向用户提问\n    - 综合 1 和 2 的结果，判断以下信息是否已知：\n        * 必须明确的信息：写作主题、发布平台、文章类型\n        * 建议明确的信息（未知时可合理假设，并告知用户）：目标读者、写作目的、字数要求\n    - 需要用户补充信息时，使用 AskUserQuestion 工具向用户提问，一次性询问所有未知的必要信息\n"
+      }
+    ]
+  },
+  {
+    "name": "system-mind-map",
+    "label": "思维脑图生成",
+    "category": "system",
+    "sub_type": [],
+    "summary": "把主题、文本、笔记、会议纪要、报告或项目资料整理成清晰的思维导图",
+    "installed_version": 3,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/system-mind-map/SKILL.md",
+    "sha256": "b3caace317a735f3cf5a4601e9d7b18402be27b4369d03de214b2b8d948b7a68",
+    "chars": 2369,
+    "input_sections": []
+  },
+  {
+    "name": "system-real-estate-delivery-inspection-pitfalls",
+    "label": "交房验房",
+    "category": "system",
+    "sub_type": [],
+    "summary": "指导AI生成交房验房避坑内容的视频剧本，围绕交付标准、面积、质量、装修、设备、资料交接和保修问题，设计检查、留证、沟通与复查的行动链。",
+    "installed_version": 1,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/system-real-estate-delivery-inspection-pitfalls/SKILL.md",
+    "sha256": "5ff8ceb19abf4b83b1689e590f8d133f566c50d6b53ab4a472b128160ae468c2",
+    "chars": 4265,
+    "input_sections": []
+  },
+  {
+    "name": "system-real-estate-homebuying-pitfalls",
+    "label": "购房避坑",
+    "category": "system",
+    "sub_type": [],
+    "summary": "指导AI生成购房避坑内容的视频剧本，围绕看房、认购、签约、贷款、产权、税费、学校和交易风险，把常见误判写成具体情境，讲清后果、核验方法与行动建议。",
+    "installed_version": 2,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/system-real-estate-homebuying-pitfalls/SKILL.md",
+    "sha256": "0eefdd7eb1c8a42d22b303919938cb51e8bb06ee41be45a20f454fe761daba6f",
+    "chars": 8274,
+    "input_sections": []
+  },
+  {
+    "name": "system-real-estate-living-aesthetics",
+    "label": "装修改造",
+    "category": "system",
+    "sub_type": [],
+    "summary": "指导AI生成装修改造内容的视频剧本，把家庭需求、户型问题、空间规划、收纳、预算和材料取舍转化为改造方案，并用生活场景表现改造前后的使用差异。",
+    "installed_version": 1,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/system-real-estate-living-aesthetics/SKILL.md",
+    "sha256": "438d699407bc19f8bc4b5cd0d8f3e327412ed7a94eb5f298feffd7ef82168448",
+    "chars": 9156,
+    "input_sections": []
+  },
+  {
+    "name": "system-real-estate-market-explainer",
+    "label": "楼市解读",
+    "category": "system",
+    "sub_type": [],
+    "summary": "指导AI生成房地产政策、价格、成交、贷款、资格和规划的楼市解读视频剧本，把信息放进人物冲突与选择中，帮助观众理解事实影响，不把推测写成预测。",
+    "installed_version": 1,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/system-real-estate-market-explainer/SKILL.md",
+    "sha256": "437640ca9bc5401fd2b6d82b9144b7aa6effb7a499b3817387bff7673b7c9905",
+    "chars": 16725,
+    "input_sections": []
+  },
+  {
+    "name": "system-real-estate-neighborhood-review",
+    "label": "板块测评",
+    "category": "system",
+    "sub_type": [],
+    "summary": "指导AI生成面向明确购房人群的板块测评视频剧本，用通勤、生活圈、住房选择、产业规划和现实代价回答一个选区问题，给出有条件的进入或避开建议。",
+    "installed_version": 1,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/system-real-estate-neighborhood-review/SKILL.md",
+    "sha256": "5ef380b952e9a1f22e60d6395bc09b1476a9c3773de75ae8830b8b2b5236ba02",
+    "chars": 8864,
+    "input_sections": []
+  },
+  {
+    "name": "system-real-estate-property-disputes",
+    "label": "房产纠纷",
+    "category": "system",
+    "sub_type": [],
+    "summary": "指导AI生成房产纠纷情景短剧剧本，通过业主、开发商、施工方或物业等角色呈现争议时间线、当事人诉求、证据进入、立场变化和处理选择。",
+    "installed_version": 1,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/system-real-estate-property-disputes/SKILL.md",
+    "sha256": "8dec4560c88bcc45002bda612ba2841ad9da49ee48d45118f9400e68ba6bc876",
+    "chars": 4796,
+    "input_sections": []
+  },
+  {
+    "name": "system-real-estate-web-ppt",
+    "label": "可视化PPT生成",
+    "category": "system",
+    "sub_type": [],
+    "summary": "基于地产项目/市场/竞品资料生成横向可视化PPT样式；推荐工作提报、开盘路演、IP演讲；不推荐大表格或多人协作材料",
+    "installed_version": 10,
+    "route": "其他工具/本地流程",
+    "source": "/Users/victor/.cowork/skills/system-real-estate-web-ppt/SKILL.md",
+    "sha256": "a8d6496ca22a84967c72e25a9acc886baf59684f5446d524edf5d0339abd09a3",
+    "chars": 4212,
+    "input_sections": []
+  }
+]
